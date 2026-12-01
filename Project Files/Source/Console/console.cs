@@ -28496,6 +28496,8 @@ _from_attenuatordata[0] = true;
                     Audio.VACRXScale = Math.Pow(10.0, VACRXGain / 20.0);
                     Audio.VAC2RXScale = Math.Pow(10.0, VAC2RXGain / 20.0);
                 }
+
+                btnHidden.Focus();
             }
             else
             {
