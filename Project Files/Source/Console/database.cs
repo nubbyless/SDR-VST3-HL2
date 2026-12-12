@@ -1,4 +1,4 @@
-//=================================================================
+﻿//=================================================================
 // database.cs
 //=================================================================
 // Thetis is a C# implementation of a Software Defined Radio.
@@ -297,6 +297,8 @@ namespace Thetis
                     { "RADE_MicLevel",         Tuple.Create(typeof(decimal), (object)0.0m) },
                     { "RADE_RxLevel",          Tuple.Create(typeof(decimal), (object)0.0m) },
                     { "RADE_RxLevelRX2",       Tuple.Create(typeof(decimal), (object)0.0m) },
+                    { "RADE_RxAFGain",         Tuple.Create(typeof(decimal), (object)1.0m) },
+                    { "RADE_RxAFGainRX2",      Tuple.Create(typeof(decimal), (object)1.0m) },
                     { "RADE_MicRNNoise",       Tuple.Create(typeof(bool), (object)false) },
                     { "RADE_MicAGC",           Tuple.Create(typeof(bool), (object)false) },
                     { "RADE_MicAGCTarget",     Tuple.Create(typeof(int),  (object)(-23)) },
@@ -4722,6 +4724,8 @@ namespace Thetis
             t.Columns.Add("RADE_MicLevel", typeof(decimal));
             t.Columns.Add("RADE_RxLevel", typeof(decimal));
             t.Columns.Add("RADE_RxLevelRX2", typeof(decimal));
+            t.Columns.Add("RADE_RxAFGain", typeof(decimal));
+            t.Columns.Add("RADE_RxAFGainRX2", typeof(decimal));
             t.Columns.Add("RADE_MicRNNoise", typeof(bool));
             t.Columns.Add("RADE_MicAGC", typeof(bool));
             t.Columns.Add("RADE_MicAGCTarget", typeof(int));
@@ -4981,6 +4985,8 @@ namespace Thetis
             dr["RADE_MicLevel"] = 0.0m;
             dr["RADE_RxLevel"] = 0.0m;
             dr["RADE_RxLevelRX2"] = 0.0m;
+            dr["RADE_RxAFGain"] = 1.0m;
+            dr["RADE_RxAFGainRX2"] = 1.0m;
             dr["RADE_MicRNNoise"] = false;
             dr["RADE_MicAGC"] = false;
             dr["RADE_MicAGCTarget"] = -23;
