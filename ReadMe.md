@@ -1,4 +1,4 @@
-# SDR-VST3-HL2
+# SDR-VST3-HL2 Version works with hermes lite 2 and The radioberry sdr
 
 Main website https://www.sdr-vst3.com/
 
