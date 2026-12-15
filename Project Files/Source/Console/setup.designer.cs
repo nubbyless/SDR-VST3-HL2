@@ -56869,7 +56869,7 @@ namespace Thetis
             // btnContainer_dupe
             // 
             this.btnContainer_dupe.Image = global::Thetis.Properties.Resources.cont_copy;
-            this.btnContainer_dupe.Location = new System.Drawing.Point(153, 313);
+            this.btnContainer_dupe.Location = new System.Drawing.Point(153, 278);
             this.btnContainer_dupe.Name = "btnContainer_dupe";
             this.btnContainer_dupe.Selectable = true;
             this.btnContainer_dupe.Size = new System.Drawing.Size(32, 32);
@@ -56881,7 +56881,7 @@ namespace Thetis
             // btnContainer_load
             // 
             this.btnContainer_load.Image = global::Thetis.Properties.Resources.cont_load;
-            this.btnContainer_load.Location = new System.Drawing.Point(153, 351);
+            this.btnContainer_load.Location = new System.Drawing.Point(153, 316);
             this.btnContainer_load.Name = "btnContainer_load";
             this.btnContainer_load.Selectable = true;
             this.btnContainer_load.Size = new System.Drawing.Size(32, 32);
@@ -56935,7 +56935,7 @@ namespace Thetis
             // btnContainer_save
             // 
             this.btnContainer_save.Image = global::Thetis.Properties.Resources.cont_save;
-            this.btnContainer_save.Location = new System.Drawing.Point(153, 389);
+            this.btnContainer_save.Location = new System.Drawing.Point(153, 354);
             this.btnContainer_save.Name = "btnContainer_save";
             this.btnContainer_save.Selectable = true;
             this.btnContainer_save.Size = new System.Drawing.Size(32, 32);
@@ -58099,7 +58099,7 @@ namespace Thetis
             // btnRemoveMeterItem
             // 
             this.btnRemoveMeterItem.Image = global::Thetis.Properties.Resources.arrow_left_black;
-            this.btnRemoveMeterItem.Location = new System.Drawing.Point(153, 247);
+            this.btnRemoveMeterItem.Location = new System.Drawing.Point(153, 212);
             this.btnRemoveMeterItem.Name = "btnRemoveMeterItem";
             this.btnRemoveMeterItem.Selectable = true;
             this.btnRemoveMeterItem.Size = new System.Drawing.Size(32, 32);
@@ -58111,7 +58111,7 @@ namespace Thetis
             // btnAddMeterItem
             // 
             this.btnAddMeterItem.Image = global::Thetis.Properties.Resources.arrow_right_black;
-            this.btnAddMeterItem.Location = new System.Drawing.Point(153, 209);
+            this.btnAddMeterItem.Location = new System.Drawing.Point(153, 174);
             this.btnAddMeterItem.Name = "btnAddMeterItem";
             this.btnAddMeterItem.Selectable = true;
             this.btnAddMeterItem.Size = new System.Drawing.Size(32, 32);
@@ -58124,7 +58124,7 @@ namespace Thetis
             // 
             this.lstMetersInUse.DrawMode = System.Windows.Forms.DrawMode.OwnerDrawFixed;
             this.lstMetersInUse.FormattingEnabled = true;
-            this.lstMetersInUse.Location = new System.Drawing.Point(191, 209);
+            this.lstMetersInUse.Location = new System.Drawing.Point(191, 174);
             this.lstMetersInUse.Name = "lstMetersInUse";
             this.lstMetersInUse.Size = new System.Drawing.Size(140, 212);
             this.lstMetersInUse.TabIndex = 91;
@@ -58136,7 +58136,7 @@ namespace Thetis
             // 
             this.lstMetersAvailable.DrawMode = System.Windows.Forms.DrawMode.OwnerDrawFixed;
             this.lstMetersAvailable.FormattingEnabled = true;
-            this.lstMetersAvailable.Location = new System.Drawing.Point(7, 209);
+            this.lstMetersAvailable.Location = new System.Drawing.Point(7, 174);
             this.lstMetersAvailable.Name = "lstMetersAvailable";
             this.lstMetersAvailable.Size = new System.Drawing.Size(140, 212);
             this.lstMetersAvailable.TabIndex = 90;
@@ -65514,7 +65514,7 @@ namespace Thetis
             // 
             this.btnOtherButtons_reset_layout.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
             this.btnOtherButtons_reset_layout.Image = global::Thetis.Properties.Resources.grid;
-            this.btnOtherButtons_reset_layout.Location = new System.Drawing.Point(106, 373);
+            this.btnOtherButtons_reset_layout.Location = new System.Drawing.Point(106, 338);
             this.btnOtherButtons_reset_layout.Name = "btnOtherButtons_reset_layout";
             this.btnOtherButtons_reset_layout.Selectable = true;
             this.btnOtherButtons_reset_layout.Size = new System.Drawing.Size(32, 32);
@@ -65527,7 +65527,7 @@ namespace Thetis
             // 
             this.chkButtonBox_use_icons.AutoSize = true;
             this.chkButtonBox_use_icons.Image = null;
-            this.chkButtonBox_use_icons.Location = new System.Drawing.Point(265, 207);
+            this.chkButtonBox_use_icons.Location = new System.Drawing.Point(265, 172);
             this.chkButtonBox_use_icons.Name = "chkButtonBox_use_icons";
             this.chkButtonBox_use_icons.Size = new System.Drawing.Size(52, 17);
             this.chkButtonBox_use_icons.TabIndex = 170;
@@ -65571,7 +65571,7 @@ namespace Thetis
             this.clrbtnButonBox_click.Color = System.Drawing.Color.White;
             this.clrbtnButonBox_click.ForeColor = System.Drawing.Color.Black;
             this.clrbtnButonBox_click.Image = null;
-            this.clrbtnButonBox_click.Location = new System.Drawing.Point(60, 382);
+            this.clrbtnButonBox_click.Location = new System.Drawing.Point(60, 347);
             this.clrbtnButonBox_click.MoreColors = "More Colors...";
             this.clrbtnButonBox_click.Name = "clrbtnButonBox_click";
             this.clrbtnButonBox_click.Selectable = true;
@@ -65680,7 +65680,7 @@ namespace Thetis
             0,
             0,
             0});
-            this.nudBandButtons_indicator_style.Location = new System.Drawing.Point(198, 207);
+            this.nudBandButtons_indicator_style.Location = new System.Drawing.Point(198, 172);
             this.nudBandButtons_indicator_style.Maximum = new decimal(new int[] {
             99,
             0,
@@ -65707,7 +65707,7 @@ namespace Thetis
             // 
             this.chkBandButtons_band_inactive_use.AutoSize = true;
             this.chkBandButtons_band_inactive_use.Image = null;
-            this.chkBandButtons_band_inactive_use.Location = new System.Drawing.Point(102, 270);
+            this.chkBandButtons_band_inactive_use.Location = new System.Drawing.Point(102, 235);
             this.chkBandButtons_band_inactive_use.Name = "chkBandButtons_band_inactive_use";
             this.chkBandButtons_band_inactive_use.Size = new System.Drawing.Size(45, 17);
             this.chkBandButtons_band_inactive_use.TabIndex = 157;
@@ -65722,7 +65722,7 @@ namespace Thetis
             this.clrbtnBandButtons_hover.Color = System.Drawing.Color.LightGray;
             this.clrbtnBandButtons_hover.ForeColor = System.Drawing.Color.Black;
             this.clrbtnBandButtons_hover.Image = null;
-            this.clrbtnBandButtons_hover.Location = new System.Drawing.Point(60, 353);
+            this.clrbtnBandButtons_hover.Location = new System.Drawing.Point(60, 318);
             this.clrbtnBandButtons_hover.MoreColors = "More Colors...";
             this.clrbtnBandButtons_hover.Name = "clrbtnBandButtons_hover";
             this.clrbtnBandButtons_hover.Selectable = true;
@@ -65737,7 +65737,7 @@ namespace Thetis
             this.clrbtnBandButtons_fill.Color = System.Drawing.Color.Black;
             this.clrbtnBandButtons_fill.ForeColor = System.Drawing.Color.Black;
             this.clrbtnBandButtons_fill.Image = null;
-            this.clrbtnBandButtons_fill.Location = new System.Drawing.Point(60, 324);
+            this.clrbtnBandButtons_fill.Location = new System.Drawing.Point(60, 289);
             this.clrbtnBandButtons_fill.MoreColors = "More Colors...";
             this.clrbtnBandButtons_fill.Name = "clrbtnBandButtons_fill";
             this.clrbtnBandButtons_fill.Selectable = true;
@@ -65752,7 +65752,7 @@ namespace Thetis
             this.clrbtnBandButtons_border.Color = System.Drawing.Color.White;
             this.clrbtnBandButtons_border.ForeColor = System.Drawing.Color.Black;
             this.clrbtnBandButtons_border.Image = null;
-            this.clrbtnBandButtons_border.Location = new System.Drawing.Point(60, 295);
+            this.clrbtnBandButtons_border.Location = new System.Drawing.Point(60, 260);
             this.clrbtnBandButtons_border.MoreColors = "More Colors...";
             this.clrbtnBandButtons_border.Name = "clrbtnBandButtons_border";
             this.clrbtnBandButtons_border.Selectable = true;
@@ -65767,7 +65767,7 @@ namespace Thetis
             this.clrbtnBandButtons_indicator_off.Color = System.Drawing.Color.LightGray;
             this.clrbtnBandButtons_indicator_off.ForeColor = System.Drawing.Color.Black;
             this.clrbtnBandButtons_indicator_off.Image = null;
-            this.clrbtnBandButtons_indicator_off.Location = new System.Drawing.Point(60, 266);
+            this.clrbtnBandButtons_indicator_off.Location = new System.Drawing.Point(60, 231);
             this.clrbtnBandButtons_indicator_off.MoreColors = "More Colors...";
             this.clrbtnBandButtons_indicator_off.Name = "clrbtnBandButtons_indicator_off";
             this.clrbtnBandButtons_indicator_off.Selectable = true;
@@ -65784,7 +65784,7 @@ namespace Thetis
             0,
             0,
             131072});
-            this.nudBandButtons_indicator_border.Location = new System.Drawing.Point(91, 207);
+            this.nudBandButtons_indicator_border.Location = new System.Drawing.Point(91, 172);
             this.nudBandButtons_indicator_border.Maximum = new decimal(new int[] {
             1,
             0,
@@ -65935,7 +65935,7 @@ namespace Thetis
             // 
             this.chkBandButtons_use_indicator.AutoSize = true;
             this.chkBandButtons_use_indicator.Image = null;
-            this.chkBandButtons_use_indicator.Location = new System.Drawing.Point(25, 187);
+            this.chkBandButtons_use_indicator.Location = new System.Drawing.Point(25, 152);
             this.chkBandButtons_use_indicator.Name = "chkBandButtons_use_indicator";
             this.chkBandButtons_use_indicator.Size = new System.Drawing.Size(89, 17);
             this.chkBandButtons_use_indicator.TabIndex = 135;
@@ -65980,7 +65980,7 @@ namespace Thetis
             this.clrbtnBandButtons_indicator_on.Color = System.Drawing.Color.CornflowerBlue;
             this.clrbtnBandButtons_indicator_on.ForeColor = System.Drawing.Color.Black;
             this.clrbtnBandButtons_indicator_on.Image = null;
-            this.clrbtnBandButtons_indicator_on.Location = new System.Drawing.Point(60, 237);
+            this.clrbtnBandButtons_indicator_on.Location = new System.Drawing.Point(60, 202);
             this.clrbtnBandButtons_indicator_on.MoreColors = "More Colors...";
             this.clrbtnBandButtons_indicator_on.Name = "clrbtnBandButtons_indicator_on";
             this.clrbtnBandButtons_indicator_on.Selectable = true;
@@ -67835,7 +67835,7 @@ namespace Thetis
             this.chkRecording_ignore_record_tempchanges.Checked = true;
             this.chkRecording_ignore_record_tempchanges.CheckState = System.Windows.Forms.CheckState.Checked;
             this.chkRecording_ignore_record_tempchanges.Image = null;
-            this.chkRecording_ignore_record_tempchanges.Location = new System.Drawing.Point(3, 200);
+            this.chkRecording_ignore_record_tempchanges.Location = new System.Drawing.Point(3, 165);
             this.chkRecording_ignore_record_tempchanges.Name = "chkRecording_ignore_record_tempchanges";
             this.chkRecording_ignore_record_tempchanges.Size = new System.Drawing.Size(118, 17);
             this.chkRecording_ignore_record_tempchanges.TabIndex = 185;
@@ -68198,7 +68198,7 @@ namespace Thetis
             // picButtonBoxInfo
             // 
             this.picButtonBoxInfo.Image = ((System.Drawing.Image)(resources.GetObject("picButtonBoxInfo.Image")));
-            this.picButtonBoxInfo.Location = new System.Drawing.Point(114, 342);
+            this.picButtonBoxInfo.Location = new System.Drawing.Point(114, 307);
             this.picButtonBoxInfo.Name = "picButtonBoxInfo";
             this.picButtonBoxInfo.Size = new System.Drawing.Size(20, 20);
             this.picButtonBoxInfo.TabIndex = 171;
@@ -69621,7 +69621,7 @@ namespace Thetis
             // 
             this.labelTS292.AutoSize = true;
             this.labelTS292.Image = null;
-            this.labelTS292.Location = new System.Drawing.Point(21, 387);
+            this.labelTS292.Location = new System.Drawing.Point(21, 352);
             this.labelTS292.Name = "labelTS292";
             this.labelTS292.Size = new System.Drawing.Size(33, 13);
             this.labelTS292.TabIndex = 167;
@@ -69642,7 +69642,7 @@ namespace Thetis
             this.pnlButtonBox_antenna_toggles.Controls.Add(this.chkButtonBox_antenna_rx3);
             this.pnlButtonBox_antenna_toggles.Controls.Add(this.chkButtonBox_antenna_rx2);
             this.pnlButtonBox_antenna_toggles.Controls.Add(this.chkButtonBox_antenna_rx1);
-            this.pnlButtonBox_antenna_toggles.Location = new System.Drawing.Point(150, 229);
+            this.pnlButtonBox_antenna_toggles.Location = new System.Drawing.Point(150, 194);
             this.pnlButtonBox_antenna_toggles.Name = "pnlButtonBox_antenna_toggles";
             this.pnlButtonBox_antenna_toggles.Size = new System.Drawing.Size(170, 178);
             this.pnlButtonBox_antenna_toggles.TabIndex = 110;
@@ -69782,7 +69782,7 @@ namespace Thetis
             // 
             this.labelTS247.AutoSize = true;
             this.labelTS247.Image = null;
-            this.labelTS247.Location = new System.Drawing.Point(194, 182);
+            this.labelTS247.Location = new System.Drawing.Point(194, 147);
             this.labelTS247.Name = "labelTS247";
             this.labelTS247.Size = new System.Drawing.Size(41, 13);
             this.labelTS247.TabIndex = 162;
@@ -69804,7 +69804,7 @@ namespace Thetis
             // 
             this.lblBandButtons_indicator_style.AutoSize = true;
             this.lblBandButtons_indicator_style.Image = null;
-            this.lblBandButtons_indicator_style.Location = new System.Drawing.Point(159, 209);
+            this.lblBandButtons_indicator_style.Location = new System.Drawing.Point(159, 174);
             this.lblBandButtons_indicator_style.Name = "lblBandButtons_indicator_style";
             this.lblBandButtons_indicator_style.Size = new System.Drawing.Size(33, 13);
             this.lblBandButtons_indicator_style.TabIndex = 159;
@@ -69815,7 +69815,7 @@ namespace Thetis
             // 
             this.labelTS246.AutoSize = true;
             this.labelTS246.Image = null;
-            this.labelTS246.Location = new System.Drawing.Point(15, 358);
+            this.labelTS246.Location = new System.Drawing.Point(15, 323);
             this.labelTS246.Name = "labelTS246";
             this.labelTS246.Size = new System.Drawing.Size(39, 13);
             this.labelTS246.TabIndex = 156;
@@ -69826,7 +69826,7 @@ namespace Thetis
             // 
             this.labelTS245.AutoSize = true;
             this.labelTS245.Image = null;
-            this.labelTS245.Location = new System.Drawing.Point(32, 329);
+            this.labelTS245.Location = new System.Drawing.Point(32, 294);
             this.labelTS245.Name = "labelTS245";
             this.labelTS245.Size = new System.Drawing.Size(22, 13);
             this.labelTS245.TabIndex = 154;
@@ -69837,7 +69837,7 @@ namespace Thetis
             // 
             this.labelTS244.AutoSize = true;
             this.labelTS244.Image = null;
-            this.labelTS244.Location = new System.Drawing.Point(13, 300);
+            this.labelTS244.Location = new System.Drawing.Point(13, 265);
             this.labelTS244.Name = "labelTS244";
             this.labelTS244.Size = new System.Drawing.Size(41, 13);
             this.labelTS244.TabIndex = 152;
@@ -69848,7 +69848,7 @@ namespace Thetis
             // 
             this.labelTS243.AutoSize = true;
             this.labelTS243.Image = null;
-            this.labelTS243.Location = new System.Drawing.Point(6, 271);
+            this.labelTS243.Location = new System.Drawing.Point(6, 236);
             this.labelTS243.Name = "labelTS243";
             this.labelTS243.Size = new System.Drawing.Size(48, 13);
             this.labelTS243.TabIndex = 150;
@@ -69859,7 +69859,7 @@ namespace Thetis
             // 
             this.labelTS242.AutoSize = true;
             this.labelTS242.Image = null;
-            this.labelTS242.Location = new System.Drawing.Point(14, 242);
+            this.labelTS242.Location = new System.Drawing.Point(14, 207);
             this.labelTS242.Name = "labelTS242";
             this.labelTS242.Size = new System.Drawing.Size(40, 13);
             this.labelTS242.TabIndex = 148;
@@ -69870,7 +69870,7 @@ namespace Thetis
             // 
             this.lblBandButtons_indicator_border.AutoSize = true;
             this.lblBandButtons_indicator_border.Image = null;
-            this.lblBandButtons_indicator_border.Location = new System.Drawing.Point(44, 209);
+            this.lblBandButtons_indicator_border.Location = new System.Drawing.Point(44, 174);
             this.lblBandButtons_indicator_border.Name = "lblBandButtons_indicator_border";
             this.lblBandButtons_indicator_border.Size = new System.Drawing.Size(41, 13);
             this.lblBandButtons_indicator_border.TabIndex = 146;
