@@ -5921,7 +5921,7 @@ namespace Thetis
             // 
             this.chkDisableRXOut.AutoSize = true;
             this.chkDisableRXOut.Image = null;
-            this.chkDisableRXOut.Location = new System.Drawing.Point(160, 324);
+            this.chkDisableRXOut.Location = new System.Drawing.Point(160, 289);
             this.chkDisableRXOut.Name = "chkDisableRXOut";
             this.chkDisableRXOut.Size = new System.Drawing.Size(106, 17);
             this.chkDisableRXOut.TabIndex = 15;
@@ -6240,7 +6240,7 @@ namespace Thetis
             // labelTS104
             // 
             this.labelTS104.Image = null;
-            this.labelTS104.Location = new System.Drawing.Point(27, 235);
+            this.labelTS104.Location = new System.Drawing.Point(27, 200);
             this.labelTS104.Name = "labelTS104";
             this.labelTS104.Size = new System.Drawing.Size(30, 16);
             this.labelTS104.TabIndex = 259;
@@ -6250,7 +6250,7 @@ namespace Thetis
             // labelTS105
             // 
             this.labelTS105.Image = null;
-            this.labelTS105.Location = new System.Drawing.Point(19, 219);
+            this.labelTS105.Location = new System.Drawing.Point(19, 184);
             this.labelTS105.Name = "labelTS105";
             this.labelTS105.Size = new System.Drawing.Size(40, 16);
             this.labelTS105.TabIndex = 258;
@@ -6260,7 +6260,7 @@ namespace Thetis
             // labelTS106
             // 
             this.labelTS106.Image = null;
-            this.labelTS106.Location = new System.Drawing.Point(19, 203);
+            this.labelTS106.Location = new System.Drawing.Point(19, 168);
             this.labelTS106.Name = "labelTS106";
             this.labelTS106.Size = new System.Drawing.Size(40, 16);
             this.labelTS106.TabIndex = 257;
@@ -6270,7 +6270,7 @@ namespace Thetis
             // labelTS107
             // 
             this.labelTS107.Image = null;
-            this.labelTS107.Location = new System.Drawing.Point(19, 187);
+            this.labelTS107.Location = new System.Drawing.Point(19, 152);
             this.labelTS107.Name = "labelTS107";
             this.labelTS107.Size = new System.Drawing.Size(40, 16);
             this.labelTS107.TabIndex = 256;
@@ -6405,7 +6405,7 @@ namespace Thetis
             this.panel23.Controls.Add(this.radAlexT2_6);
             this.panel23.Controls.Add(this.radAlexT1_6);
             this.panel23.Controls.Add(this.radAlexT3_6);
-            this.panel23.Location = new System.Drawing.Point(67, 235);
+            this.panel23.Location = new System.Drawing.Point(67, 200);
             this.panel23.Name = "panel23";
             this.panel23.Size = new System.Drawing.Size(48, 16);
             this.panel23.TabIndex = 243;
@@ -6449,7 +6449,7 @@ namespace Thetis
             this.panel22.Controls.Add(this.radAlexT2_10);
             this.panel22.Controls.Add(this.radAlexT1_10);
             this.panel22.Controls.Add(this.radAlexT3_10);
-            this.panel22.Location = new System.Drawing.Point(67, 219);
+            this.panel22.Location = new System.Drawing.Point(67, 184);
             this.panel22.Name = "panel22";
             this.panel22.Size = new System.Drawing.Size(48, 16);
             this.panel22.TabIndex = 242;
@@ -6493,7 +6493,7 @@ namespace Thetis
             this.panel21.Controls.Add(this.radAlexT2_12);
             this.panel21.Controls.Add(this.radAlexT1_12);
             this.panel21.Controls.Add(this.radAlexT3_12);
-            this.panel21.Location = new System.Drawing.Point(67, 203);
+            this.panel21.Location = new System.Drawing.Point(67, 168);
             this.panel21.Name = "panel21";
             this.panel21.Size = new System.Drawing.Size(48, 16);
             this.panel21.TabIndex = 241;
@@ -6537,7 +6537,7 @@ namespace Thetis
             this.panel20.Controls.Add(this.radAlexT2_15);
             this.panel20.Controls.Add(this.radAlexT1_15);
             this.panel20.Controls.Add(this.radAlexT3_15);
-            this.panel20.Location = new System.Drawing.Point(67, 187);
+            this.panel20.Location = new System.Drawing.Point(67, 152);
             this.panel20.Name = "panel20";
             this.panel20.Size = new System.Drawing.Size(48, 16);
             this.panel20.TabIndex = 240;
@@ -6926,7 +6926,7 @@ namespace Thetis
             // 
             this.chkBlockTxAnt3.AutoSize = true;
             this.chkBlockTxAnt3.Image = null;
-            this.chkBlockTxAnt3.Location = new System.Drawing.Point(118, 255);
+            this.chkBlockTxAnt3.Location = new System.Drawing.Point(118, 220);
             this.chkBlockTxAnt3.Name = "chkBlockTxAnt3";
             this.chkBlockTxAnt3.Size = new System.Drawing.Size(15, 14);
             this.chkBlockTxAnt3.TabIndex = 236;
@@ -6937,7 +6937,7 @@ namespace Thetis
             // 
             this.chkBlockTxAnt2.AutoSize = true;
             this.chkBlockTxAnt2.Image = null;
-            this.chkBlockTxAnt2.Location = new System.Drawing.Point(102, 255);
+            this.chkBlockTxAnt2.Location = new System.Drawing.Point(102, 220);
             this.chkBlockTxAnt2.Name = "chkBlockTxAnt2";
             this.chkBlockTxAnt2.Size = new System.Drawing.Size(15, 14);
             this.chkBlockTxAnt2.TabIndex = 237;
@@ -6948,7 +6948,7 @@ namespace Thetis
             // 
             this.labelTS257.AutoSize = true;
             this.labelTS257.Image = null;
-            this.labelTS257.Location = new System.Drawing.Point(18, 255);
+            this.labelTS257.Location = new System.Drawing.Point(18, 220);
             this.labelTS257.Name = "labelTS257";
             this.labelTS257.Size = new System.Drawing.Size(58, 13);
             this.labelTS257.TabIndex = 238;
@@ -7033,7 +7033,7 @@ namespace Thetis
             // chkAlex6R1
             // 
             this.chkAlex6R1.Image = null;
-            this.chkAlex6R1.Location = new System.Drawing.Point(15, 222);
+            this.chkAlex6R1.Location = new System.Drawing.Point(15, 187);
             this.chkAlex6R1.Name = "chkAlex6R1";
             this.chkAlex6R1.Size = new System.Drawing.Size(16, 16);
             this.chkAlex6R1.TabIndex = 38;
@@ -7053,7 +7053,7 @@ namespace Thetis
             // chkAlex10XV
             // 
             this.chkAlex10XV.Image = null;
-            this.chkAlex10XV.Location = new System.Drawing.Point(82, 206);
+            this.chkAlex10XV.Location = new System.Drawing.Point(82, 171);
             this.chkAlex10XV.Name = "chkAlex10XV";
             this.chkAlex10XV.Size = new System.Drawing.Size(16, 16);
             this.chkAlex10XV.TabIndex = 37;
@@ -7073,7 +7073,7 @@ namespace Thetis
             // chkAlex6R2
             // 
             this.chkAlex6R2.Image = null;
-            this.chkAlex6R2.Location = new System.Drawing.Point(47, 222);
+            this.chkAlex6R2.Location = new System.Drawing.Point(47, 187);
             this.chkAlex6R2.Name = "chkAlex6R2";
             this.chkAlex6R2.Size = new System.Drawing.Size(16, 16);
             this.chkAlex6R2.TabIndex = 39;
@@ -7093,7 +7093,7 @@ namespace Thetis
             // chkAlex10R2
             // 
             this.chkAlex10R2.Image = null;
-            this.chkAlex10R2.Location = new System.Drawing.Point(47, 206);
+            this.chkAlex10R2.Location = new System.Drawing.Point(47, 171);
             this.chkAlex10R2.Name = "chkAlex10R2";
             this.chkAlex10R2.Size = new System.Drawing.Size(16, 16);
             this.chkAlex10R2.TabIndex = 36;
@@ -7103,7 +7103,7 @@ namespace Thetis
             // chkAlex6XV
             // 
             this.chkAlex6XV.Image = null;
-            this.chkAlex6XV.Location = new System.Drawing.Point(82, 222);
+            this.chkAlex6XV.Location = new System.Drawing.Point(82, 187);
             this.chkAlex6XV.Name = "chkAlex6XV";
             this.chkAlex6XV.Size = new System.Drawing.Size(16, 16);
             this.chkAlex6XV.TabIndex = 40;
@@ -7123,7 +7123,7 @@ namespace Thetis
             // chkAlex10R1
             // 
             this.chkAlex10R1.Image = null;
-            this.chkAlex10R1.Location = new System.Drawing.Point(15, 206);
+            this.chkAlex10R1.Location = new System.Drawing.Point(15, 171);
             this.chkAlex10R1.Name = "chkAlex10R1";
             this.chkAlex10R1.Size = new System.Drawing.Size(16, 16);
             this.chkAlex10R1.TabIndex = 35;
@@ -7133,7 +7133,7 @@ namespace Thetis
             // chkAlex12XV
             // 
             this.chkAlex12XV.Image = null;
-            this.chkAlex12XV.Location = new System.Drawing.Point(82, 190);
+            this.chkAlex12XV.Location = new System.Drawing.Point(82, 155);
             this.chkAlex12XV.Name = "chkAlex12XV";
             this.chkAlex12XV.Size = new System.Drawing.Size(16, 16);
             this.chkAlex12XV.TabIndex = 34;
@@ -7143,7 +7143,7 @@ namespace Thetis
             // chkAlex12R2
             // 
             this.chkAlex12R2.Image = null;
-            this.chkAlex12R2.Location = new System.Drawing.Point(47, 190);
+            this.chkAlex12R2.Location = new System.Drawing.Point(47, 155);
             this.chkAlex12R2.Name = "chkAlex12R2";
             this.chkAlex12R2.Size = new System.Drawing.Size(16, 16);
             this.chkAlex12R2.TabIndex = 33;
@@ -7153,7 +7153,7 @@ namespace Thetis
             // chkAlex12R1
             // 
             this.chkAlex12R1.Image = null;
-            this.chkAlex12R1.Location = new System.Drawing.Point(15, 190);
+            this.chkAlex12R1.Location = new System.Drawing.Point(15, 155);
             this.chkAlex12R1.Name = "chkAlex12R1";
             this.chkAlex12R1.Size = new System.Drawing.Size(16, 16);
             this.chkAlex12R1.TabIndex = 32;
@@ -7458,7 +7458,7 @@ namespace Thetis
             // labelTS5
             // 
             this.labelTS5.Image = null;
-            this.labelTS5.Location = new System.Drawing.Point(26, 235);
+            this.labelTS5.Location = new System.Drawing.Point(26, 200);
             this.labelTS5.Name = "labelTS5";
             this.labelTS5.Size = new System.Drawing.Size(30, 16);
             this.labelTS5.TabIndex = 210;
@@ -7468,7 +7468,7 @@ namespace Thetis
             // labelTS6
             // 
             this.labelTS6.Image = null;
-            this.labelTS6.Location = new System.Drawing.Point(18, 219);
+            this.labelTS6.Location = new System.Drawing.Point(18, 184);
             this.labelTS6.Name = "labelTS6";
             this.labelTS6.Size = new System.Drawing.Size(40, 16);
             this.labelTS6.TabIndex = 209;
@@ -7478,7 +7478,7 @@ namespace Thetis
             // labelTS7
             // 
             this.labelTS7.Image = null;
-            this.labelTS7.Location = new System.Drawing.Point(18, 203);
+            this.labelTS7.Location = new System.Drawing.Point(18, 168);
             this.labelTS7.Name = "labelTS7";
             this.labelTS7.Size = new System.Drawing.Size(40, 16);
             this.labelTS7.TabIndex = 208;
@@ -7488,7 +7488,7 @@ namespace Thetis
             // label17
             // 
             this.label17.Image = null;
-            this.label17.Location = new System.Drawing.Point(18, 187);
+            this.label17.Location = new System.Drawing.Point(18, 152);
             this.label17.Name = "label17";
             this.label17.Size = new System.Drawing.Size(40, 16);
             this.label17.TabIndex = 207;
@@ -7582,7 +7582,7 @@ namespace Thetis
             this.panel11.Controls.Add(this.radAlexR2_6);
             this.panel11.Controls.Add(this.radAlexR1_6);
             this.panel11.Controls.Add(this.radAlexR3_6);
-            this.panel11.Location = new System.Drawing.Point(86, 235);
+            this.panel11.Location = new System.Drawing.Point(86, 200);
             this.panel11.Name = "panel11";
             this.panel11.Size = new System.Drawing.Size(48, 16);
             this.panel11.TabIndex = 52;
@@ -7626,7 +7626,7 @@ namespace Thetis
             this.panel9.Controls.Add(this.radAlexR2_12);
             this.panel9.Controls.Add(this.radAlexR1_12);
             this.panel9.Controls.Add(this.radAlexR3_12);
-            this.panel9.Location = new System.Drawing.Point(86, 203);
+            this.panel9.Location = new System.Drawing.Point(86, 168);
             this.panel9.Name = "panel9";
             this.panel9.Size = new System.Drawing.Size(48, 16);
             this.panel9.TabIndex = 51;
@@ -7670,7 +7670,7 @@ namespace Thetis
             this.panel10.Controls.Add(this.radAlexR2_10);
             this.panel10.Controls.Add(this.radAlexR1_10);
             this.panel10.Controls.Add(this.radAlexR3_10);
-            this.panel10.Location = new System.Drawing.Point(86, 219);
+            this.panel10.Location = new System.Drawing.Point(86, 184);
             this.panel10.Name = "panel10";
             this.panel10.Size = new System.Drawing.Size(48, 16);
             this.panel10.TabIndex = 51;
@@ -7714,7 +7714,7 @@ namespace Thetis
             this.panel8.Controls.Add(this.radAlexR2_15);
             this.panel8.Controls.Add(this.radAlexR1_15);
             this.panel8.Controls.Add(this.radAlexR3_15);
-            this.panel8.Location = new System.Drawing.Point(86, 187);
+            this.panel8.Location = new System.Drawing.Point(86, 152);
             this.panel8.Name = "panel8";
             this.panel8.Size = new System.Drawing.Size(48, 16);
             this.panel8.TabIndex = 50;
@@ -8377,7 +8377,7 @@ namespace Thetis
             this.ucRadioList_Radios.BackColor = System.Drawing.SystemColors.Window;
             this.ucRadioList_Radios.Font = new System.Drawing.Font("Segoe UI", 9F);
             this.ucRadioList_Radios.ForeColor = System.Drawing.SystemColors.WindowText;
-            this.ucRadioList_Radios.Location = new System.Drawing.Point(7, 218);
+            this.ucRadioList_Radios.Location = new System.Drawing.Point(7, 183);
             this.ucRadioList_Radios.Margin = new System.Windows.Forms.Padding(4, 3, 4, 3);
             this.ucRadioList_Radios.Name = "ucRadioList_Radios";
             this.ucRadioList_Radios.Size = new System.Drawing.Size(528, 205);
@@ -8771,7 +8771,7 @@ namespace Thetis
             // 
             this.groupBoxHPSDRHW.Controls.Add(this.pnlAlexApollo);
             this.groupBoxHPSDRHW.Controls.Add(this.pnlGeneralHardwareORION);
-            this.groupBoxHPSDRHW.Location = new System.Drawing.Point(8, 253);
+            this.groupBoxHPSDRHW.Location = new System.Drawing.Point(8, 218);
             this.groupBoxHPSDRHW.Name = "groupBoxHPSDRHW";
             this.groupBoxHPSDRHW.Size = new System.Drawing.Size(160, 184);
             this.groupBoxHPSDRHW.TabIndex = 30;
@@ -9241,7 +9241,7 @@ namespace Thetis
             // grpGeneralProcessPriority
             // 
             this.grpGeneralProcessPriority.Controls.Add(this.comboGeneralProcessPriority);
-            this.grpGeneralProcessPriority.Location = new System.Drawing.Point(91, 367);
+            this.grpGeneralProcessPriority.Location = new System.Drawing.Point(91, 332);
             this.grpGeneralProcessPriority.Name = "grpGeneralProcessPriority";
             this.grpGeneralProcessPriority.Size = new System.Drawing.Size(168, 44);
             this.grpGeneralProcessPriority.TabIndex = 23;
@@ -9305,7 +9305,7 @@ namespace Thetis
             0,
             0,
             0});
-            this.udSpaceMoxDelay.Location = new System.Drawing.Point(93, 228);
+            this.udSpaceMoxDelay.Location = new System.Drawing.Point(93, 193);
             this.udSpaceMoxDelay.Maximum = new decimal(new int[] {
             5000,
             0,
@@ -9331,7 +9331,7 @@ namespace Thetis
             // labelTS521
             // 
             this.labelTS521.Image = null;
-            this.labelTS521.Location = new System.Drawing.Point(8, 225);
+            this.labelTS521.Location = new System.Drawing.Point(8, 190);
             this.labelTS521.Name = "labelTS521";
             this.labelTS521.Size = new System.Drawing.Size(71, 23);
             this.labelTS521.TabIndex = 29;
@@ -9346,7 +9346,7 @@ namespace Thetis
             0,
             0,
             0});
-            this.udRFDelay.Location = new System.Drawing.Point(93, 198);
+            this.udRFDelay.Location = new System.Drawing.Point(93, 163);
             this.udRFDelay.Maximum = new decimal(new int[] {
             500,
             0,
@@ -9405,7 +9405,7 @@ namespace Thetis
             // lblRFDelay
             // 
             this.lblRFDelay.Image = null;
-            this.lblRFDelay.Location = new System.Drawing.Point(8, 195);
+            this.lblRFDelay.Location = new System.Drawing.Point(8, 160);
             this.lblRFDelay.Name = "lblRFDelay";
             this.lblRFDelay.Size = new System.Drawing.Size(60, 23);
             this.lblRFDelay.TabIndex = 23;
@@ -9612,7 +9612,7 @@ namespace Thetis
             this.grpCWDelay.Controls.Add(this.labelTS325);
             this.grpCWDelay.Controls.Add(this.udCWKeyUpDelay);
             this.grpCWDelay.Controls.Add(this.udHWKeyDownDelay);
-            this.grpCWDelay.Location = new System.Drawing.Point(8, 271);
+            this.grpCWDelay.Location = new System.Drawing.Point(8, 236);
             this.grpCWDelay.Name = "grpCWDelay";
             this.grpCWDelay.Size = new System.Drawing.Size(250, 86);
             this.grpCWDelay.TabIndex = 31;
@@ -9794,7 +9794,7 @@ namespace Thetis
             // 
             this.chkCTLimitDragMouseOnly.Enabled = false;
             this.chkCTLimitDragMouseOnly.Image = null;
-            this.chkCTLimitDragMouseOnly.Location = new System.Drawing.Point(155, 238);
+            this.chkCTLimitDragMouseOnly.Location = new System.Drawing.Point(155, 203);
             this.chkCTLimitDragMouseOnly.Name = "chkCTLimitDragMouseOnly";
             this.chkCTLimitDragMouseOnly.Size = new System.Drawing.Size(121, 16);
             this.chkCTLimitDragMouseOnly.TabIndex = 17;
@@ -9806,7 +9806,7 @@ namespace Thetis
             // 
             this.chkCTLimitDragToSpectral.Enabled = false;
             this.chkCTLimitDragToSpectral.Image = null;
-            this.chkCTLimitDragToSpectral.Location = new System.Drawing.Point(34, 238);
+            this.chkCTLimitDragToSpectral.Location = new System.Drawing.Point(34, 203);
             this.chkCTLimitDragToSpectral.Name = "chkCTLimitDragToSpectral";
             this.chkCTLimitDragToSpectral.Size = new System.Drawing.Size(117, 16);
             this.chkCTLimitDragToSpectral.TabIndex = 16;
@@ -9817,7 +9817,7 @@ namespace Thetis
             // chkTuneStepPerModeRX1
             // 
             this.chkTuneStepPerModeRX1.Image = null;
-            this.chkTuneStepPerModeRX1.Location = new System.Drawing.Point(16, 378);
+            this.chkTuneStepPerModeRX1.Location = new System.Drawing.Point(16, 343);
             this.chkTuneStepPerModeRX1.Name = "chkTuneStepPerModeRX1";
             this.chkTuneStepPerModeRX1.Size = new System.Drawing.Size(240, 16);
             this.chkTuneStepPerModeRX1.TabIndex = 15;
@@ -9830,7 +9830,7 @@ namespace Thetis
             // chkVFOSyncLinksCTUN
             // 
             this.chkVFOSyncLinksCTUN.Image = null;
-            this.chkVFOSyncLinksCTUN.Location = new System.Drawing.Point(16, 358);
+            this.chkVFOSyncLinksCTUN.Location = new System.Drawing.Point(16, 323);
             this.chkVFOSyncLinksCTUN.Name = "chkVFOSyncLinksCTUN";
             this.chkVFOSyncLinksCTUN.Size = new System.Drawing.Size(240, 16);
             this.chkVFOSyncLinksCTUN.TabIndex = 14;
@@ -9845,7 +9845,7 @@ namespace Thetis
             this.chkReverseShiftZoomModifier.AutoSize = true;
             this.chkReverseShiftZoomModifier.Enabled = false;
             this.chkReverseShiftZoomModifier.Image = null;
-            this.chkReverseShiftZoomModifier.Location = new System.Drawing.Point(34, 338);
+            this.chkReverseShiftZoomModifier.Location = new System.Drawing.Point(34, 303);
             this.chkReverseShiftZoomModifier.Name = "chkReverseShiftZoomModifier";
             this.chkReverseShiftZoomModifier.Size = new System.Drawing.Size(66, 17);
             this.chkReverseShiftZoomModifier.TabIndex = 13;
@@ -9857,7 +9857,7 @@ namespace Thetis
             // chkZoomShiftModifier
             // 
             this.chkZoomShiftModifier.Image = null;
-            this.chkZoomShiftModifier.Location = new System.Drawing.Point(16, 318);
+            this.chkZoomShiftModifier.Location = new System.Drawing.Point(16, 283);
             this.chkZoomShiftModifier.Name = "chkZoomShiftModifier";
             this.chkZoomShiftModifier.Size = new System.Drawing.Size(240, 16);
             this.chkZoomShiftModifier.TabIndex = 12;
@@ -9869,7 +9869,7 @@ namespace Thetis
             // chkITSync
             // 
             this.chkITSync.Image = null;
-            this.chkITSync.Location = new System.Drawing.Point(16, 298);
+            this.chkITSync.Location = new System.Drawing.Point(16, 263);
             this.chkITSync.Name = "chkITSync";
             this.chkITSync.Size = new System.Drawing.Size(240, 16);
             this.chkITSync.TabIndex = 11;
@@ -9881,7 +9881,7 @@ namespace Thetis
             // chkWheelTunesOutsideSpectral
             // 
             this.chkWheelTunesOutsideSpectral.Image = null;
-            this.chkWheelTunesOutsideSpectral.Location = new System.Drawing.Point(16, 278);
+            this.chkWheelTunesOutsideSpectral.Location = new System.Drawing.Point(16, 243);
             this.chkWheelTunesOutsideSpectral.Name = "chkWheelTunesOutsideSpectral";
             this.chkWheelTunesOutsideSpectral.Size = new System.Drawing.Size(240, 16);
             this.chkWheelTunesOutsideSpectral.TabIndex = 11;
@@ -9892,7 +9892,7 @@ namespace Thetis
             // chkWheelReverse
             // 
             this.chkWheelReverse.Image = null;
-            this.chkWheelReverse.Location = new System.Drawing.Point(16, 258);
+            this.chkWheelReverse.Location = new System.Drawing.Point(16, 223);
             this.chkWheelReverse.Name = "chkWheelReverse";
             this.chkWheelReverse.Size = new System.Drawing.Size(240, 16);
             this.chkWheelReverse.TabIndex = 10;
@@ -9903,7 +9903,7 @@ namespace Thetis
             // chkClickTuneDrag
             // 
             this.chkClickTuneDrag.Image = null;
-            this.chkClickTuneDrag.Location = new System.Drawing.Point(16, 218);
+            this.chkClickTuneDrag.Location = new System.Drawing.Point(16, 183);
             this.chkClickTuneDrag.Name = "chkClickTuneDrag";
             this.chkClickTuneDrag.Size = new System.Drawing.Size(240, 16);
             this.chkClickTuneDrag.TabIndex = 8;
@@ -9914,7 +9914,7 @@ namespace Thetis
             // chkShowCTHLine
             // 
             this.chkShowCTHLine.Image = null;
-            this.chkShowCTHLine.Location = new System.Drawing.Point(16, 198);
+            this.chkShowCTHLine.Location = new System.Drawing.Point(16, 163);
             this.chkShowCTHLine.Name = "chkShowCTHLine";
             this.chkShowCTHLine.Size = new System.Drawing.Size(240, 16);
             this.chkShowCTHLine.TabIndex = 7;
@@ -10123,7 +10123,7 @@ namespace Thetis
             this.groupBoxTS34.Controls.Add(this.labelTS160);
             this.groupBoxTS34.Controls.Add(this.radBelow144);
             this.groupBoxTS34.Controls.Add(this.radBelow30);
-            this.groupBoxTS34.Location = new System.Drawing.Point(180, 279);
+            this.groupBoxTS34.Location = new System.Drawing.Point(180, 244);
             this.groupBoxTS34.Name = "groupBoxTS34";
             this.groupBoxTS34.Size = new System.Drawing.Size(252, 120);
             this.groupBoxTS34.TabIndex = 88;
@@ -10353,7 +10353,7 @@ namespace Thetis
             this.groupBoxTS32.Controls.Add(this.chkToTMox);
             this.groupBoxTS32.Controls.Add(this.lblMoxTotSec);
             this.groupBoxTS32.Controls.Add(this.udMoxToTSeconds);
-            this.groupBoxTS32.Location = new System.Drawing.Point(8, 279);
+            this.groupBoxTS32.Location = new System.Drawing.Point(8, 244);
             this.groupBoxTS32.Name = "groupBoxTS32";
             this.groupBoxTS32.Size = new System.Drawing.Size(166, 120);
             this.groupBoxTS32.TabIndex = 39;
@@ -10539,7 +10539,7 @@ namespace Thetis
             this.chkQuickSplitPanAudioFlip.AutoSize = true;
             this.chkQuickSplitPanAudioFlip.Enabled = false;
             this.chkQuickSplitPanAudioFlip.Image = null;
-            this.chkQuickSplitPanAudioFlip.Location = new System.Drawing.Point(35, 198);
+            this.chkQuickSplitPanAudioFlip.Location = new System.Drawing.Point(35, 163);
             this.chkQuickSplitPanAudioFlip.Name = "chkQuickSplitPanAudioFlip";
             this.chkQuickSplitPanAudioFlip.Size = new System.Drawing.Size(42, 17);
             this.chkQuickSplitPanAudioFlip.TabIndex = 47;
@@ -10998,7 +10998,7 @@ namespace Thetis
             // 
             this.lblQSOTimerSecs.AutoSize = true;
             this.lblQSOTimerSecs.Image = null;
-            this.lblQSOTimerSecs.Location = new System.Drawing.Point(51, 226);
+            this.lblQSOTimerSecs.Location = new System.Drawing.Point(51, 191);
             this.lblQSOTimerSecs.Name = "lblQSOTimerSecs";
             this.lblQSOTimerSecs.Size = new System.Drawing.Size(29, 13);
             this.lblQSOTimerSecs.TabIndex = 8;
@@ -11008,7 +11008,7 @@ namespace Thetis
             // 
             this.lblQSOTimerMins.AutoSize = true;
             this.lblQSOTimerMins.Image = null;
-            this.lblQSOTimerMins.Location = new System.Drawing.Point(6, 226);
+            this.lblQSOTimerMins.Location = new System.Drawing.Point(6, 191);
             this.lblQSOTimerMins.Name = "lblQSOTimerMins";
             this.lblQSOTimerMins.Size = new System.Drawing.Size(28, 13);
             this.lblQSOTimerMins.TabIndex = 7;
@@ -11021,7 +11021,7 @@ namespace Thetis
             0,
             0,
             0});
-            this.udQSOTimerSeconds.Location = new System.Drawing.Point(54, 203);
+            this.udQSOTimerSeconds.Location = new System.Drawing.Point(54, 168);
             this.udQSOTimerSeconds.Maximum = new decimal(new int[] {
             59,
             0,
@@ -11052,7 +11052,7 @@ namespace Thetis
             0,
             0,
             0});
-            this.udQSOTimerMinutes.Location = new System.Drawing.Point(8, 203);
+            this.udQSOTimerMinutes.Location = new System.Drawing.Point(8, 168);
             this.udQSOTimerMinutes.Maximum = new decimal(new int[] {
             59,
             0,
@@ -11330,7 +11330,7 @@ namespace Thetis
             // lblCourtesyToneStartVolume
             // 
             this.lblCourtesyToneStartVolume.AutoSize = true;
-            this.lblCourtesyToneStartVolume.Location = new System.Drawing.Point(27, 195);
+            this.lblCourtesyToneStartVolume.Location = new System.Drawing.Point(27, 160);
             this.lblCourtesyToneStartVolume.Name = "lblCourtesyToneStartVolume";
             this.lblCourtesyToneStartVolume.Size = new System.Drawing.Size(76, 15);
             this.lblCourtesyToneStartVolume.TabIndex = 12;
@@ -11344,7 +11344,7 @@ namespace Thetis
             0,
             0,
             0});
-            this.nudCourtesyToneStartVolume.Location = new System.Drawing.Point(118, 191);
+            this.nudCourtesyToneStartVolume.Location = new System.Drawing.Point(118, 156);
             this.nudCourtesyToneStartVolume.Maximum = new decimal(new int[] {
             20,
             0,
@@ -12203,7 +12203,7 @@ namespace Thetis
             this.labelTS483.AutoSize = true;
             this.labelTS483.Font = new System.Drawing.Font("Microsoft Sans Serif", 6.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.labelTS483.Image = null;
-            this.labelTS483.Location = new System.Drawing.Point(10, 315);
+            this.labelTS483.Location = new System.Drawing.Point(10, 280);
             this.labelTS483.Name = "labelTS483";
             this.labelTS483.Size = new System.Drawing.Size(309, 12);
             this.labelTS483.TabIndex = 50;
@@ -12224,7 +12224,7 @@ namespace Thetis
             // 
             // txtAutoLaunchFile_9
             // 
-            this.txtAutoLaunchFile_9.Location = new System.Drawing.Point(35, 291);
+            this.txtAutoLaunchFile_9.Location = new System.Drawing.Point(35, 256);
             this.txtAutoLaunchFile_9.Name = "txtAutoLaunchFile_9";
             this.txtAutoLaunchFile_9.Size = new System.Drawing.Size(395, 20);
             this.txtAutoLaunchFile_9.TabIndex = 28;
@@ -12235,7 +12235,7 @@ namespace Thetis
             // 
             this.chkAutoLaunch_9.AutoSize = true;
             this.chkAutoLaunch_9.Image = null;
-            this.chkAutoLaunch_9.Location = new System.Drawing.Point(13, 294);
+            this.chkAutoLaunch_9.Location = new System.Drawing.Point(13, 259);
             this.chkAutoLaunch_9.Name = "chkAutoLaunch_9";
             this.chkAutoLaunch_9.Size = new System.Drawing.Size(15, 14);
             this.chkAutoLaunch_9.TabIndex = 27;
@@ -12258,7 +12258,7 @@ namespace Thetis
             // 
             // txtAutoLaunchFile_8
             // 
-            this.txtAutoLaunchFile_8.Location = new System.Drawing.Point(35, 265);
+            this.txtAutoLaunchFile_8.Location = new System.Drawing.Point(35, 230);
             this.txtAutoLaunchFile_8.Name = "txtAutoLaunchFile_8";
             this.txtAutoLaunchFile_8.Size = new System.Drawing.Size(395, 20);
             this.txtAutoLaunchFile_8.TabIndex = 25;
@@ -12269,7 +12269,7 @@ namespace Thetis
             // 
             this.chkAutoLaunch_8.AutoSize = true;
             this.chkAutoLaunch_8.Image = null;
-            this.chkAutoLaunch_8.Location = new System.Drawing.Point(13, 268);
+            this.chkAutoLaunch_8.Location = new System.Drawing.Point(13, 233);
             this.chkAutoLaunch_8.Name = "chkAutoLaunch_8";
             this.chkAutoLaunch_8.Size = new System.Drawing.Size(15, 14);
             this.chkAutoLaunch_8.TabIndex = 24;
@@ -12292,7 +12292,7 @@ namespace Thetis
             // 
             // txtAutoLaunchFile_7
             // 
-            this.txtAutoLaunchFile_7.Location = new System.Drawing.Point(35, 239);
+            this.txtAutoLaunchFile_7.Location = new System.Drawing.Point(35, 204);
             this.txtAutoLaunchFile_7.Name = "txtAutoLaunchFile_7";
             this.txtAutoLaunchFile_7.Size = new System.Drawing.Size(395, 20);
             this.txtAutoLaunchFile_7.TabIndex = 22;
@@ -12303,7 +12303,7 @@ namespace Thetis
             // 
             this.chkAutoLaunch_7.AutoSize = true;
             this.chkAutoLaunch_7.Image = null;
-            this.chkAutoLaunch_7.Location = new System.Drawing.Point(13, 242);
+            this.chkAutoLaunch_7.Location = new System.Drawing.Point(13, 207);
             this.chkAutoLaunch_7.Name = "chkAutoLaunch_7";
             this.chkAutoLaunch_7.Size = new System.Drawing.Size(15, 14);
             this.chkAutoLaunch_7.TabIndex = 21;
@@ -12326,7 +12326,7 @@ namespace Thetis
             // 
             // txtAutoLaunchFile_6
             // 
-            this.txtAutoLaunchFile_6.Location = new System.Drawing.Point(35, 213);
+            this.txtAutoLaunchFile_6.Location = new System.Drawing.Point(35, 178);
             this.txtAutoLaunchFile_6.Name = "txtAutoLaunchFile_6";
             this.txtAutoLaunchFile_6.Size = new System.Drawing.Size(395, 20);
             this.txtAutoLaunchFile_6.TabIndex = 19;
@@ -12337,7 +12337,7 @@ namespace Thetis
             // 
             this.chkAutoLaunch_6.AutoSize = true;
             this.chkAutoLaunch_6.Image = null;
-            this.chkAutoLaunch_6.Location = new System.Drawing.Point(13, 216);
+            this.chkAutoLaunch_6.Location = new System.Drawing.Point(13, 181);
             this.chkAutoLaunch_6.Name = "chkAutoLaunch_6";
             this.chkAutoLaunch_6.Size = new System.Drawing.Size(15, 14);
             this.chkAutoLaunch_6.TabIndex = 18;
@@ -12360,7 +12360,7 @@ namespace Thetis
             // 
             // txtAutoLaunchFile_5
             // 
-            this.txtAutoLaunchFile_5.Location = new System.Drawing.Point(35, 187);
+            this.txtAutoLaunchFile_5.Location = new System.Drawing.Point(35, 152);
             this.txtAutoLaunchFile_5.Name = "txtAutoLaunchFile_5";
             this.txtAutoLaunchFile_5.Size = new System.Drawing.Size(395, 20);
             this.txtAutoLaunchFile_5.TabIndex = 16;
@@ -12371,7 +12371,7 @@ namespace Thetis
             // 
             this.chkAutoLaunch_5.AutoSize = true;
             this.chkAutoLaunch_5.Image = null;
-            this.chkAutoLaunch_5.Location = new System.Drawing.Point(13, 190);
+            this.chkAutoLaunch_5.Location = new System.Drawing.Point(13, 155);
             this.chkAutoLaunch_5.Name = "chkAutoLaunch_5";
             this.chkAutoLaunch_5.Size = new System.Drawing.Size(15, 14);
             this.chkAutoLaunch_5.TabIndex = 15;
@@ -12575,7 +12575,7 @@ namespace Thetis
             // 
             this.chkShowFormStartup_bandstack.AutoSize = true;
             this.chkShowFormStartup_bandstack.Image = null;
-            this.chkShowFormStartup_bandstack.Location = new System.Drawing.Point(13, 362);
+            this.chkShowFormStartup_bandstack.Location = new System.Drawing.Point(13, 327);
             this.chkShowFormStartup_bandstack.Name = "chkShowFormStartup_bandstack";
             this.chkShowFormStartup_bandstack.Size = new System.Drawing.Size(188, 17);
             this.chkShowFormStartup_bandstack.TabIndex = 49;
@@ -12588,7 +12588,7 @@ namespace Thetis
             // 
             this.chkShowFormStartup_finder.AutoSize = true;
             this.chkShowFormStartup_finder.Image = null;
-            this.chkShowFormStartup_finder.Location = new System.Drawing.Point(13, 339);
+            this.chkShowFormStartup_finder.Location = new System.Drawing.Point(13, 304);
             this.chkShowFormStartup_finder.Name = "chkShowFormStartup_finder";
             this.chkShowFormStartup_finder.Size = new System.Drawing.Size(166, 17);
             this.chkShowFormStartup_finder.TabIndex = 48;
@@ -12601,7 +12601,7 @@ namespace Thetis
             // 
             this.chkShowFormStartup_wb.AutoSize = true;
             this.chkShowFormStartup_wb.Image = null;
-            this.chkShowFormStartup_wb.Location = new System.Drawing.Point(13, 316);
+            this.chkShowFormStartup_wb.Location = new System.Drawing.Point(13, 281);
             this.chkShowFormStartup_wb.Name = "chkShowFormStartup_wb";
             this.chkShowFormStartup_wb.Size = new System.Drawing.Size(155, 17);
             this.chkShowFormStartup_wb.TabIndex = 47;
@@ -12614,7 +12614,7 @@ namespace Thetis
             // 
             this.chkShowFormStartup_ra.AutoSize = true;
             this.chkShowFormStartup_ra.Image = null;
-            this.chkShowFormStartup_ra.Location = new System.Drawing.Point(13, 293);
+            this.chkShowFormStartup_ra.Location = new System.Drawing.Point(13, 258);
             this.chkShowFormStartup_ra.Name = "chkShowFormStartup_ra";
             this.chkShowFormStartup_ra.Size = new System.Drawing.Size(152, 17);
             this.chkShowFormStartup_ra.TabIndex = 46;
@@ -12627,7 +12627,7 @@ namespace Thetis
             // 
             this.chkShowFormStartup_diversity.AutoSize = true;
             this.chkShowFormStartup_diversity.Image = null;
-            this.chkShowFormStartup_diversity.Location = new System.Drawing.Point(13, 247);
+            this.chkShowFormStartup_diversity.Location = new System.Drawing.Point(13, 212);
             this.chkShowFormStartup_diversity.Name = "chkShowFormStartup_diversity";
             this.chkShowFormStartup_diversity.Size = new System.Drawing.Size(177, 17);
             this.chkShowFormStartup_diversity.TabIndex = 44;
@@ -12640,7 +12640,7 @@ namespace Thetis
             // 
             this.chkShowFormStartup_cwx.AutoSize = true;
             this.chkShowFormStartup_cwx.Image = null;
-            this.chkShowFormStartup_cwx.Location = new System.Drawing.Point(13, 224);
+            this.chkShowFormStartup_cwx.Location = new System.Drawing.Point(13, 189);
             this.chkShowFormStartup_cwx.Name = "chkShowFormStartup_cwx";
             this.chkShowFormStartup_cwx.Size = new System.Drawing.Size(162, 17);
             this.chkShowFormStartup_cwx.TabIndex = 43;
@@ -12653,7 +12653,7 @@ namespace Thetis
             // 
             this.chkShowFormStartup_xvtr.AutoSize = true;
             this.chkShowFormStartup_xvtr.Image = null;
-            this.chkShowFormStartup_xvtr.Location = new System.Drawing.Point(13, 201);
+            this.chkShowFormStartup_xvtr.Location = new System.Drawing.Point(13, 166);
             this.chkShowFormStartup_xvtr.Name = "chkShowFormStartup_xvtr";
             this.chkShowFormStartup_xvtr.Size = new System.Drawing.Size(166, 17);
             this.chkShowFormStartup_xvtr.TabIndex = 42;
@@ -12960,7 +12960,7 @@ namespace Thetis
             this.grpHPSDRFreqCalDbg.Controls.Add(this.btnHPSDRFreqCalReset);
             this.grpHPSDRFreqCalDbg.Controls.Add(this.udHPSDRFreqCorrectFactor);
             this.grpHPSDRFreqCalDbg.Controls.Add(this.labelTS10);
-            this.grpHPSDRFreqCalDbg.Location = new System.Drawing.Point(8, 206);
+            this.grpHPSDRFreqCalDbg.Location = new System.Drawing.Point(8, 171);
             this.grpHPSDRFreqCalDbg.Name = "grpHPSDRFreqCalDbg";
             this.grpHPSDRFreqCalDbg.Size = new System.Drawing.Size(168, 194);
             this.grpHPSDRFreqCalDbg.TabIndex = 11;
@@ -12969,7 +12969,7 @@ namespace Thetis
             // 
             // btnHPSDRFreqCalReset10MHz
             // 
-            this.btnHPSDRFreqCalReset10MHz.Location = new System.Drawing.Point(44, 194);
+            this.btnHPSDRFreqCalReset10MHz.Location = new System.Drawing.Point(44, 159);
             this.btnHPSDRFreqCalReset10MHz.Name = "btnHPSDRFreqCalReset10MHz";
             this.btnHPSDRFreqCalReset10MHz.Size = new System.Drawing.Size(75, 23);
             this.btnHPSDRFreqCalReset10MHz.TabIndex = 5;
@@ -13112,7 +13112,7 @@ namespace Thetis
             0,
             0,
             0});
-            this.ud6mRx2LNAGainOffset.Location = new System.Drawing.Point(101, 213);
+            this.ud6mRx2LNAGainOffset.Location = new System.Drawing.Point(101, 178);
             this.ud6mRx2LNAGainOffset.Maximum = new decimal(new int[] {
             25,
             0,
@@ -13139,7 +13139,7 @@ namespace Thetis
             // lblRx26mLNA
             // 
             this.lblRx26mLNA.Image = null;
-            this.lblRx26mLNA.Location = new System.Drawing.Point(8, 210);
+            this.lblRx26mLNA.Location = new System.Drawing.Point(8, 175);
             this.lblRx26mLNA.Name = "lblRx26mLNA";
             this.lblRx26mLNA.Size = new System.Drawing.Size(88, 23);
             this.lblRx26mLNA.TabIndex = 17;
@@ -13154,7 +13154,7 @@ namespace Thetis
             0,
             0,
             0});
-            this.ud6mLNAGainOffset.Location = new System.Drawing.Point(101, 190);
+            this.ud6mLNAGainOffset.Location = new System.Drawing.Point(101, 155);
             this.ud6mLNAGainOffset.Maximum = new decimal(new int[] {
             25,
             0,
@@ -13181,7 +13181,7 @@ namespace Thetis
             // labelTS324
             // 
             this.labelTS324.Image = null;
-            this.labelTS324.Location = new System.Drawing.Point(8, 187);
+            this.labelTS324.Location = new System.Drawing.Point(8, 152);
             this.labelTS324.Name = "labelTS324";
             this.labelTS324.Size = new System.Drawing.Size(88, 23);
             this.labelTS324.TabIndex = 13;
@@ -13385,7 +13385,7 @@ namespace Thetis
             this.groupBoxTS49.Controls.Add(this.txtFilter_other_frequencies);
             this.groupBoxTS49.Controls.Add(this.txtFilter_cw_frequencies);
             this.groupBoxTS49.Controls.Add(this.txtFilter_sideband_frequencies);
-            this.groupBoxTS49.Location = new System.Drawing.Point(8, 261);
+            this.groupBoxTS49.Location = new System.Drawing.Point(8, 226);
             this.groupBoxTS49.Name = "groupBoxTS49";
             this.groupBoxTS49.Size = new System.Drawing.Size(411, 109);
             this.groupBoxTS49.TabIndex = 32;
@@ -13489,7 +13489,7 @@ namespace Thetis
             // 
             this.chkLimitFilterEdgesToSidebands.AutoSize = true;
             this.chkLimitFilterEdgesToSidebands.Image = null;
-            this.chkLimitFilterEdgesToSidebands.Location = new System.Drawing.Point(19, 233);
+            this.chkLimitFilterEdgesToSidebands.Location = new System.Drawing.Point(19, 198);
             this.chkLimitFilterEdgesToSidebands.Name = "chkLimitFilterEdgesToSidebands";
             this.chkLimitFilterEdgesToSidebands.Size = new System.Drawing.Size(164, 17);
             this.chkLimitFilterEdgesToSidebands.TabIndex = 31;
@@ -13880,7 +13880,7 @@ namespace Thetis
             this.pnlP1_adcs.Controls.Add(this.grpP1DDC2ADC);
             this.pnlP1_adcs.Controls.Add(this.grpP1DDC4ADC);
             this.pnlP1_adcs.Controls.Add(this.grpP1DDC3ADC);
-            this.pnlP1_adcs.Location = new System.Drawing.Point(19, 283);
+            this.pnlP1_adcs.Location = new System.Drawing.Point(19, 248);
             this.pnlP1_adcs.Name = "pnlP1_adcs";
             this.pnlP1_adcs.Size = new System.Drawing.Size(676, 148);
             this.pnlP1_adcs.TabIndex = 112;
@@ -14709,7 +14709,7 @@ namespace Thetis
             // 
             this.lblRxDDC2.BackColor = System.Drawing.SystemColors.ControlDark;
             this.lblRxDDC2.Image = null;
-            this.lblRxDDC2.Location = new System.Drawing.Point(266, 195);
+            this.lblRxDDC2.Location = new System.Drawing.Point(266, 160);
             this.lblRxDDC2.Name = "lblRxDDC2";
             this.lblRxDDC2.Size = new System.Drawing.Size(60, 85);
             this.lblRxDDC2.TabIndex = 24;
@@ -14720,7 +14720,7 @@ namespace Thetis
             // 
             this.lblRxDDC1.BackColor = System.Drawing.SystemColors.ControlDark;
             this.lblRxDDC1.Image = null;
-            this.lblRxDDC1.Location = new System.Drawing.Point(196, 195);
+            this.lblRxDDC1.Location = new System.Drawing.Point(196, 160);
             this.lblRxDDC1.Name = "lblRxDDC1";
             this.lblRxDDC1.Size = new System.Drawing.Size(60, 85);
             this.lblRxDDC1.TabIndex = 23;
@@ -14731,7 +14731,7 @@ namespace Thetis
             // 
             this.lblRxDDC0.BackColor = System.Drawing.SystemColors.ControlDark;
             this.lblRxDDC0.Image = null;
-            this.lblRxDDC0.Location = new System.Drawing.Point(126, 195);
+            this.lblRxDDC0.Location = new System.Drawing.Point(126, 160);
             this.lblRxDDC0.Name = "lblRxDDC0";
             this.lblRxDDC0.Size = new System.Drawing.Size(60, 85);
             this.lblRxDDC0.TabIndex = 22;
@@ -14853,7 +14853,7 @@ namespace Thetis
             // 
             this.labelTS577.AutoSize = true;
             this.labelTS577.Image = null;
-            this.labelTS577.Location = new System.Drawing.Point(5, 242);
+            this.labelTS577.Location = new System.Drawing.Point(5, 207);
             this.labelTS577.Name = "labelTS577";
             this.labelTS577.Size = new System.Drawing.Size(31, 13);
             this.labelTS577.TabIndex = 46;
@@ -14863,7 +14863,7 @@ namespace Thetis
             // 
             this.labelTS582.AutoSize = true;
             this.labelTS582.Image = null;
-            this.labelTS582.Location = new System.Drawing.Point(5, 215);
+            this.labelTS582.Location = new System.Drawing.Point(5, 180);
             this.labelTS582.Name = "labelTS582";
             this.labelTS582.Size = new System.Drawing.Size(31, 13);
             this.labelTS582.TabIndex = 45;
@@ -14873,7 +14873,7 @@ namespace Thetis
             // 
             this.labelTS583.AutoSize = true;
             this.labelTS583.Image = null;
-            this.labelTS583.Location = new System.Drawing.Point(5, 188);
+            this.labelTS583.Location = new System.Drawing.Point(5, 153);
             this.labelTS583.Name = "labelTS583";
             this.labelTS583.Size = new System.Drawing.Size(31, 13);
             this.labelTS583.TabIndex = 44;
@@ -14923,7 +14923,7 @@ namespace Thetis
             // 
             this.chkPin7RXPAHF.AutoSize = true;
             this.chkPin7RXPAHF.Image = null;
-            this.chkPin7RXPAHF.Location = new System.Drawing.Point(42, 244);
+            this.chkPin7RXPAHF.Location = new System.Drawing.Point(42, 209);
             this.chkPin7RXPAHF.Name = "chkPin7RXPAHF";
             this.chkPin7RXPAHF.Size = new System.Drawing.Size(15, 14);
             this.chkPin7RXPAHF.TabIndex = 39;
@@ -14946,7 +14946,7 @@ namespace Thetis
             // 
             this.chkPin6RXPAHF.AutoSize = true;
             this.chkPin6RXPAHF.Image = null;
-            this.chkPin6RXPAHF.Location = new System.Drawing.Point(42, 217);
+            this.chkPin6RXPAHF.Location = new System.Drawing.Point(42, 182);
             this.chkPin6RXPAHF.Name = "chkPin6RXPAHF";
             this.chkPin6RXPAHF.Size = new System.Drawing.Size(15, 14);
             this.chkPin6RXPAHF.TabIndex = 38;
@@ -14972,7 +14972,7 @@ namespace Thetis
             // 
             this.chkPin5RXPAHF.AutoSize = true;
             this.chkPin5RXPAHF.Image = null;
-            this.chkPin5RXPAHF.Location = new System.Drawing.Point(42, 189);
+            this.chkPin5RXPAHF.Location = new System.Drawing.Point(42, 154);
             this.chkPin5RXPAHF.Name = "chkPin5RXPAHF";
             this.chkPin5RXPAHF.Size = new System.Drawing.Size(15, 14);
             this.chkPin5RXPAHF.TabIndex = 37;
@@ -15024,7 +15024,7 @@ namespace Thetis
             // 
             this.chkPin7TXPAHF.AutoSize = true;
             this.chkPin7TXPAHF.Image = null;
-            this.chkPin7TXPAHF.Location = new System.Drawing.Point(82, 244);
+            this.chkPin7TXPAHF.Location = new System.Drawing.Point(82, 209);
             this.chkPin7TXPAHF.Name = "chkPin7TXPAHF";
             this.chkPin7TXPAHF.Size = new System.Drawing.Size(15, 14);
             this.chkPin7TXPAHF.TabIndex = 31;
@@ -15047,7 +15047,7 @@ namespace Thetis
             // 
             this.chkPin6TXPAHF.AutoSize = true;
             this.chkPin6TXPAHF.Image = null;
-            this.chkPin6TXPAHF.Location = new System.Drawing.Point(82, 217);
+            this.chkPin6TXPAHF.Location = new System.Drawing.Point(82, 182);
             this.chkPin6TXPAHF.Name = "chkPin6TXPAHF";
             this.chkPin6TXPAHF.Size = new System.Drawing.Size(15, 14);
             this.chkPin6TXPAHF.TabIndex = 30;
@@ -15073,7 +15073,7 @@ namespace Thetis
             // 
             this.chkPin5TXPAHF.AutoSize = true;
             this.chkPin5TXPAHF.Image = null;
-            this.chkPin5TXPAHF.Location = new System.Drawing.Point(82, 189);
+            this.chkPin5TXPAHF.Location = new System.Drawing.Point(82, 154);
             this.chkPin5TXPAHF.Name = "chkPin5TXPAHF";
             this.chkPin5TXPAHF.Size = new System.Drawing.Size(15, 14);
             this.chkPin5TXPAHF.TabIndex = 29;
@@ -15145,7 +15145,7 @@ namespace Thetis
             this.grpOCPinState.Controls.Add(this.labelTS574);
             this.grpOCPinState.Controls.Add(this.labelTS575);
             this.grpOCPinState.Controls.Add(this.ucOCPinsLedStripHF);
-            this.grpOCPinState.Location = new System.Drawing.Point(12, 339);
+            this.grpOCPinState.Location = new System.Drawing.Point(12, 304);
             this.grpOCPinState.Name = "grpOCPinState";
             this.grpOCPinState.Size = new System.Drawing.Size(131, 65);
             this.grpOCPinState.TabIndex = 12;
@@ -15267,7 +15267,7 @@ namespace Thetis
             "Mox/2Tone",
             "Tun/2Tone",
             "Mox/Tune/2Tone"});
-            this.comboPin7TXActionHF.Location = new System.Drawing.Point(50, 230);
+            this.comboPin7TXActionHF.Location = new System.Drawing.Point(50, 195);
             this.comboPin7TXActionHF.Name = "comboPin7TXActionHF";
             this.comboPin7TXActionHF.Size = new System.Drawing.Size(124, 21);
             this.comboPin7TXActionHF.TabIndex = 24;
@@ -15277,7 +15277,7 @@ namespace Thetis
             // 
             this.labelTS552.AutoSize = true;
             this.labelTS552.Image = null;
-            this.labelTS552.Location = new System.Drawing.Point(13, 233);
+            this.labelTS552.Location = new System.Drawing.Point(13, 198);
             this.labelTS552.Name = "labelTS552";
             this.labelTS552.Size = new System.Drawing.Size(31, 13);
             this.labelTS552.TabIndex = 23;
@@ -15295,7 +15295,7 @@ namespace Thetis
             "Mox/2Tone",
             "Tun/2Tone",
             "Mox/Tune/2Tone"});
-            this.comboPin6TXActionHF.Location = new System.Drawing.Point(50, 203);
+            this.comboPin6TXActionHF.Location = new System.Drawing.Point(50, 168);
             this.comboPin6TXActionHF.Name = "comboPin6TXActionHF";
             this.comboPin6TXActionHF.Size = new System.Drawing.Size(124, 21);
             this.comboPin6TXActionHF.TabIndex = 22;
@@ -15305,7 +15305,7 @@ namespace Thetis
             // 
             this.labelTS553.AutoSize = true;
             this.labelTS553.Image = null;
-            this.labelTS553.Location = new System.Drawing.Point(13, 206);
+            this.labelTS553.Location = new System.Drawing.Point(13, 171);
             this.labelTS553.Name = "labelTS553";
             this.labelTS553.Size = new System.Drawing.Size(31, 13);
             this.labelTS553.TabIndex = 21;
@@ -15713,7 +15713,7 @@ namespace Thetis
             // labelTS28
             // 
             this.labelTS28.Image = null;
-            this.labelTS28.Location = new System.Drawing.Point(6, 252);
+            this.labelTS28.Location = new System.Drawing.Point(6, 217);
             this.labelTS28.Name = "labelTS28";
             this.labelTS28.Size = new System.Drawing.Size(32, 16);
             this.labelTS28.TabIndex = 198;
@@ -15723,7 +15723,7 @@ namespace Thetis
             // labelTS29
             // 
             this.labelTS29.Image = null;
-            this.labelTS29.Location = new System.Drawing.Point(6, 236);
+            this.labelTS29.Location = new System.Drawing.Point(6, 201);
             this.labelTS29.Name = "labelTS29";
             this.labelTS29.Size = new System.Drawing.Size(32, 16);
             this.labelTS29.TabIndex = 197;
@@ -15733,7 +15733,7 @@ namespace Thetis
             // labelTS30
             // 
             this.labelTS30.Image = null;
-            this.labelTS30.Location = new System.Drawing.Point(6, 220);
+            this.labelTS30.Location = new System.Drawing.Point(6, 185);
             this.labelTS30.Name = "labelTS30";
             this.labelTS30.Size = new System.Drawing.Size(32, 16);
             this.labelTS30.TabIndex = 196;
@@ -15743,7 +15743,7 @@ namespace Thetis
             // labelTS31
             // 
             this.labelTS31.Image = null;
-            this.labelTS31.Location = new System.Drawing.Point(6, 204);
+            this.labelTS31.Location = new System.Drawing.Point(6, 169);
             this.labelTS31.Name = "labelTS31";
             this.labelTS31.Size = new System.Drawing.Size(32, 16);
             this.labelTS31.TabIndex = 195;
@@ -15753,7 +15753,7 @@ namespace Thetis
             // labelTS32
             // 
             this.labelTS32.Image = null;
-            this.labelTS32.Location = new System.Drawing.Point(6, 188);
+            this.labelTS32.Location = new System.Drawing.Point(6, 153);
             this.labelTS32.Name = "labelTS32";
             this.labelTS32.Size = new System.Drawing.Size(32, 16);
             this.labelTS32.TabIndex = 194;
@@ -15834,7 +15834,7 @@ namespace Thetis
             // 
             this.chkPenOCxmit27.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmit27.Image = null;
-            this.chkPenOCxmit27.Location = new System.Drawing.Point(269, 253);
+            this.chkPenOCxmit27.Location = new System.Drawing.Point(269, 218);
             this.chkPenOCxmit27.Name = "chkPenOCxmit27";
             this.chkPenOCxmit27.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmit27.TabIndex = 186;
@@ -15845,7 +15845,7 @@ namespace Thetis
             // 
             this.chkPenOCxmit26.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmit26.Image = null;
-            this.chkPenOCxmit26.Location = new System.Drawing.Point(253, 253);
+            this.chkPenOCxmit26.Location = new System.Drawing.Point(253, 218);
             this.chkPenOCxmit26.Name = "chkPenOCxmit26";
             this.chkPenOCxmit26.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmit26.TabIndex = 185;
@@ -15856,7 +15856,7 @@ namespace Thetis
             // 
             this.chkPenOCxmit25.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmit25.Image = null;
-            this.chkPenOCxmit25.Location = new System.Drawing.Point(237, 253);
+            this.chkPenOCxmit25.Location = new System.Drawing.Point(237, 218);
             this.chkPenOCxmit25.Name = "chkPenOCxmit25";
             this.chkPenOCxmit25.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmit25.TabIndex = 184;
@@ -15867,7 +15867,7 @@ namespace Thetis
             // 
             this.chkPenOCxmit24.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmit24.Image = null;
-            this.chkPenOCxmit24.Location = new System.Drawing.Point(221, 253);
+            this.chkPenOCxmit24.Location = new System.Drawing.Point(221, 218);
             this.chkPenOCxmit24.Name = "chkPenOCxmit24";
             this.chkPenOCxmit24.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmit24.TabIndex = 183;
@@ -15878,7 +15878,7 @@ namespace Thetis
             // 
             this.chkPenOCxmit23.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmit23.Image = null;
-            this.chkPenOCxmit23.Location = new System.Drawing.Point(205, 253);
+            this.chkPenOCxmit23.Location = new System.Drawing.Point(205, 218);
             this.chkPenOCxmit23.Name = "chkPenOCxmit23";
             this.chkPenOCxmit23.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmit23.TabIndex = 182;
@@ -15889,7 +15889,7 @@ namespace Thetis
             // 
             this.chkPenOCxmit22.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmit22.Image = null;
-            this.chkPenOCxmit22.Location = new System.Drawing.Point(189, 253);
+            this.chkPenOCxmit22.Location = new System.Drawing.Point(189, 218);
             this.chkPenOCxmit22.Name = "chkPenOCxmit22";
             this.chkPenOCxmit22.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmit22.TabIndex = 181;
@@ -15900,7 +15900,7 @@ namespace Thetis
             // 
             this.chkPenOCxmit21.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmit21.Image = null;
-            this.chkPenOCxmit21.Location = new System.Drawing.Point(173, 253);
+            this.chkPenOCxmit21.Location = new System.Drawing.Point(173, 218);
             this.chkPenOCxmit21.Name = "chkPenOCxmit21";
             this.chkPenOCxmit21.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmit21.TabIndex = 180;
@@ -15911,7 +15911,7 @@ namespace Thetis
             // 
             this.chkPenOCrcv27.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcv27.Image = null;
-            this.chkPenOCrcv27.Location = new System.Drawing.Point(141, 252);
+            this.chkPenOCrcv27.Location = new System.Drawing.Point(141, 217);
             this.chkPenOCrcv27.Name = "chkPenOCrcv27";
             this.chkPenOCrcv27.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcv27.TabIndex = 179;
@@ -15922,7 +15922,7 @@ namespace Thetis
             // 
             this.chkPenOCrcv26.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcv26.Image = null;
-            this.chkPenOCrcv26.Location = new System.Drawing.Point(125, 252);
+            this.chkPenOCrcv26.Location = new System.Drawing.Point(125, 217);
             this.chkPenOCrcv26.Name = "chkPenOCrcv26";
             this.chkPenOCrcv26.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcv26.TabIndex = 178;
@@ -15933,7 +15933,7 @@ namespace Thetis
             // 
             this.chkPenOCrcv25.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcv25.Image = null;
-            this.chkPenOCrcv25.Location = new System.Drawing.Point(109, 252);
+            this.chkPenOCrcv25.Location = new System.Drawing.Point(109, 217);
             this.chkPenOCrcv25.Name = "chkPenOCrcv25";
             this.chkPenOCrcv25.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcv25.TabIndex = 177;
@@ -15944,7 +15944,7 @@ namespace Thetis
             // 
             this.chkPenOCrcv24.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcv24.Image = null;
-            this.chkPenOCrcv24.Location = new System.Drawing.Point(93, 252);
+            this.chkPenOCrcv24.Location = new System.Drawing.Point(93, 217);
             this.chkPenOCrcv24.Name = "chkPenOCrcv24";
             this.chkPenOCrcv24.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcv24.TabIndex = 176;
@@ -15955,7 +15955,7 @@ namespace Thetis
             // 
             this.chkPenOCrcv23.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcv23.Image = null;
-            this.chkPenOCrcv23.Location = new System.Drawing.Point(77, 252);
+            this.chkPenOCrcv23.Location = new System.Drawing.Point(77, 217);
             this.chkPenOCrcv23.Name = "chkPenOCrcv23";
             this.chkPenOCrcv23.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcv23.TabIndex = 175;
@@ -15966,7 +15966,7 @@ namespace Thetis
             // 
             this.chkPenOCrcv22.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcv22.Image = null;
-            this.chkPenOCrcv22.Location = new System.Drawing.Point(61, 252);
+            this.chkPenOCrcv22.Location = new System.Drawing.Point(61, 217);
             this.chkPenOCrcv22.Name = "chkPenOCrcv22";
             this.chkPenOCrcv22.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcv22.TabIndex = 174;
@@ -15977,7 +15977,7 @@ namespace Thetis
             // 
             this.chkPenOCrcv21.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcv21.Image = null;
-            this.chkPenOCrcv21.Location = new System.Drawing.Point(45, 252);
+            this.chkPenOCrcv21.Location = new System.Drawing.Point(45, 217);
             this.chkPenOCrcv21.Name = "chkPenOCrcv21";
             this.chkPenOCrcv21.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcv21.TabIndex = 173;
@@ -15988,7 +15988,7 @@ namespace Thetis
             // 
             this.chkPenOCxmit67.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmit67.Image = null;
-            this.chkPenOCxmit67.Location = new System.Drawing.Point(269, 237);
+            this.chkPenOCxmit67.Location = new System.Drawing.Point(269, 202);
             this.chkPenOCxmit67.Name = "chkPenOCxmit67";
             this.chkPenOCxmit67.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmit67.TabIndex = 172;
@@ -15999,7 +15999,7 @@ namespace Thetis
             // 
             this.chkPenOCxmit66.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmit66.Image = null;
-            this.chkPenOCxmit66.Location = new System.Drawing.Point(253, 237);
+            this.chkPenOCxmit66.Location = new System.Drawing.Point(253, 202);
             this.chkPenOCxmit66.Name = "chkPenOCxmit66";
             this.chkPenOCxmit66.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmit66.TabIndex = 171;
@@ -16010,7 +16010,7 @@ namespace Thetis
             // 
             this.chkPenOCxmit65.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmit65.Image = null;
-            this.chkPenOCxmit65.Location = new System.Drawing.Point(237, 237);
+            this.chkPenOCxmit65.Location = new System.Drawing.Point(237, 202);
             this.chkPenOCxmit65.Name = "chkPenOCxmit65";
             this.chkPenOCxmit65.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmit65.TabIndex = 170;
@@ -16021,7 +16021,7 @@ namespace Thetis
             // 
             this.chkPenOCxmit64.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmit64.Image = null;
-            this.chkPenOCxmit64.Location = new System.Drawing.Point(221, 237);
+            this.chkPenOCxmit64.Location = new System.Drawing.Point(221, 202);
             this.chkPenOCxmit64.Name = "chkPenOCxmit64";
             this.chkPenOCxmit64.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmit64.TabIndex = 169;
@@ -16032,7 +16032,7 @@ namespace Thetis
             // 
             this.chkPenOCxmit63.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmit63.Image = null;
-            this.chkPenOCxmit63.Location = new System.Drawing.Point(205, 237);
+            this.chkPenOCxmit63.Location = new System.Drawing.Point(205, 202);
             this.chkPenOCxmit63.Name = "chkPenOCxmit63";
             this.chkPenOCxmit63.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmit63.TabIndex = 168;
@@ -16043,7 +16043,7 @@ namespace Thetis
             // 
             this.chkPenOCxmit62.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmit62.Image = null;
-            this.chkPenOCxmit62.Location = new System.Drawing.Point(189, 237);
+            this.chkPenOCxmit62.Location = new System.Drawing.Point(189, 202);
             this.chkPenOCxmit62.Name = "chkPenOCxmit62";
             this.chkPenOCxmit62.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmit62.TabIndex = 167;
@@ -16054,7 +16054,7 @@ namespace Thetis
             // 
             this.chkPenOCxmit61.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmit61.Image = null;
-            this.chkPenOCxmit61.Location = new System.Drawing.Point(173, 237);
+            this.chkPenOCxmit61.Location = new System.Drawing.Point(173, 202);
             this.chkPenOCxmit61.Name = "chkPenOCxmit61";
             this.chkPenOCxmit61.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmit61.TabIndex = 166;
@@ -16065,7 +16065,7 @@ namespace Thetis
             // 
             this.chkPenOCrcv67.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcv67.Image = null;
-            this.chkPenOCrcv67.Location = new System.Drawing.Point(141, 236);
+            this.chkPenOCrcv67.Location = new System.Drawing.Point(141, 201);
             this.chkPenOCrcv67.Name = "chkPenOCrcv67";
             this.chkPenOCrcv67.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcv67.TabIndex = 165;
@@ -16076,7 +16076,7 @@ namespace Thetis
             // 
             this.chkPenOCrcv66.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcv66.Image = null;
-            this.chkPenOCrcv66.Location = new System.Drawing.Point(125, 236);
+            this.chkPenOCrcv66.Location = new System.Drawing.Point(125, 201);
             this.chkPenOCrcv66.Name = "chkPenOCrcv66";
             this.chkPenOCrcv66.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcv66.TabIndex = 164;
@@ -16087,7 +16087,7 @@ namespace Thetis
             // 
             this.chkPenOCrcv65.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcv65.Image = null;
-            this.chkPenOCrcv65.Location = new System.Drawing.Point(109, 236);
+            this.chkPenOCrcv65.Location = new System.Drawing.Point(109, 201);
             this.chkPenOCrcv65.Name = "chkPenOCrcv65";
             this.chkPenOCrcv65.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcv65.TabIndex = 163;
@@ -16098,7 +16098,7 @@ namespace Thetis
             // 
             this.chkPenOCrcv64.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcv64.Image = null;
-            this.chkPenOCrcv64.Location = new System.Drawing.Point(93, 236);
+            this.chkPenOCrcv64.Location = new System.Drawing.Point(93, 201);
             this.chkPenOCrcv64.Name = "chkPenOCrcv64";
             this.chkPenOCrcv64.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcv64.TabIndex = 162;
@@ -16109,7 +16109,7 @@ namespace Thetis
             // 
             this.chkPenOCrcv63.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcv63.Image = null;
-            this.chkPenOCrcv63.Location = new System.Drawing.Point(77, 236);
+            this.chkPenOCrcv63.Location = new System.Drawing.Point(77, 201);
             this.chkPenOCrcv63.Name = "chkPenOCrcv63";
             this.chkPenOCrcv63.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcv63.TabIndex = 161;
@@ -16120,7 +16120,7 @@ namespace Thetis
             // 
             this.chkPenOCrcv62.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcv62.Image = null;
-            this.chkPenOCrcv62.Location = new System.Drawing.Point(61, 236);
+            this.chkPenOCrcv62.Location = new System.Drawing.Point(61, 201);
             this.chkPenOCrcv62.Name = "chkPenOCrcv62";
             this.chkPenOCrcv62.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcv62.TabIndex = 160;
@@ -16131,7 +16131,7 @@ namespace Thetis
             // 
             this.chkPenOCrcv61.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcv61.Image = null;
-            this.chkPenOCrcv61.Location = new System.Drawing.Point(45, 236);
+            this.chkPenOCrcv61.Location = new System.Drawing.Point(45, 201);
             this.chkPenOCrcv61.Name = "chkPenOCrcv61";
             this.chkPenOCrcv61.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcv61.TabIndex = 159;
@@ -16142,7 +16142,7 @@ namespace Thetis
             // 
             this.chkPenOCxmit107.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmit107.Image = null;
-            this.chkPenOCxmit107.Location = new System.Drawing.Point(269, 221);
+            this.chkPenOCxmit107.Location = new System.Drawing.Point(269, 186);
             this.chkPenOCxmit107.Name = "chkPenOCxmit107";
             this.chkPenOCxmit107.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmit107.TabIndex = 158;
@@ -16153,7 +16153,7 @@ namespace Thetis
             // 
             this.chkPenOCxmit106.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmit106.Image = null;
-            this.chkPenOCxmit106.Location = new System.Drawing.Point(253, 221);
+            this.chkPenOCxmit106.Location = new System.Drawing.Point(253, 186);
             this.chkPenOCxmit106.Name = "chkPenOCxmit106";
             this.chkPenOCxmit106.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmit106.TabIndex = 157;
@@ -16164,7 +16164,7 @@ namespace Thetis
             // 
             this.chkPenOCxmit105.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmit105.Image = null;
-            this.chkPenOCxmit105.Location = new System.Drawing.Point(237, 221);
+            this.chkPenOCxmit105.Location = new System.Drawing.Point(237, 186);
             this.chkPenOCxmit105.Name = "chkPenOCxmit105";
             this.chkPenOCxmit105.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmit105.TabIndex = 156;
@@ -16175,7 +16175,7 @@ namespace Thetis
             // 
             this.chkPenOCxmit104.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmit104.Image = null;
-            this.chkPenOCxmit104.Location = new System.Drawing.Point(221, 221);
+            this.chkPenOCxmit104.Location = new System.Drawing.Point(221, 186);
             this.chkPenOCxmit104.Name = "chkPenOCxmit104";
             this.chkPenOCxmit104.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmit104.TabIndex = 155;
@@ -16186,7 +16186,7 @@ namespace Thetis
             // 
             this.chkPenOCxmit103.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmit103.Image = null;
-            this.chkPenOCxmit103.Location = new System.Drawing.Point(205, 221);
+            this.chkPenOCxmit103.Location = new System.Drawing.Point(205, 186);
             this.chkPenOCxmit103.Name = "chkPenOCxmit103";
             this.chkPenOCxmit103.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmit103.TabIndex = 154;
@@ -16197,7 +16197,7 @@ namespace Thetis
             // 
             this.chkPenOCxmit102.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmit102.Image = null;
-            this.chkPenOCxmit102.Location = new System.Drawing.Point(189, 221);
+            this.chkPenOCxmit102.Location = new System.Drawing.Point(189, 186);
             this.chkPenOCxmit102.Name = "chkPenOCxmit102";
             this.chkPenOCxmit102.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmit102.TabIndex = 153;
@@ -16208,7 +16208,7 @@ namespace Thetis
             // 
             this.chkPenOCxmit101.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmit101.Image = null;
-            this.chkPenOCxmit101.Location = new System.Drawing.Point(173, 221);
+            this.chkPenOCxmit101.Location = new System.Drawing.Point(173, 186);
             this.chkPenOCxmit101.Name = "chkPenOCxmit101";
             this.chkPenOCxmit101.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmit101.TabIndex = 152;
@@ -16219,7 +16219,7 @@ namespace Thetis
             // 
             this.chkPenOCrcv107.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcv107.Image = null;
-            this.chkPenOCrcv107.Location = new System.Drawing.Point(141, 220);
+            this.chkPenOCrcv107.Location = new System.Drawing.Point(141, 185);
             this.chkPenOCrcv107.Name = "chkPenOCrcv107";
             this.chkPenOCrcv107.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcv107.TabIndex = 151;
@@ -16230,7 +16230,7 @@ namespace Thetis
             // 
             this.chkPenOCrcv106.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcv106.Image = null;
-            this.chkPenOCrcv106.Location = new System.Drawing.Point(125, 220);
+            this.chkPenOCrcv106.Location = new System.Drawing.Point(125, 185);
             this.chkPenOCrcv106.Name = "chkPenOCrcv106";
             this.chkPenOCrcv106.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcv106.TabIndex = 150;
@@ -16241,7 +16241,7 @@ namespace Thetis
             // 
             this.chkPenOCrcv105.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcv105.Image = null;
-            this.chkPenOCrcv105.Location = new System.Drawing.Point(109, 220);
+            this.chkPenOCrcv105.Location = new System.Drawing.Point(109, 185);
             this.chkPenOCrcv105.Name = "chkPenOCrcv105";
             this.chkPenOCrcv105.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcv105.TabIndex = 149;
@@ -16252,7 +16252,7 @@ namespace Thetis
             // 
             this.chkPenOCrcv104.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcv104.Image = null;
-            this.chkPenOCrcv104.Location = new System.Drawing.Point(93, 220);
+            this.chkPenOCrcv104.Location = new System.Drawing.Point(93, 185);
             this.chkPenOCrcv104.Name = "chkPenOCrcv104";
             this.chkPenOCrcv104.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcv104.TabIndex = 148;
@@ -16263,7 +16263,7 @@ namespace Thetis
             // 
             this.chkPenOCrcv103.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcv103.Image = null;
-            this.chkPenOCrcv103.Location = new System.Drawing.Point(77, 220);
+            this.chkPenOCrcv103.Location = new System.Drawing.Point(77, 185);
             this.chkPenOCrcv103.Name = "chkPenOCrcv103";
             this.chkPenOCrcv103.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcv103.TabIndex = 147;
@@ -16274,7 +16274,7 @@ namespace Thetis
             // 
             this.chkPenOCrcv102.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcv102.Image = null;
-            this.chkPenOCrcv102.Location = new System.Drawing.Point(61, 220);
+            this.chkPenOCrcv102.Location = new System.Drawing.Point(61, 185);
             this.chkPenOCrcv102.Name = "chkPenOCrcv102";
             this.chkPenOCrcv102.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcv102.TabIndex = 146;
@@ -16285,7 +16285,7 @@ namespace Thetis
             // 
             this.chkPenOCrcv101.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcv101.Image = null;
-            this.chkPenOCrcv101.Location = new System.Drawing.Point(45, 220);
+            this.chkPenOCrcv101.Location = new System.Drawing.Point(45, 185);
             this.chkPenOCrcv101.Name = "chkPenOCrcv101";
             this.chkPenOCrcv101.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcv101.TabIndex = 145;
@@ -16296,7 +16296,7 @@ namespace Thetis
             // 
             this.chkPenOCxmit127.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmit127.Image = null;
-            this.chkPenOCxmit127.Location = new System.Drawing.Point(269, 205);
+            this.chkPenOCxmit127.Location = new System.Drawing.Point(269, 170);
             this.chkPenOCxmit127.Name = "chkPenOCxmit127";
             this.chkPenOCxmit127.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmit127.TabIndex = 144;
@@ -16307,7 +16307,7 @@ namespace Thetis
             // 
             this.chkPenOCxmit126.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmit126.Image = null;
-            this.chkPenOCxmit126.Location = new System.Drawing.Point(253, 205);
+            this.chkPenOCxmit126.Location = new System.Drawing.Point(253, 170);
             this.chkPenOCxmit126.Name = "chkPenOCxmit126";
             this.chkPenOCxmit126.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmit126.TabIndex = 143;
@@ -16318,7 +16318,7 @@ namespace Thetis
             // 
             this.chkPenOCxmit125.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmit125.Image = null;
-            this.chkPenOCxmit125.Location = new System.Drawing.Point(237, 205);
+            this.chkPenOCxmit125.Location = new System.Drawing.Point(237, 170);
             this.chkPenOCxmit125.Name = "chkPenOCxmit125";
             this.chkPenOCxmit125.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmit125.TabIndex = 142;
@@ -16329,7 +16329,7 @@ namespace Thetis
             // 
             this.chkPenOCxmit124.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmit124.Image = null;
-            this.chkPenOCxmit124.Location = new System.Drawing.Point(221, 205);
+            this.chkPenOCxmit124.Location = new System.Drawing.Point(221, 170);
             this.chkPenOCxmit124.Name = "chkPenOCxmit124";
             this.chkPenOCxmit124.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmit124.TabIndex = 141;
@@ -16340,7 +16340,7 @@ namespace Thetis
             // 
             this.chkPenOCxmit123.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmit123.Image = null;
-            this.chkPenOCxmit123.Location = new System.Drawing.Point(205, 205);
+            this.chkPenOCxmit123.Location = new System.Drawing.Point(205, 170);
             this.chkPenOCxmit123.Name = "chkPenOCxmit123";
             this.chkPenOCxmit123.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmit123.TabIndex = 140;
@@ -16351,7 +16351,7 @@ namespace Thetis
             // 
             this.chkPenOCxmit122.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmit122.Image = null;
-            this.chkPenOCxmit122.Location = new System.Drawing.Point(189, 205);
+            this.chkPenOCxmit122.Location = new System.Drawing.Point(189, 170);
             this.chkPenOCxmit122.Name = "chkPenOCxmit122";
             this.chkPenOCxmit122.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmit122.TabIndex = 139;
@@ -16362,7 +16362,7 @@ namespace Thetis
             // 
             this.chkPenOCxmit121.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmit121.Image = null;
-            this.chkPenOCxmit121.Location = new System.Drawing.Point(173, 205);
+            this.chkPenOCxmit121.Location = new System.Drawing.Point(173, 170);
             this.chkPenOCxmit121.Name = "chkPenOCxmit121";
             this.chkPenOCxmit121.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmit121.TabIndex = 138;
@@ -16373,7 +16373,7 @@ namespace Thetis
             // 
             this.chkPenOCrcv127.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcv127.Image = null;
-            this.chkPenOCrcv127.Location = new System.Drawing.Point(141, 204);
+            this.chkPenOCrcv127.Location = new System.Drawing.Point(141, 169);
             this.chkPenOCrcv127.Name = "chkPenOCrcv127";
             this.chkPenOCrcv127.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcv127.TabIndex = 137;
@@ -16384,7 +16384,7 @@ namespace Thetis
             // 
             this.chkPenOCrcv126.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcv126.Image = null;
-            this.chkPenOCrcv126.Location = new System.Drawing.Point(125, 204);
+            this.chkPenOCrcv126.Location = new System.Drawing.Point(125, 169);
             this.chkPenOCrcv126.Name = "chkPenOCrcv126";
             this.chkPenOCrcv126.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcv126.TabIndex = 136;
@@ -16395,7 +16395,7 @@ namespace Thetis
             // 
             this.chkPenOCrcv125.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcv125.Image = null;
-            this.chkPenOCrcv125.Location = new System.Drawing.Point(109, 204);
+            this.chkPenOCrcv125.Location = new System.Drawing.Point(109, 169);
             this.chkPenOCrcv125.Name = "chkPenOCrcv125";
             this.chkPenOCrcv125.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcv125.TabIndex = 135;
@@ -16406,7 +16406,7 @@ namespace Thetis
             // 
             this.chkPenOCrcv124.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcv124.Image = null;
-            this.chkPenOCrcv124.Location = new System.Drawing.Point(93, 204);
+            this.chkPenOCrcv124.Location = new System.Drawing.Point(93, 169);
             this.chkPenOCrcv124.Name = "chkPenOCrcv124";
             this.chkPenOCrcv124.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcv124.TabIndex = 134;
@@ -16417,7 +16417,7 @@ namespace Thetis
             // 
             this.chkPenOCrcv123.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcv123.Image = null;
-            this.chkPenOCrcv123.Location = new System.Drawing.Point(77, 204);
+            this.chkPenOCrcv123.Location = new System.Drawing.Point(77, 169);
             this.chkPenOCrcv123.Name = "chkPenOCrcv123";
             this.chkPenOCrcv123.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcv123.TabIndex = 133;
@@ -16428,7 +16428,7 @@ namespace Thetis
             // 
             this.chkPenOCrcv122.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcv122.Image = null;
-            this.chkPenOCrcv122.Location = new System.Drawing.Point(61, 204);
+            this.chkPenOCrcv122.Location = new System.Drawing.Point(61, 169);
             this.chkPenOCrcv122.Name = "chkPenOCrcv122";
             this.chkPenOCrcv122.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcv122.TabIndex = 132;
@@ -16439,7 +16439,7 @@ namespace Thetis
             // 
             this.chkPenOCrcv121.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcv121.Image = null;
-            this.chkPenOCrcv121.Location = new System.Drawing.Point(45, 204);
+            this.chkPenOCrcv121.Location = new System.Drawing.Point(45, 169);
             this.chkPenOCrcv121.Name = "chkPenOCrcv121";
             this.chkPenOCrcv121.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcv121.TabIndex = 131;
@@ -16450,7 +16450,7 @@ namespace Thetis
             // 
             this.chkPenOCxmit157.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmit157.Image = null;
-            this.chkPenOCxmit157.Location = new System.Drawing.Point(269, 189);
+            this.chkPenOCxmit157.Location = new System.Drawing.Point(269, 154);
             this.chkPenOCxmit157.Name = "chkPenOCxmit157";
             this.chkPenOCxmit157.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmit157.TabIndex = 130;
@@ -16461,7 +16461,7 @@ namespace Thetis
             // 
             this.chkPenOCxmit156.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmit156.Image = null;
-            this.chkPenOCxmit156.Location = new System.Drawing.Point(253, 189);
+            this.chkPenOCxmit156.Location = new System.Drawing.Point(253, 154);
             this.chkPenOCxmit156.Name = "chkPenOCxmit156";
             this.chkPenOCxmit156.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmit156.TabIndex = 129;
@@ -16472,7 +16472,7 @@ namespace Thetis
             // 
             this.chkPenOCxmit155.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmit155.Image = null;
-            this.chkPenOCxmit155.Location = new System.Drawing.Point(237, 189);
+            this.chkPenOCxmit155.Location = new System.Drawing.Point(237, 154);
             this.chkPenOCxmit155.Name = "chkPenOCxmit155";
             this.chkPenOCxmit155.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmit155.TabIndex = 128;
@@ -16483,7 +16483,7 @@ namespace Thetis
             // 
             this.chkPenOCxmit154.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmit154.Image = null;
-            this.chkPenOCxmit154.Location = new System.Drawing.Point(221, 189);
+            this.chkPenOCxmit154.Location = new System.Drawing.Point(221, 154);
             this.chkPenOCxmit154.Name = "chkPenOCxmit154";
             this.chkPenOCxmit154.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmit154.TabIndex = 127;
@@ -16494,7 +16494,7 @@ namespace Thetis
             // 
             this.chkPenOCxmit153.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmit153.Image = null;
-            this.chkPenOCxmit153.Location = new System.Drawing.Point(205, 189);
+            this.chkPenOCxmit153.Location = new System.Drawing.Point(205, 154);
             this.chkPenOCxmit153.Name = "chkPenOCxmit153";
             this.chkPenOCxmit153.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmit153.TabIndex = 126;
@@ -16505,7 +16505,7 @@ namespace Thetis
             // 
             this.chkPenOCxmit152.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmit152.Image = null;
-            this.chkPenOCxmit152.Location = new System.Drawing.Point(189, 189);
+            this.chkPenOCxmit152.Location = new System.Drawing.Point(189, 154);
             this.chkPenOCxmit152.Name = "chkPenOCxmit152";
             this.chkPenOCxmit152.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmit152.TabIndex = 125;
@@ -16516,7 +16516,7 @@ namespace Thetis
             // 
             this.chkPenOCxmit151.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmit151.Image = null;
-            this.chkPenOCxmit151.Location = new System.Drawing.Point(173, 189);
+            this.chkPenOCxmit151.Location = new System.Drawing.Point(173, 154);
             this.chkPenOCxmit151.Name = "chkPenOCxmit151";
             this.chkPenOCxmit151.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmit151.TabIndex = 124;
@@ -16527,7 +16527,7 @@ namespace Thetis
             // 
             this.chkPenOCrcv157.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcv157.Image = null;
-            this.chkPenOCrcv157.Location = new System.Drawing.Point(141, 188);
+            this.chkPenOCrcv157.Location = new System.Drawing.Point(141, 153);
             this.chkPenOCrcv157.Name = "chkPenOCrcv157";
             this.chkPenOCrcv157.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcv157.TabIndex = 123;
@@ -16538,7 +16538,7 @@ namespace Thetis
             // 
             this.chkPenOCrcv156.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcv156.Image = null;
-            this.chkPenOCrcv156.Location = new System.Drawing.Point(125, 188);
+            this.chkPenOCrcv156.Location = new System.Drawing.Point(125, 153);
             this.chkPenOCrcv156.Name = "chkPenOCrcv156";
             this.chkPenOCrcv156.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcv156.TabIndex = 122;
@@ -16549,7 +16549,7 @@ namespace Thetis
             // 
             this.chkPenOCrcv155.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcv155.Image = null;
-            this.chkPenOCrcv155.Location = new System.Drawing.Point(109, 188);
+            this.chkPenOCrcv155.Location = new System.Drawing.Point(109, 153);
             this.chkPenOCrcv155.Name = "chkPenOCrcv155";
             this.chkPenOCrcv155.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcv155.TabIndex = 121;
@@ -16560,7 +16560,7 @@ namespace Thetis
             // 
             this.chkPenOCrcv154.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcv154.Image = null;
-            this.chkPenOCrcv154.Location = new System.Drawing.Point(93, 188);
+            this.chkPenOCrcv154.Location = new System.Drawing.Point(93, 153);
             this.chkPenOCrcv154.Name = "chkPenOCrcv154";
             this.chkPenOCrcv154.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcv154.TabIndex = 120;
@@ -16571,7 +16571,7 @@ namespace Thetis
             // 
             this.chkPenOCrcv153.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcv153.Image = null;
-            this.chkPenOCrcv153.Location = new System.Drawing.Point(77, 188);
+            this.chkPenOCrcv153.Location = new System.Drawing.Point(77, 153);
             this.chkPenOCrcv153.Name = "chkPenOCrcv153";
             this.chkPenOCrcv153.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcv153.TabIndex = 119;
@@ -16582,7 +16582,7 @@ namespace Thetis
             // 
             this.chkPenOCrcv152.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcv152.Image = null;
-            this.chkPenOCrcv152.Location = new System.Drawing.Point(61, 188);
+            this.chkPenOCrcv152.Location = new System.Drawing.Point(61, 153);
             this.chkPenOCrcv152.Name = "chkPenOCrcv152";
             this.chkPenOCrcv152.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcv152.TabIndex = 118;
@@ -16593,7 +16593,7 @@ namespace Thetis
             // 
             this.chkPenOCrcv151.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcv151.Image = null;
-            this.chkPenOCrcv151.Location = new System.Drawing.Point(45, 188);
+            this.chkPenOCrcv151.Location = new System.Drawing.Point(45, 153);
             this.chkPenOCrcv151.Name = "chkPenOCrcv151";
             this.chkPenOCrcv151.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcv151.TabIndex = 117;
@@ -17861,7 +17861,7 @@ namespace Thetis
             this.chkPennyExtCtrl.FlatStyle = System.Windows.Forms.FlatStyle.System;
             this.chkPennyExtCtrl.ForeColor = System.Drawing.SystemColors.ControlText;
             this.chkPennyExtCtrl.Image = null;
-            this.chkPennyExtCtrl.Location = new System.Drawing.Point(206, 352);
+            this.chkPennyExtCtrl.Location = new System.Drawing.Point(206, 317);
             this.chkPennyExtCtrl.Name = "chkPennyExtCtrl";
             this.chkPennyExtCtrl.Size = new System.Drawing.Size(90, 23);
             this.chkPennyExtCtrl.TabIndex = 1;
@@ -17879,7 +17879,7 @@ namespace Thetis
             this.chkHERCULES.FlatStyle = System.Windows.Forms.FlatStyle.System;
             this.chkHERCULES.ForeColor = System.Drawing.SystemColors.ControlText;
             this.chkHERCULES.Image = null;
-            this.chkHERCULES.Location = new System.Drawing.Point(206, 381);
+            this.chkHERCULES.Location = new System.Drawing.Point(206, 346);
             this.chkHERCULES.Name = "chkHERCULES";
             this.chkHERCULES.Size = new System.Drawing.Size(96, 23);
             this.chkHERCULES.TabIndex = 2;
@@ -17895,7 +17895,7 @@ namespace Thetis
             this.btnPennyCtrlReset.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnPennyCtrlReset.FlatStyle = System.Windows.Forms.FlatStyle.System;
             this.btnPennyCtrlReset.Image = null;
-            this.btnPennyCtrlReset.Location = new System.Drawing.Point(234, 325);
+            this.btnPennyCtrlReset.Location = new System.Drawing.Point(234, 290);
             this.btnPennyCtrlReset.Name = "btnPennyCtrlReset";
             this.btnPennyCtrlReset.Selectable = true;
             this.btnPennyCtrlReset.Size = new System.Drawing.Size(68, 23);
@@ -17955,7 +17955,7 @@ namespace Thetis
             // 
             this.labelTS588.AutoSize = true;
             this.labelTS588.Image = null;
-            this.labelTS588.Location = new System.Drawing.Point(5, 242);
+            this.labelTS588.Location = new System.Drawing.Point(5, 207);
             this.labelTS588.Name = "labelTS588";
             this.labelTS588.Size = new System.Drawing.Size(31, 13);
             this.labelTS588.TabIndex = 46;
@@ -17965,7 +17965,7 @@ namespace Thetis
             // 
             this.labelTS589.AutoSize = true;
             this.labelTS589.Image = null;
-            this.labelTS589.Location = new System.Drawing.Point(5, 215);
+            this.labelTS589.Location = new System.Drawing.Point(5, 180);
             this.labelTS589.Name = "labelTS589";
             this.labelTS589.Size = new System.Drawing.Size(31, 13);
             this.labelTS589.TabIndex = 45;
@@ -17975,7 +17975,7 @@ namespace Thetis
             // 
             this.labelTS590.AutoSize = true;
             this.labelTS590.Image = null;
-            this.labelTS590.Location = new System.Drawing.Point(5, 188);
+            this.labelTS590.Location = new System.Drawing.Point(5, 153);
             this.labelTS590.Name = "labelTS590";
             this.labelTS590.Size = new System.Drawing.Size(31, 13);
             this.labelTS590.TabIndex = 44;
@@ -18025,7 +18025,7 @@ namespace Thetis
             // 
             this.chkPin7TXPAVHF.AutoSize = true;
             this.chkPin7TXPAVHF.Image = null;
-            this.chkPin7TXPAVHF.Location = new System.Drawing.Point(82, 244);
+            this.chkPin7TXPAVHF.Location = new System.Drawing.Point(82, 209);
             this.chkPin7TXPAVHF.Name = "chkPin7TXPAVHF";
             this.chkPin7TXPAVHF.Size = new System.Drawing.Size(15, 14);
             this.chkPin7TXPAVHF.TabIndex = 39;
@@ -18038,7 +18038,7 @@ namespace Thetis
             // 
             this.chkPin7RXPAVHF.AutoSize = true;
             this.chkPin7RXPAVHF.Image = null;
-            this.chkPin7RXPAVHF.Location = new System.Drawing.Point(42, 244);
+            this.chkPin7RXPAVHF.Location = new System.Drawing.Point(42, 209);
             this.chkPin7RXPAVHF.Name = "chkPin7RXPAVHF";
             this.chkPin7RXPAVHF.Size = new System.Drawing.Size(15, 14);
             this.chkPin7RXPAVHF.TabIndex = 39;
@@ -18051,7 +18051,7 @@ namespace Thetis
             // 
             this.chkPin6TXPAVHF.AutoSize = true;
             this.chkPin6TXPAVHF.Image = null;
-            this.chkPin6TXPAVHF.Location = new System.Drawing.Point(82, 217);
+            this.chkPin6TXPAVHF.Location = new System.Drawing.Point(82, 182);
             this.chkPin6TXPAVHF.Name = "chkPin6TXPAVHF";
             this.chkPin6TXPAVHF.Size = new System.Drawing.Size(15, 14);
             this.chkPin6TXPAVHF.TabIndex = 38;
@@ -18074,7 +18074,7 @@ namespace Thetis
             // 
             this.chkPin5TXPAVHF.AutoSize = true;
             this.chkPin5TXPAVHF.Image = null;
-            this.chkPin5TXPAVHF.Location = new System.Drawing.Point(82, 189);
+            this.chkPin5TXPAVHF.Location = new System.Drawing.Point(82, 154);
             this.chkPin5TXPAVHF.Name = "chkPin5TXPAVHF";
             this.chkPin5TXPAVHF.Size = new System.Drawing.Size(15, 14);
             this.chkPin5TXPAVHF.TabIndex = 37;
@@ -18087,7 +18087,7 @@ namespace Thetis
             // 
             this.chkPin6RXPAVHF.AutoSize = true;
             this.chkPin6RXPAVHF.Image = null;
-            this.chkPin6RXPAVHF.Location = new System.Drawing.Point(42, 217);
+            this.chkPin6RXPAVHF.Location = new System.Drawing.Point(42, 182);
             this.chkPin6RXPAVHF.Name = "chkPin6RXPAVHF";
             this.chkPin6RXPAVHF.Size = new System.Drawing.Size(15, 14);
             this.chkPin6RXPAVHF.TabIndex = 38;
@@ -18139,7 +18139,7 @@ namespace Thetis
             // 
             this.chkPin5RXPAVHF.AutoSize = true;
             this.chkPin5RXPAVHF.Image = null;
-            this.chkPin5RXPAVHF.Location = new System.Drawing.Point(42, 189);
+            this.chkPin5RXPAVHF.Location = new System.Drawing.Point(42, 154);
             this.chkPin5RXPAVHF.Name = "chkPin5RXPAVHF";
             this.chkPin5RXPAVHF.Size = new System.Drawing.Size(15, 14);
             this.chkPin5RXPAVHF.TabIndex = 37;
@@ -18258,7 +18258,7 @@ namespace Thetis
             "Mox/2Tone",
             "Tun/2Tone",
             "Mox/Tune/2Tone"});
-            this.comboPin7TXActionVHF.Location = new System.Drawing.Point(50, 230);
+            this.comboPin7TXActionVHF.Location = new System.Drawing.Point(50, 195);
             this.comboPin7TXActionVHF.Name = "comboPin7TXActionVHF";
             this.comboPin7TXActionVHF.Size = new System.Drawing.Size(124, 21);
             this.comboPin7TXActionVHF.TabIndex = 24;
@@ -18268,7 +18268,7 @@ namespace Thetis
             // 
             this.labelTS555.AutoSize = true;
             this.labelTS555.Image = null;
-            this.labelTS555.Location = new System.Drawing.Point(13, 233);
+            this.labelTS555.Location = new System.Drawing.Point(13, 198);
             this.labelTS555.Name = "labelTS555";
             this.labelTS555.Size = new System.Drawing.Size(31, 13);
             this.labelTS555.TabIndex = 23;
@@ -18286,7 +18286,7 @@ namespace Thetis
             "Mox/2Tone",
             "Tun/2Tone",
             "Mox/Tune/2Tone"});
-            this.comboPin6TXActionVHF.Location = new System.Drawing.Point(50, 203);
+            this.comboPin6TXActionVHF.Location = new System.Drawing.Point(50, 168);
             this.comboPin6TXActionVHF.Name = "comboPin6TXActionVHF";
             this.comboPin6TXActionVHF.Size = new System.Drawing.Size(124, 21);
             this.comboPin6TXActionVHF.TabIndex = 22;
@@ -18296,7 +18296,7 @@ namespace Thetis
             // 
             this.labelTS556.AutoSize = true;
             this.labelTS556.Image = null;
-            this.labelTS556.Location = new System.Drawing.Point(13, 206);
+            this.labelTS556.Location = new System.Drawing.Point(13, 171);
             this.labelTS556.Name = "labelTS556";
             this.labelTS556.Size = new System.Drawing.Size(31, 13);
             this.labelTS556.TabIndex = 21;
@@ -18822,7 +18822,7 @@ namespace Thetis
             // labelTS59
             // 
             this.labelTS59.Image = null;
-            this.labelTS59.Location = new System.Drawing.Point(2, 252);
+            this.labelTS59.Location = new System.Drawing.Point(2, 217);
             this.labelTS59.Name = "labelTS59";
             this.labelTS59.Size = new System.Drawing.Size(40, 16);
             this.labelTS59.TabIndex = 378;
@@ -18832,7 +18832,7 @@ namespace Thetis
             // labelTS60
             // 
             this.labelTS60.Image = null;
-            this.labelTS60.Location = new System.Drawing.Point(2, 236);
+            this.labelTS60.Location = new System.Drawing.Point(2, 201);
             this.labelTS60.Name = "labelTS60";
             this.labelTS60.Size = new System.Drawing.Size(40, 16);
             this.labelTS60.TabIndex = 377;
@@ -18842,7 +18842,7 @@ namespace Thetis
             // labelTS61
             // 
             this.labelTS61.Image = null;
-            this.labelTS61.Location = new System.Drawing.Point(3, 220);
+            this.labelTS61.Location = new System.Drawing.Point(3, 185);
             this.labelTS61.Name = "labelTS61";
             this.labelTS61.Size = new System.Drawing.Size(35, 16);
             this.labelTS61.TabIndex = 376;
@@ -18852,7 +18852,7 @@ namespace Thetis
             // labelTS62
             // 
             this.labelTS62.Image = null;
-            this.labelTS62.Location = new System.Drawing.Point(3, 204);
+            this.labelTS62.Location = new System.Drawing.Point(3, 169);
             this.labelTS62.Name = "labelTS62";
             this.labelTS62.Size = new System.Drawing.Size(35, 16);
             this.labelTS62.TabIndex = 375;
@@ -18862,7 +18862,7 @@ namespace Thetis
             // labelTS63
             // 
             this.labelTS63.Image = null;
-            this.labelTS63.Location = new System.Drawing.Point(3, 188);
+            this.labelTS63.Location = new System.Drawing.Point(3, 153);
             this.labelTS63.Name = "labelTS63";
             this.labelTS63.Size = new System.Drawing.Size(35, 16);
             this.labelTS63.TabIndex = 374;
@@ -18943,7 +18943,7 @@ namespace Thetis
             // 
             this.chkPenOCxmitVHF117.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmitVHF117.Image = null;
-            this.chkPenOCxmitVHF117.Location = new System.Drawing.Point(269, 253);
+            this.chkPenOCxmitVHF117.Location = new System.Drawing.Point(269, 218);
             this.chkPenOCxmitVHF117.Name = "chkPenOCxmitVHF117";
             this.chkPenOCxmitVHF117.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmitVHF117.TabIndex = 366;
@@ -18954,7 +18954,7 @@ namespace Thetis
             // 
             this.chkPenOCxmitVHF116.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmitVHF116.Image = null;
-            this.chkPenOCxmitVHF116.Location = new System.Drawing.Point(253, 253);
+            this.chkPenOCxmitVHF116.Location = new System.Drawing.Point(253, 218);
             this.chkPenOCxmitVHF116.Name = "chkPenOCxmitVHF116";
             this.chkPenOCxmitVHF116.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmitVHF116.TabIndex = 365;
@@ -18965,7 +18965,7 @@ namespace Thetis
             // 
             this.chkPenOCxmitVHF115.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmitVHF115.Image = null;
-            this.chkPenOCxmitVHF115.Location = new System.Drawing.Point(237, 253);
+            this.chkPenOCxmitVHF115.Location = new System.Drawing.Point(237, 218);
             this.chkPenOCxmitVHF115.Name = "chkPenOCxmitVHF115";
             this.chkPenOCxmitVHF115.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmitVHF115.TabIndex = 364;
@@ -18976,7 +18976,7 @@ namespace Thetis
             // 
             this.chkPenOCxmitVHF114.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmitVHF114.Image = null;
-            this.chkPenOCxmitVHF114.Location = new System.Drawing.Point(221, 253);
+            this.chkPenOCxmitVHF114.Location = new System.Drawing.Point(221, 218);
             this.chkPenOCxmitVHF114.Name = "chkPenOCxmitVHF114";
             this.chkPenOCxmitVHF114.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmitVHF114.TabIndex = 363;
@@ -18987,7 +18987,7 @@ namespace Thetis
             // 
             this.chkPenOCxmitVHF113.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmitVHF113.Image = null;
-            this.chkPenOCxmitVHF113.Location = new System.Drawing.Point(205, 253);
+            this.chkPenOCxmitVHF113.Location = new System.Drawing.Point(205, 218);
             this.chkPenOCxmitVHF113.Name = "chkPenOCxmitVHF113";
             this.chkPenOCxmitVHF113.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmitVHF113.TabIndex = 362;
@@ -18998,7 +18998,7 @@ namespace Thetis
             // 
             this.chkPenOCxmitVHF112.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmitVHF112.Image = null;
-            this.chkPenOCxmitVHF112.Location = new System.Drawing.Point(189, 253);
+            this.chkPenOCxmitVHF112.Location = new System.Drawing.Point(189, 218);
             this.chkPenOCxmitVHF112.Name = "chkPenOCxmitVHF112";
             this.chkPenOCxmitVHF112.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmitVHF112.TabIndex = 361;
@@ -19009,7 +19009,7 @@ namespace Thetis
             // 
             this.chkPenOCxmitVHF111.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmitVHF111.Image = null;
-            this.chkPenOCxmitVHF111.Location = new System.Drawing.Point(173, 253);
+            this.chkPenOCxmitVHF111.Location = new System.Drawing.Point(173, 218);
             this.chkPenOCxmitVHF111.Name = "chkPenOCxmitVHF111";
             this.chkPenOCxmitVHF111.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmitVHF111.TabIndex = 360;
@@ -19020,7 +19020,7 @@ namespace Thetis
             // 
             this.chkPenOCrcvVHF117.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcvVHF117.Image = null;
-            this.chkPenOCrcvVHF117.Location = new System.Drawing.Point(141, 252);
+            this.chkPenOCrcvVHF117.Location = new System.Drawing.Point(141, 217);
             this.chkPenOCrcvVHF117.Name = "chkPenOCrcvVHF117";
             this.chkPenOCrcvVHF117.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcvVHF117.TabIndex = 359;
@@ -19031,7 +19031,7 @@ namespace Thetis
             // 
             this.chkPenOCrcvVHF116.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcvVHF116.Image = null;
-            this.chkPenOCrcvVHF116.Location = new System.Drawing.Point(125, 252);
+            this.chkPenOCrcvVHF116.Location = new System.Drawing.Point(125, 217);
             this.chkPenOCrcvVHF116.Name = "chkPenOCrcvVHF116";
             this.chkPenOCrcvVHF116.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcvVHF116.TabIndex = 358;
@@ -19042,7 +19042,7 @@ namespace Thetis
             // 
             this.chkPenOCrcvVHF115.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcvVHF115.Image = null;
-            this.chkPenOCrcvVHF115.Location = new System.Drawing.Point(109, 252);
+            this.chkPenOCrcvVHF115.Location = new System.Drawing.Point(109, 217);
             this.chkPenOCrcvVHF115.Name = "chkPenOCrcvVHF115";
             this.chkPenOCrcvVHF115.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcvVHF115.TabIndex = 357;
@@ -19053,7 +19053,7 @@ namespace Thetis
             // 
             this.chkPenOCrcvVHF114.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcvVHF114.Image = null;
-            this.chkPenOCrcvVHF114.Location = new System.Drawing.Point(93, 252);
+            this.chkPenOCrcvVHF114.Location = new System.Drawing.Point(93, 217);
             this.chkPenOCrcvVHF114.Name = "chkPenOCrcvVHF114";
             this.chkPenOCrcvVHF114.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcvVHF114.TabIndex = 356;
@@ -19064,7 +19064,7 @@ namespace Thetis
             // 
             this.chkPenOCrcvVHF113.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcvVHF113.Image = null;
-            this.chkPenOCrcvVHF113.Location = new System.Drawing.Point(77, 252);
+            this.chkPenOCrcvVHF113.Location = new System.Drawing.Point(77, 217);
             this.chkPenOCrcvVHF113.Name = "chkPenOCrcvVHF113";
             this.chkPenOCrcvVHF113.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcvVHF113.TabIndex = 355;
@@ -19075,7 +19075,7 @@ namespace Thetis
             // 
             this.chkPenOCrcvVHF112.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcvVHF112.Image = null;
-            this.chkPenOCrcvVHF112.Location = new System.Drawing.Point(61, 252);
+            this.chkPenOCrcvVHF112.Location = new System.Drawing.Point(61, 217);
             this.chkPenOCrcvVHF112.Name = "chkPenOCrcvVHF112";
             this.chkPenOCrcvVHF112.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcvVHF112.TabIndex = 354;
@@ -19086,7 +19086,7 @@ namespace Thetis
             // 
             this.chkPenOCrcvVHF111.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcvVHF111.Image = null;
-            this.chkPenOCrcvVHF111.Location = new System.Drawing.Point(45, 252);
+            this.chkPenOCrcvVHF111.Location = new System.Drawing.Point(45, 217);
             this.chkPenOCrcvVHF111.Name = "chkPenOCrcvVHF111";
             this.chkPenOCrcvVHF111.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcvVHF111.TabIndex = 353;
@@ -19097,7 +19097,7 @@ namespace Thetis
             // 
             this.chkPenOCxmitVHF107.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmitVHF107.Image = null;
-            this.chkPenOCxmitVHF107.Location = new System.Drawing.Point(269, 237);
+            this.chkPenOCxmitVHF107.Location = new System.Drawing.Point(269, 202);
             this.chkPenOCxmitVHF107.Name = "chkPenOCxmitVHF107";
             this.chkPenOCxmitVHF107.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmitVHF107.TabIndex = 352;
@@ -19108,7 +19108,7 @@ namespace Thetis
             // 
             this.chkPenOCxmitVHF106.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmitVHF106.Image = null;
-            this.chkPenOCxmitVHF106.Location = new System.Drawing.Point(253, 237);
+            this.chkPenOCxmitVHF106.Location = new System.Drawing.Point(253, 202);
             this.chkPenOCxmitVHF106.Name = "chkPenOCxmitVHF106";
             this.chkPenOCxmitVHF106.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmitVHF106.TabIndex = 351;
@@ -19119,7 +19119,7 @@ namespace Thetis
             // 
             this.chkPenOCxmitVHF105.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmitVHF105.Image = null;
-            this.chkPenOCxmitVHF105.Location = new System.Drawing.Point(237, 237);
+            this.chkPenOCxmitVHF105.Location = new System.Drawing.Point(237, 202);
             this.chkPenOCxmitVHF105.Name = "chkPenOCxmitVHF105";
             this.chkPenOCxmitVHF105.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmitVHF105.TabIndex = 350;
@@ -19130,7 +19130,7 @@ namespace Thetis
             // 
             this.chkPenOCxmitVHF104.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmitVHF104.Image = null;
-            this.chkPenOCxmitVHF104.Location = new System.Drawing.Point(221, 237);
+            this.chkPenOCxmitVHF104.Location = new System.Drawing.Point(221, 202);
             this.chkPenOCxmitVHF104.Name = "chkPenOCxmitVHF104";
             this.chkPenOCxmitVHF104.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmitVHF104.TabIndex = 349;
@@ -19141,7 +19141,7 @@ namespace Thetis
             // 
             this.chkPenOCxmitVHF103.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmitVHF103.Image = null;
-            this.chkPenOCxmitVHF103.Location = new System.Drawing.Point(205, 237);
+            this.chkPenOCxmitVHF103.Location = new System.Drawing.Point(205, 202);
             this.chkPenOCxmitVHF103.Name = "chkPenOCxmitVHF103";
             this.chkPenOCxmitVHF103.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmitVHF103.TabIndex = 348;
@@ -19152,7 +19152,7 @@ namespace Thetis
             // 
             this.chkPenOCxmitVHF102.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmitVHF102.Image = null;
-            this.chkPenOCxmitVHF102.Location = new System.Drawing.Point(189, 237);
+            this.chkPenOCxmitVHF102.Location = new System.Drawing.Point(189, 202);
             this.chkPenOCxmitVHF102.Name = "chkPenOCxmitVHF102";
             this.chkPenOCxmitVHF102.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmitVHF102.TabIndex = 347;
@@ -19163,7 +19163,7 @@ namespace Thetis
             // 
             this.chkPenOCxmitVHF101.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmitVHF101.Image = null;
-            this.chkPenOCxmitVHF101.Location = new System.Drawing.Point(173, 237);
+            this.chkPenOCxmitVHF101.Location = new System.Drawing.Point(173, 202);
             this.chkPenOCxmitVHF101.Name = "chkPenOCxmitVHF101";
             this.chkPenOCxmitVHF101.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmitVHF101.TabIndex = 346;
@@ -19174,7 +19174,7 @@ namespace Thetis
             // 
             this.chkPenOCrcvVHF107.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcvVHF107.Image = null;
-            this.chkPenOCrcvVHF107.Location = new System.Drawing.Point(141, 236);
+            this.chkPenOCrcvVHF107.Location = new System.Drawing.Point(141, 201);
             this.chkPenOCrcvVHF107.Name = "chkPenOCrcvVHF107";
             this.chkPenOCrcvVHF107.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcvVHF107.TabIndex = 345;
@@ -19185,7 +19185,7 @@ namespace Thetis
             // 
             this.chkPenOCrcvVHF106.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcvVHF106.Image = null;
-            this.chkPenOCrcvVHF106.Location = new System.Drawing.Point(125, 236);
+            this.chkPenOCrcvVHF106.Location = new System.Drawing.Point(125, 201);
             this.chkPenOCrcvVHF106.Name = "chkPenOCrcvVHF106";
             this.chkPenOCrcvVHF106.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcvVHF106.TabIndex = 344;
@@ -19196,7 +19196,7 @@ namespace Thetis
             // 
             this.chkPenOCrcvVHF105.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcvVHF105.Image = null;
-            this.chkPenOCrcvVHF105.Location = new System.Drawing.Point(109, 236);
+            this.chkPenOCrcvVHF105.Location = new System.Drawing.Point(109, 201);
             this.chkPenOCrcvVHF105.Name = "chkPenOCrcvVHF105";
             this.chkPenOCrcvVHF105.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcvVHF105.TabIndex = 343;
@@ -19207,7 +19207,7 @@ namespace Thetis
             // 
             this.chkPenOCrcvVHF104.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcvVHF104.Image = null;
-            this.chkPenOCrcvVHF104.Location = new System.Drawing.Point(93, 236);
+            this.chkPenOCrcvVHF104.Location = new System.Drawing.Point(93, 201);
             this.chkPenOCrcvVHF104.Name = "chkPenOCrcvVHF104";
             this.chkPenOCrcvVHF104.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcvVHF104.TabIndex = 342;
@@ -19218,7 +19218,7 @@ namespace Thetis
             // 
             this.chkPenOCrcvVHF103.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcvVHF103.Image = null;
-            this.chkPenOCrcvVHF103.Location = new System.Drawing.Point(77, 236);
+            this.chkPenOCrcvVHF103.Location = new System.Drawing.Point(77, 201);
             this.chkPenOCrcvVHF103.Name = "chkPenOCrcvVHF103";
             this.chkPenOCrcvVHF103.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcvVHF103.TabIndex = 341;
@@ -19229,7 +19229,7 @@ namespace Thetis
             // 
             this.chkPenOCrcvVHF102.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcvVHF102.Image = null;
-            this.chkPenOCrcvVHF102.Location = new System.Drawing.Point(61, 236);
+            this.chkPenOCrcvVHF102.Location = new System.Drawing.Point(61, 201);
             this.chkPenOCrcvVHF102.Name = "chkPenOCrcvVHF102";
             this.chkPenOCrcvVHF102.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcvVHF102.TabIndex = 340;
@@ -19240,7 +19240,7 @@ namespace Thetis
             // 
             this.chkPenOCrcvVHF101.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcvVHF101.Image = null;
-            this.chkPenOCrcvVHF101.Location = new System.Drawing.Point(45, 236);
+            this.chkPenOCrcvVHF101.Location = new System.Drawing.Point(45, 201);
             this.chkPenOCrcvVHF101.Name = "chkPenOCrcvVHF101";
             this.chkPenOCrcvVHF101.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcvVHF101.TabIndex = 339;
@@ -19251,7 +19251,7 @@ namespace Thetis
             // 
             this.chkPenOCxmitVHF97.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmitVHF97.Image = null;
-            this.chkPenOCxmitVHF97.Location = new System.Drawing.Point(269, 221);
+            this.chkPenOCxmitVHF97.Location = new System.Drawing.Point(269, 186);
             this.chkPenOCxmitVHF97.Name = "chkPenOCxmitVHF97";
             this.chkPenOCxmitVHF97.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmitVHF97.TabIndex = 338;
@@ -19262,7 +19262,7 @@ namespace Thetis
             // 
             this.chkPenOCxmitVHF96.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmitVHF96.Image = null;
-            this.chkPenOCxmitVHF96.Location = new System.Drawing.Point(253, 221);
+            this.chkPenOCxmitVHF96.Location = new System.Drawing.Point(253, 186);
             this.chkPenOCxmitVHF96.Name = "chkPenOCxmitVHF96";
             this.chkPenOCxmitVHF96.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmitVHF96.TabIndex = 337;
@@ -19273,7 +19273,7 @@ namespace Thetis
             // 
             this.chkPenOCxmitVHF95.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmitVHF95.Image = null;
-            this.chkPenOCxmitVHF95.Location = new System.Drawing.Point(237, 221);
+            this.chkPenOCxmitVHF95.Location = new System.Drawing.Point(237, 186);
             this.chkPenOCxmitVHF95.Name = "chkPenOCxmitVHF95";
             this.chkPenOCxmitVHF95.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmitVHF95.TabIndex = 336;
@@ -19284,7 +19284,7 @@ namespace Thetis
             // 
             this.chkPenOCxmitVHF94.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmitVHF94.Image = null;
-            this.chkPenOCxmitVHF94.Location = new System.Drawing.Point(221, 221);
+            this.chkPenOCxmitVHF94.Location = new System.Drawing.Point(221, 186);
             this.chkPenOCxmitVHF94.Name = "chkPenOCxmitVHF94";
             this.chkPenOCxmitVHF94.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmitVHF94.TabIndex = 335;
@@ -19295,7 +19295,7 @@ namespace Thetis
             // 
             this.chkPenOCxmitVHF93.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmitVHF93.Image = null;
-            this.chkPenOCxmitVHF93.Location = new System.Drawing.Point(205, 221);
+            this.chkPenOCxmitVHF93.Location = new System.Drawing.Point(205, 186);
             this.chkPenOCxmitVHF93.Name = "chkPenOCxmitVHF93";
             this.chkPenOCxmitVHF93.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmitVHF93.TabIndex = 334;
@@ -19306,7 +19306,7 @@ namespace Thetis
             // 
             this.chkPenOCxmitVHF92.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmitVHF92.Image = null;
-            this.chkPenOCxmitVHF92.Location = new System.Drawing.Point(189, 221);
+            this.chkPenOCxmitVHF92.Location = new System.Drawing.Point(189, 186);
             this.chkPenOCxmitVHF92.Name = "chkPenOCxmitVHF92";
             this.chkPenOCxmitVHF92.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmitVHF92.TabIndex = 333;
@@ -19317,7 +19317,7 @@ namespace Thetis
             // 
             this.chkPenOCxmitVHF91.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmitVHF91.Image = null;
-            this.chkPenOCxmitVHF91.Location = new System.Drawing.Point(173, 221);
+            this.chkPenOCxmitVHF91.Location = new System.Drawing.Point(173, 186);
             this.chkPenOCxmitVHF91.Name = "chkPenOCxmitVHF91";
             this.chkPenOCxmitVHF91.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmitVHF91.TabIndex = 332;
@@ -19328,7 +19328,7 @@ namespace Thetis
             // 
             this.chkPenOCrcvVHF97.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcvVHF97.Image = null;
-            this.chkPenOCrcvVHF97.Location = new System.Drawing.Point(141, 220);
+            this.chkPenOCrcvVHF97.Location = new System.Drawing.Point(141, 185);
             this.chkPenOCrcvVHF97.Name = "chkPenOCrcvVHF97";
             this.chkPenOCrcvVHF97.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcvVHF97.TabIndex = 331;
@@ -19339,7 +19339,7 @@ namespace Thetis
             // 
             this.chkPenOCrcvVHF96.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcvVHF96.Image = null;
-            this.chkPenOCrcvVHF96.Location = new System.Drawing.Point(125, 220);
+            this.chkPenOCrcvVHF96.Location = new System.Drawing.Point(125, 185);
             this.chkPenOCrcvVHF96.Name = "chkPenOCrcvVHF96";
             this.chkPenOCrcvVHF96.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcvVHF96.TabIndex = 330;
@@ -19350,7 +19350,7 @@ namespace Thetis
             // 
             this.chkPenOCrcvVHF95.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcvVHF95.Image = null;
-            this.chkPenOCrcvVHF95.Location = new System.Drawing.Point(109, 220);
+            this.chkPenOCrcvVHF95.Location = new System.Drawing.Point(109, 185);
             this.chkPenOCrcvVHF95.Name = "chkPenOCrcvVHF95";
             this.chkPenOCrcvVHF95.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcvVHF95.TabIndex = 329;
@@ -19361,7 +19361,7 @@ namespace Thetis
             // 
             this.chkPenOCrcvVHF94.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcvVHF94.Image = null;
-            this.chkPenOCrcvVHF94.Location = new System.Drawing.Point(93, 220);
+            this.chkPenOCrcvVHF94.Location = new System.Drawing.Point(93, 185);
             this.chkPenOCrcvVHF94.Name = "chkPenOCrcvVHF94";
             this.chkPenOCrcvVHF94.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcvVHF94.TabIndex = 328;
@@ -19372,7 +19372,7 @@ namespace Thetis
             // 
             this.chkPenOCrcvVHF93.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcvVHF93.Image = null;
-            this.chkPenOCrcvVHF93.Location = new System.Drawing.Point(77, 220);
+            this.chkPenOCrcvVHF93.Location = new System.Drawing.Point(77, 185);
             this.chkPenOCrcvVHF93.Name = "chkPenOCrcvVHF93";
             this.chkPenOCrcvVHF93.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcvVHF93.TabIndex = 327;
@@ -19383,7 +19383,7 @@ namespace Thetis
             // 
             this.chkPenOCrcvVHF92.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcvVHF92.Image = null;
-            this.chkPenOCrcvVHF92.Location = new System.Drawing.Point(61, 220);
+            this.chkPenOCrcvVHF92.Location = new System.Drawing.Point(61, 185);
             this.chkPenOCrcvVHF92.Name = "chkPenOCrcvVHF92";
             this.chkPenOCrcvVHF92.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcvVHF92.TabIndex = 326;
@@ -19394,7 +19394,7 @@ namespace Thetis
             // 
             this.chkPenOCrcvVHF91.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcvVHF91.Image = null;
-            this.chkPenOCrcvVHF91.Location = new System.Drawing.Point(45, 220);
+            this.chkPenOCrcvVHF91.Location = new System.Drawing.Point(45, 185);
             this.chkPenOCrcvVHF91.Name = "chkPenOCrcvVHF91";
             this.chkPenOCrcvVHF91.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcvVHF91.TabIndex = 325;
@@ -19405,7 +19405,7 @@ namespace Thetis
             // 
             this.chkPenOCxmitVHF87.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmitVHF87.Image = null;
-            this.chkPenOCxmitVHF87.Location = new System.Drawing.Point(269, 205);
+            this.chkPenOCxmitVHF87.Location = new System.Drawing.Point(269, 170);
             this.chkPenOCxmitVHF87.Name = "chkPenOCxmitVHF87";
             this.chkPenOCxmitVHF87.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmitVHF87.TabIndex = 324;
@@ -19416,7 +19416,7 @@ namespace Thetis
             // 
             this.chkPenOCxmitVHF86.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmitVHF86.Image = null;
-            this.chkPenOCxmitVHF86.Location = new System.Drawing.Point(253, 205);
+            this.chkPenOCxmitVHF86.Location = new System.Drawing.Point(253, 170);
             this.chkPenOCxmitVHF86.Name = "chkPenOCxmitVHF86";
             this.chkPenOCxmitVHF86.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmitVHF86.TabIndex = 323;
@@ -19427,7 +19427,7 @@ namespace Thetis
             // 
             this.chkPenOCxmitVHF85.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmitVHF85.Image = null;
-            this.chkPenOCxmitVHF85.Location = new System.Drawing.Point(237, 205);
+            this.chkPenOCxmitVHF85.Location = new System.Drawing.Point(237, 170);
             this.chkPenOCxmitVHF85.Name = "chkPenOCxmitVHF85";
             this.chkPenOCxmitVHF85.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmitVHF85.TabIndex = 322;
@@ -19438,7 +19438,7 @@ namespace Thetis
             // 
             this.chkPenOCxmitVHF84.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmitVHF84.Image = null;
-            this.chkPenOCxmitVHF84.Location = new System.Drawing.Point(221, 205);
+            this.chkPenOCxmitVHF84.Location = new System.Drawing.Point(221, 170);
             this.chkPenOCxmitVHF84.Name = "chkPenOCxmitVHF84";
             this.chkPenOCxmitVHF84.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmitVHF84.TabIndex = 321;
@@ -19449,7 +19449,7 @@ namespace Thetis
             // 
             this.chkPenOCxmitVHF83.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmitVHF83.Image = null;
-            this.chkPenOCxmitVHF83.Location = new System.Drawing.Point(205, 205);
+            this.chkPenOCxmitVHF83.Location = new System.Drawing.Point(205, 170);
             this.chkPenOCxmitVHF83.Name = "chkPenOCxmitVHF83";
             this.chkPenOCxmitVHF83.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmitVHF83.TabIndex = 320;
@@ -19460,7 +19460,7 @@ namespace Thetis
             // 
             this.chkPenOCxmitVHF82.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmitVHF82.Image = null;
-            this.chkPenOCxmitVHF82.Location = new System.Drawing.Point(189, 205);
+            this.chkPenOCxmitVHF82.Location = new System.Drawing.Point(189, 170);
             this.chkPenOCxmitVHF82.Name = "chkPenOCxmitVHF82";
             this.chkPenOCxmitVHF82.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmitVHF82.TabIndex = 319;
@@ -19471,7 +19471,7 @@ namespace Thetis
             // 
             this.chkPenOCxmitVHF81.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmitVHF81.Image = null;
-            this.chkPenOCxmitVHF81.Location = new System.Drawing.Point(173, 205);
+            this.chkPenOCxmitVHF81.Location = new System.Drawing.Point(173, 170);
             this.chkPenOCxmitVHF81.Name = "chkPenOCxmitVHF81";
             this.chkPenOCxmitVHF81.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmitVHF81.TabIndex = 318;
@@ -19482,7 +19482,7 @@ namespace Thetis
             // 
             this.chkPenOCrcvVHF87.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcvVHF87.Image = null;
-            this.chkPenOCrcvVHF87.Location = new System.Drawing.Point(141, 204);
+            this.chkPenOCrcvVHF87.Location = new System.Drawing.Point(141, 169);
             this.chkPenOCrcvVHF87.Name = "chkPenOCrcvVHF87";
             this.chkPenOCrcvVHF87.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcvVHF87.TabIndex = 317;
@@ -19493,7 +19493,7 @@ namespace Thetis
             // 
             this.chkPenOCrcvVHF86.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcvVHF86.Image = null;
-            this.chkPenOCrcvVHF86.Location = new System.Drawing.Point(125, 204);
+            this.chkPenOCrcvVHF86.Location = new System.Drawing.Point(125, 169);
             this.chkPenOCrcvVHF86.Name = "chkPenOCrcvVHF86";
             this.chkPenOCrcvVHF86.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcvVHF86.TabIndex = 316;
@@ -19504,7 +19504,7 @@ namespace Thetis
             // 
             this.chkPenOCrcvVHF85.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcvVHF85.Image = null;
-            this.chkPenOCrcvVHF85.Location = new System.Drawing.Point(109, 204);
+            this.chkPenOCrcvVHF85.Location = new System.Drawing.Point(109, 169);
             this.chkPenOCrcvVHF85.Name = "chkPenOCrcvVHF85";
             this.chkPenOCrcvVHF85.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcvVHF85.TabIndex = 315;
@@ -19515,7 +19515,7 @@ namespace Thetis
             // 
             this.chkPenOCrcvVHF84.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcvVHF84.Image = null;
-            this.chkPenOCrcvVHF84.Location = new System.Drawing.Point(93, 204);
+            this.chkPenOCrcvVHF84.Location = new System.Drawing.Point(93, 169);
             this.chkPenOCrcvVHF84.Name = "chkPenOCrcvVHF84";
             this.chkPenOCrcvVHF84.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcvVHF84.TabIndex = 314;
@@ -19526,7 +19526,7 @@ namespace Thetis
             // 
             this.chkPenOCrcvVHF83.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcvVHF83.Image = null;
-            this.chkPenOCrcvVHF83.Location = new System.Drawing.Point(77, 204);
+            this.chkPenOCrcvVHF83.Location = new System.Drawing.Point(77, 169);
             this.chkPenOCrcvVHF83.Name = "chkPenOCrcvVHF83";
             this.chkPenOCrcvVHF83.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcvVHF83.TabIndex = 313;
@@ -19537,7 +19537,7 @@ namespace Thetis
             // 
             this.chkPenOCrcvVHF82.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcvVHF82.Image = null;
-            this.chkPenOCrcvVHF82.Location = new System.Drawing.Point(61, 204);
+            this.chkPenOCrcvVHF82.Location = new System.Drawing.Point(61, 169);
             this.chkPenOCrcvVHF82.Name = "chkPenOCrcvVHF82";
             this.chkPenOCrcvVHF82.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcvVHF82.TabIndex = 312;
@@ -19548,7 +19548,7 @@ namespace Thetis
             // 
             this.chkPenOCrcvVHF81.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcvVHF81.Image = null;
-            this.chkPenOCrcvVHF81.Location = new System.Drawing.Point(45, 204);
+            this.chkPenOCrcvVHF81.Location = new System.Drawing.Point(45, 169);
             this.chkPenOCrcvVHF81.Name = "chkPenOCrcvVHF81";
             this.chkPenOCrcvVHF81.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcvVHF81.TabIndex = 311;
@@ -19559,7 +19559,7 @@ namespace Thetis
             // 
             this.chkPenOCxmitVHF77.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmitVHF77.Image = null;
-            this.chkPenOCxmitVHF77.Location = new System.Drawing.Point(269, 189);
+            this.chkPenOCxmitVHF77.Location = new System.Drawing.Point(269, 154);
             this.chkPenOCxmitVHF77.Name = "chkPenOCxmitVHF77";
             this.chkPenOCxmitVHF77.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmitVHF77.TabIndex = 310;
@@ -19570,7 +19570,7 @@ namespace Thetis
             // 
             this.chkPenOCxmitVHF76.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmitVHF76.Image = null;
-            this.chkPenOCxmitVHF76.Location = new System.Drawing.Point(253, 189);
+            this.chkPenOCxmitVHF76.Location = new System.Drawing.Point(253, 154);
             this.chkPenOCxmitVHF76.Name = "chkPenOCxmitVHF76";
             this.chkPenOCxmitVHF76.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmitVHF76.TabIndex = 309;
@@ -19581,7 +19581,7 @@ namespace Thetis
             // 
             this.chkPenOCxmitVHF75.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmitVHF75.Image = null;
-            this.chkPenOCxmitVHF75.Location = new System.Drawing.Point(237, 189);
+            this.chkPenOCxmitVHF75.Location = new System.Drawing.Point(237, 154);
             this.chkPenOCxmitVHF75.Name = "chkPenOCxmitVHF75";
             this.chkPenOCxmitVHF75.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmitVHF75.TabIndex = 308;
@@ -19592,7 +19592,7 @@ namespace Thetis
             // 
             this.chkPenOCxmitVHF74.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmitVHF74.Image = null;
-            this.chkPenOCxmitVHF74.Location = new System.Drawing.Point(221, 189);
+            this.chkPenOCxmitVHF74.Location = new System.Drawing.Point(221, 154);
             this.chkPenOCxmitVHF74.Name = "chkPenOCxmitVHF74";
             this.chkPenOCxmitVHF74.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmitVHF74.TabIndex = 307;
@@ -19603,7 +19603,7 @@ namespace Thetis
             // 
             this.chkPenOCxmitVHF73.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmitVHF73.Image = null;
-            this.chkPenOCxmitVHF73.Location = new System.Drawing.Point(205, 189);
+            this.chkPenOCxmitVHF73.Location = new System.Drawing.Point(205, 154);
             this.chkPenOCxmitVHF73.Name = "chkPenOCxmitVHF73";
             this.chkPenOCxmitVHF73.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmitVHF73.TabIndex = 306;
@@ -19614,7 +19614,7 @@ namespace Thetis
             // 
             this.chkPenOCxmitVHF72.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmitVHF72.Image = null;
-            this.chkPenOCxmitVHF72.Location = new System.Drawing.Point(189, 189);
+            this.chkPenOCxmitVHF72.Location = new System.Drawing.Point(189, 154);
             this.chkPenOCxmitVHF72.Name = "chkPenOCxmitVHF72";
             this.chkPenOCxmitVHF72.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmitVHF72.TabIndex = 305;
@@ -19625,7 +19625,7 @@ namespace Thetis
             // 
             this.chkPenOCxmitVHF71.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCxmitVHF71.Image = null;
-            this.chkPenOCxmitVHF71.Location = new System.Drawing.Point(173, 189);
+            this.chkPenOCxmitVHF71.Location = new System.Drawing.Point(173, 154);
             this.chkPenOCxmitVHF71.Name = "chkPenOCxmitVHF71";
             this.chkPenOCxmitVHF71.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCxmitVHF71.TabIndex = 304;
@@ -19636,7 +19636,7 @@ namespace Thetis
             // 
             this.chkPenOCrcvVHF77.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcvVHF77.Image = null;
-            this.chkPenOCrcvVHF77.Location = new System.Drawing.Point(141, 188);
+            this.chkPenOCrcvVHF77.Location = new System.Drawing.Point(141, 153);
             this.chkPenOCrcvVHF77.Name = "chkPenOCrcvVHF77";
             this.chkPenOCrcvVHF77.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcvVHF77.TabIndex = 303;
@@ -19647,7 +19647,7 @@ namespace Thetis
             // 
             this.chkPenOCrcvVHF76.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcvVHF76.Image = null;
-            this.chkPenOCrcvVHF76.Location = new System.Drawing.Point(125, 188);
+            this.chkPenOCrcvVHF76.Location = new System.Drawing.Point(125, 153);
             this.chkPenOCrcvVHF76.Name = "chkPenOCrcvVHF76";
             this.chkPenOCrcvVHF76.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcvVHF76.TabIndex = 302;
@@ -19658,7 +19658,7 @@ namespace Thetis
             // 
             this.chkPenOCrcvVHF75.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcvVHF75.Image = null;
-            this.chkPenOCrcvVHF75.Location = new System.Drawing.Point(109, 188);
+            this.chkPenOCrcvVHF75.Location = new System.Drawing.Point(109, 153);
             this.chkPenOCrcvVHF75.Name = "chkPenOCrcvVHF75";
             this.chkPenOCrcvVHF75.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcvVHF75.TabIndex = 301;
@@ -19669,7 +19669,7 @@ namespace Thetis
             // 
             this.chkPenOCrcvVHF74.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcvVHF74.Image = null;
-            this.chkPenOCrcvVHF74.Location = new System.Drawing.Point(93, 188);
+            this.chkPenOCrcvVHF74.Location = new System.Drawing.Point(93, 153);
             this.chkPenOCrcvVHF74.Name = "chkPenOCrcvVHF74";
             this.chkPenOCrcvVHF74.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcvVHF74.TabIndex = 300;
@@ -19680,7 +19680,7 @@ namespace Thetis
             // 
             this.chkPenOCrcvVHF73.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcvVHF73.Image = null;
-            this.chkPenOCrcvVHF73.Location = new System.Drawing.Point(77, 188);
+            this.chkPenOCrcvVHF73.Location = new System.Drawing.Point(77, 153);
             this.chkPenOCrcvVHF73.Name = "chkPenOCrcvVHF73";
             this.chkPenOCrcvVHF73.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcvVHF73.TabIndex = 299;
@@ -19691,7 +19691,7 @@ namespace Thetis
             // 
             this.chkPenOCrcvVHF72.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcvVHF72.Image = null;
-            this.chkPenOCrcvVHF72.Location = new System.Drawing.Point(61, 188);
+            this.chkPenOCrcvVHF72.Location = new System.Drawing.Point(61, 153);
             this.chkPenOCrcvVHF72.Name = "chkPenOCrcvVHF72";
             this.chkPenOCrcvVHF72.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcvVHF72.TabIndex = 298;
@@ -19702,7 +19702,7 @@ namespace Thetis
             // 
             this.chkPenOCrcvVHF71.BackColor = System.Drawing.SystemColors.Control;
             this.chkPenOCrcvVHF71.Image = null;
-            this.chkPenOCrcvVHF71.Location = new System.Drawing.Point(45, 188);
+            this.chkPenOCrcvVHF71.Location = new System.Drawing.Point(45, 153);
             this.chkPenOCrcvVHF71.Name = "chkPenOCrcvVHF71";
             this.chkPenOCrcvVHF71.Size = new System.Drawing.Size(16, 16);
             this.chkPenOCrcvVHF71.TabIndex = 297;
@@ -20793,7 +20793,7 @@ namespace Thetis
             this.btnPennyCtrlVHFReset.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnPennyCtrlVHFReset.FlatStyle = System.Windows.Forms.FlatStyle.System;
             this.btnPennyCtrlVHFReset.Image = null;
-            this.btnPennyCtrlVHFReset.Location = new System.Drawing.Point(234, 325);
+            this.btnPennyCtrlVHFReset.Location = new System.Drawing.Point(234, 290);
             this.btnPennyCtrlVHFReset.Name = "btnPennyCtrlVHFReset";
             this.btnPennyCtrlVHFReset.Selectable = true;
             this.btnPennyCtrlVHFReset.Size = new System.Drawing.Size(75, 23);
@@ -20853,7 +20853,7 @@ namespace Thetis
             // 
             this.labelTS595.AutoSize = true;
             this.labelTS595.Image = null;
-            this.labelTS595.Location = new System.Drawing.Point(5, 242);
+            this.labelTS595.Location = new System.Drawing.Point(5, 207);
             this.labelTS595.Name = "labelTS595";
             this.labelTS595.Size = new System.Drawing.Size(31, 13);
             this.labelTS595.TabIndex = 46;
@@ -20863,7 +20863,7 @@ namespace Thetis
             // 
             this.labelTS596.AutoSize = true;
             this.labelTS596.Image = null;
-            this.labelTS596.Location = new System.Drawing.Point(5, 215);
+            this.labelTS596.Location = new System.Drawing.Point(5, 180);
             this.labelTS596.Name = "labelTS596";
             this.labelTS596.Size = new System.Drawing.Size(31, 13);
             this.labelTS596.TabIndex = 45;
@@ -20873,7 +20873,7 @@ namespace Thetis
             // 
             this.labelTS597.AutoSize = true;
             this.labelTS597.Image = null;
-            this.labelTS597.Location = new System.Drawing.Point(5, 188);
+            this.labelTS597.Location = new System.Drawing.Point(5, 153);
             this.labelTS597.Name = "labelTS597";
             this.labelTS597.Size = new System.Drawing.Size(31, 13);
             this.labelTS597.TabIndex = 44;
@@ -20923,7 +20923,7 @@ namespace Thetis
             // 
             this.chkPin7TXPASWL.AutoSize = true;
             this.chkPin7TXPASWL.Image = null;
-            this.chkPin7TXPASWL.Location = new System.Drawing.Point(82, 244);
+            this.chkPin7TXPASWL.Location = new System.Drawing.Point(82, 209);
             this.chkPin7TXPASWL.Name = "chkPin7TXPASWL";
             this.chkPin7TXPASWL.Size = new System.Drawing.Size(15, 14);
             this.chkPin7TXPASWL.TabIndex = 39;
@@ -20936,7 +20936,7 @@ namespace Thetis
             // 
             this.chkPin7RXPASWL.AutoSize = true;
             this.chkPin7RXPASWL.Image = null;
-            this.chkPin7RXPASWL.Location = new System.Drawing.Point(42, 244);
+            this.chkPin7RXPASWL.Location = new System.Drawing.Point(42, 209);
             this.chkPin7RXPASWL.Name = "chkPin7RXPASWL";
             this.chkPin7RXPASWL.Size = new System.Drawing.Size(15, 14);
             this.chkPin7RXPASWL.TabIndex = 39;
@@ -20949,7 +20949,7 @@ namespace Thetis
             // 
             this.chkPin6TXPASWL.AutoSize = true;
             this.chkPin6TXPASWL.Image = null;
-            this.chkPin6TXPASWL.Location = new System.Drawing.Point(82, 217);
+            this.chkPin6TXPASWL.Location = new System.Drawing.Point(82, 182);
             this.chkPin6TXPASWL.Name = "chkPin6TXPASWL";
             this.chkPin6TXPASWL.Size = new System.Drawing.Size(15, 14);
             this.chkPin6TXPASWL.TabIndex = 38;
@@ -20972,7 +20972,7 @@ namespace Thetis
             // 
             this.chkPin5TXPASWL.AutoSize = true;
             this.chkPin5TXPASWL.Image = null;
-            this.chkPin5TXPASWL.Location = new System.Drawing.Point(82, 189);
+            this.chkPin5TXPASWL.Location = new System.Drawing.Point(82, 154);
             this.chkPin5TXPASWL.Name = "chkPin5TXPASWL";
             this.chkPin5TXPASWL.Size = new System.Drawing.Size(15, 14);
             this.chkPin5TXPASWL.TabIndex = 37;
@@ -20985,7 +20985,7 @@ namespace Thetis
             // 
             this.chkPin6RXPASWL.AutoSize = true;
             this.chkPin6RXPASWL.Image = null;
-            this.chkPin6RXPASWL.Location = new System.Drawing.Point(42, 217);
+            this.chkPin6RXPASWL.Location = new System.Drawing.Point(42, 182);
             this.chkPin6RXPASWL.Name = "chkPin6RXPASWL";
             this.chkPin6RXPASWL.Size = new System.Drawing.Size(15, 14);
             this.chkPin6RXPASWL.TabIndex = 38;
@@ -21037,7 +21037,7 @@ namespace Thetis
             // 
             this.chkPin5RXPASWL.AutoSize = true;
             this.chkPin5RXPASWL.Image = null;
-            this.chkPin5RXPASWL.Location = new System.Drawing.Point(42, 189);
+            this.chkPin5RXPASWL.Location = new System.Drawing.Point(42, 154);
             this.chkPin5RXPASWL.Name = "chkPin5RXPASWL";
             this.chkPin5RXPASWL.Size = new System.Drawing.Size(15, 14);
             this.chkPin5RXPASWL.TabIndex = 37;
@@ -21156,7 +21156,7 @@ namespace Thetis
             "Mox/2Tone",
             "Tun/2Tone",
             "Mox/Tune/2Tone"});
-            this.comboPin7TXActionSWL.Location = new System.Drawing.Point(50, 230);
+            this.comboPin7TXActionSWL.Location = new System.Drawing.Point(50, 195);
             this.comboPin7TXActionSWL.Name = "comboPin7TXActionSWL";
             this.comboPin7TXActionSWL.Size = new System.Drawing.Size(124, 21);
             this.comboPin7TXActionSWL.TabIndex = 24;
@@ -21166,7 +21166,7 @@ namespace Thetis
             // 
             this.labelTS562.AutoSize = true;
             this.labelTS562.Image = null;
-            this.labelTS562.Location = new System.Drawing.Point(13, 233);
+            this.labelTS562.Location = new System.Drawing.Point(13, 198);
             this.labelTS562.Name = "labelTS562";
             this.labelTS562.Size = new System.Drawing.Size(31, 13);
             this.labelTS562.TabIndex = 23;
@@ -21184,7 +21184,7 @@ namespace Thetis
             "Mox/2Tone",
             "Tun/2Tone",
             "Mox/Tune/2Tone"});
-            this.comboPin6TXActionSWL.Location = new System.Drawing.Point(50, 203);
+            this.comboPin6TXActionSWL.Location = new System.Drawing.Point(50, 168);
             this.comboPin6TXActionSWL.Name = "comboPin6TXActionSWL";
             this.comboPin6TXActionSWL.Size = new System.Drawing.Size(124, 21);
             this.comboPin6TXActionSWL.TabIndex = 22;
@@ -21194,7 +21194,7 @@ namespace Thetis
             // 
             this.labelTS563.AutoSize = true;
             this.labelTS563.Image = null;
-            this.labelTS563.Location = new System.Drawing.Point(13, 206);
+            this.labelTS563.Location = new System.Drawing.Point(13, 171);
             this.labelTS563.Name = "labelTS563";
             this.labelTS563.Size = new System.Drawing.Size(31, 13);
             this.labelTS563.TabIndex = 21;
@@ -21345,7 +21345,7 @@ namespace Thetis
             this.btnCtrlSWLReset.Cursor = System.Windows.Forms.Cursors.Hand;
             this.btnCtrlSWLReset.FlatStyle = System.Windows.Forms.FlatStyle.System;
             this.btnCtrlSWLReset.Image = null;
-            this.btnCtrlSWLReset.Location = new System.Drawing.Point(234, 325);
+            this.btnCtrlSWLReset.Location = new System.Drawing.Point(234, 290);
             this.btnCtrlSWLReset.Name = "btnCtrlSWLReset";
             this.btnCtrlSWLReset.Selectable = true;
             this.btnCtrlSWLReset.Size = new System.Drawing.Size(77, 23);
@@ -21593,7 +21593,7 @@ namespace Thetis
             // labelTS513
             // 
             this.labelTS513.Image = null;
-            this.labelTS513.Location = new System.Drawing.Point(4, 284);
+            this.labelTS513.Location = new System.Drawing.Point(4, 249);
             this.labelTS513.Name = "labelTS513";
             this.labelTS513.Size = new System.Drawing.Size(35, 16);
             this.labelTS513.TabIndex = 228;
@@ -21603,7 +21603,7 @@ namespace Thetis
             // labelTS484
             // 
             this.labelTS484.Image = null;
-            this.labelTS484.Location = new System.Drawing.Point(4, 252);
+            this.labelTS484.Location = new System.Drawing.Point(4, 217);
             this.labelTS484.Name = "labelTS484";
             this.labelTS484.Size = new System.Drawing.Size(35, 16);
             this.labelTS484.TabIndex = 198;
@@ -21613,7 +21613,7 @@ namespace Thetis
             // labelTS514
             // 
             this.labelTS514.Image = null;
-            this.labelTS514.Location = new System.Drawing.Point(4, 268);
+            this.labelTS514.Location = new System.Drawing.Point(4, 233);
             this.labelTS514.Name = "labelTS514";
             this.labelTS514.Size = new System.Drawing.Size(35, 16);
             this.labelTS514.TabIndex = 227;
@@ -21624,7 +21624,7 @@ namespace Thetis
             // 
             this.chkOCxmit117.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit117.Image = null;
-            this.chkOCxmit117.Location = new System.Drawing.Point(269, 285);
+            this.chkOCxmit117.Location = new System.Drawing.Point(269, 250);
             this.chkOCxmit117.Name = "chkOCxmit117";
             this.chkOCxmit117.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit117.TabIndex = 226;
@@ -21634,7 +21634,7 @@ namespace Thetis
             // labelTS485
             // 
             this.labelTS485.Image = null;
-            this.labelTS485.Location = new System.Drawing.Point(4, 236);
+            this.labelTS485.Location = new System.Drawing.Point(4, 201);
             this.labelTS485.Name = "labelTS485";
             this.labelTS485.Size = new System.Drawing.Size(35, 16);
             this.labelTS485.TabIndex = 197;
@@ -21645,7 +21645,7 @@ namespace Thetis
             // 
             this.chkOCxmit116.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit116.Image = null;
-            this.chkOCxmit116.Location = new System.Drawing.Point(253, 285);
+            this.chkOCxmit116.Location = new System.Drawing.Point(253, 250);
             this.chkOCxmit116.Name = "chkOCxmit116";
             this.chkOCxmit116.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit116.TabIndex = 225;
@@ -21655,7 +21655,7 @@ namespace Thetis
             // labelTS486
             // 
             this.labelTS486.Image = null;
-            this.labelTS486.Location = new System.Drawing.Point(4, 220);
+            this.labelTS486.Location = new System.Drawing.Point(4, 185);
             this.labelTS486.Name = "labelTS486";
             this.labelTS486.Size = new System.Drawing.Size(35, 16);
             this.labelTS486.TabIndex = 196;
@@ -21666,7 +21666,7 @@ namespace Thetis
             // 
             this.chkOCxmit115.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit115.Image = null;
-            this.chkOCxmit115.Location = new System.Drawing.Point(237, 285);
+            this.chkOCxmit115.Location = new System.Drawing.Point(237, 250);
             this.chkOCxmit115.Name = "chkOCxmit115";
             this.chkOCxmit115.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit115.TabIndex = 224;
@@ -21676,7 +21676,7 @@ namespace Thetis
             // labelTS487
             // 
             this.labelTS487.Image = null;
-            this.labelTS487.Location = new System.Drawing.Point(4, 204);
+            this.labelTS487.Location = new System.Drawing.Point(4, 169);
             this.labelTS487.Name = "labelTS487";
             this.labelTS487.Size = new System.Drawing.Size(35, 16);
             this.labelTS487.TabIndex = 195;
@@ -21687,7 +21687,7 @@ namespace Thetis
             // 
             this.chkOCxmit114.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit114.Image = null;
-            this.chkOCxmit114.Location = new System.Drawing.Point(221, 285);
+            this.chkOCxmit114.Location = new System.Drawing.Point(221, 250);
             this.chkOCxmit114.Name = "chkOCxmit114";
             this.chkOCxmit114.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit114.TabIndex = 223;
@@ -21697,7 +21697,7 @@ namespace Thetis
             // labelTS488
             // 
             this.labelTS488.Image = null;
-            this.labelTS488.Location = new System.Drawing.Point(4, 188);
+            this.labelTS488.Location = new System.Drawing.Point(4, 153);
             this.labelTS488.Name = "labelTS488";
             this.labelTS488.Size = new System.Drawing.Size(35, 16);
             this.labelTS488.TabIndex = 194;
@@ -21708,7 +21708,7 @@ namespace Thetis
             // 
             this.chkOCxmit113.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit113.Image = null;
-            this.chkOCxmit113.Location = new System.Drawing.Point(205, 285);
+            this.chkOCxmit113.Location = new System.Drawing.Point(205, 250);
             this.chkOCxmit113.Name = "chkOCxmit113";
             this.chkOCxmit113.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit113.TabIndex = 222;
@@ -21729,7 +21729,7 @@ namespace Thetis
             // 
             this.chkOCxmit112.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit112.Image = null;
-            this.chkOCxmit112.Location = new System.Drawing.Point(189, 285);
+            this.chkOCxmit112.Location = new System.Drawing.Point(189, 250);
             this.chkOCxmit112.Name = "chkOCxmit112";
             this.chkOCxmit112.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit112.TabIndex = 221;
@@ -21750,7 +21750,7 @@ namespace Thetis
             // 
             this.chkOCxmit111.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit111.Image = null;
-            this.chkOCxmit111.Location = new System.Drawing.Point(173, 285);
+            this.chkOCxmit111.Location = new System.Drawing.Point(173, 250);
             this.chkOCxmit111.Name = "chkOCxmit111";
             this.chkOCxmit111.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit111.TabIndex = 220;
@@ -21771,7 +21771,7 @@ namespace Thetis
             // 
             this.chkOCrcv117.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv117.Image = null;
-            this.chkOCrcv117.Location = new System.Drawing.Point(141, 284);
+            this.chkOCrcv117.Location = new System.Drawing.Point(141, 249);
             this.chkOCrcv117.Name = "chkOCrcv117";
             this.chkOCrcv117.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv117.TabIndex = 219;
@@ -21792,7 +21792,7 @@ namespace Thetis
             // 
             this.chkOCrcv116.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv116.Image = null;
-            this.chkOCrcv116.Location = new System.Drawing.Point(125, 284);
+            this.chkOCrcv116.Location = new System.Drawing.Point(125, 249);
             this.chkOCrcv116.Name = "chkOCrcv116";
             this.chkOCrcv116.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv116.TabIndex = 218;
@@ -21813,7 +21813,7 @@ namespace Thetis
             // 
             this.chkOCrcv115.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv115.Image = null;
-            this.chkOCrcv115.Location = new System.Drawing.Point(109, 284);
+            this.chkOCrcv115.Location = new System.Drawing.Point(109, 249);
             this.chkOCrcv115.Name = "chkOCrcv115";
             this.chkOCrcv115.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv115.TabIndex = 217;
@@ -21834,7 +21834,7 @@ namespace Thetis
             // 
             this.chkOCrcv114.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv114.Image = null;
-            this.chkOCrcv114.Location = new System.Drawing.Point(93, 284);
+            this.chkOCrcv114.Location = new System.Drawing.Point(93, 249);
             this.chkOCrcv114.Name = "chkOCrcv114";
             this.chkOCrcv114.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv114.TabIndex = 216;
@@ -21855,7 +21855,7 @@ namespace Thetis
             // 
             this.chkOCrcv113.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv113.Image = null;
-            this.chkOCrcv113.Location = new System.Drawing.Point(77, 284);
+            this.chkOCrcv113.Location = new System.Drawing.Point(77, 249);
             this.chkOCrcv113.Name = "chkOCrcv113";
             this.chkOCrcv113.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv113.TabIndex = 215;
@@ -21866,7 +21866,7 @@ namespace Thetis
             // 
             this.chkOCxmit147.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit147.Image = null;
-            this.chkOCxmit147.Location = new System.Drawing.Point(269, 253);
+            this.chkOCxmit147.Location = new System.Drawing.Point(269, 218);
             this.chkOCxmit147.Name = "chkOCxmit147";
             this.chkOCxmit147.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit147.TabIndex = 186;
@@ -21877,7 +21877,7 @@ namespace Thetis
             // 
             this.chkOCrcv112.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv112.Image = null;
-            this.chkOCrcv112.Location = new System.Drawing.Point(61, 284);
+            this.chkOCrcv112.Location = new System.Drawing.Point(61, 249);
             this.chkOCrcv112.Name = "chkOCrcv112";
             this.chkOCrcv112.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv112.TabIndex = 214;
@@ -21888,7 +21888,7 @@ namespace Thetis
             // 
             this.chkOCxmit146.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit146.Image = null;
-            this.chkOCxmit146.Location = new System.Drawing.Point(253, 253);
+            this.chkOCxmit146.Location = new System.Drawing.Point(253, 218);
             this.chkOCxmit146.Name = "chkOCxmit146";
             this.chkOCxmit146.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit146.TabIndex = 185;
@@ -21899,7 +21899,7 @@ namespace Thetis
             // 
             this.chkOCrcv111.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv111.Image = null;
-            this.chkOCrcv111.Location = new System.Drawing.Point(45, 284);
+            this.chkOCrcv111.Location = new System.Drawing.Point(45, 249);
             this.chkOCrcv111.Name = "chkOCrcv111";
             this.chkOCrcv111.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv111.TabIndex = 213;
@@ -21910,7 +21910,7 @@ namespace Thetis
             // 
             this.chkOCxmit145.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit145.Image = null;
-            this.chkOCxmit145.Location = new System.Drawing.Point(237, 253);
+            this.chkOCxmit145.Location = new System.Drawing.Point(237, 218);
             this.chkOCxmit145.Name = "chkOCxmit145";
             this.chkOCxmit145.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit145.TabIndex = 184;
@@ -21921,7 +21921,7 @@ namespace Thetis
             // 
             this.chkOCxmit137.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit137.Image = null;
-            this.chkOCxmit137.Location = new System.Drawing.Point(269, 269);
+            this.chkOCxmit137.Location = new System.Drawing.Point(269, 234);
             this.chkOCxmit137.Name = "chkOCxmit137";
             this.chkOCxmit137.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit137.TabIndex = 212;
@@ -21932,7 +21932,7 @@ namespace Thetis
             // 
             this.chkOCxmit144.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit144.Image = null;
-            this.chkOCxmit144.Location = new System.Drawing.Point(221, 253);
+            this.chkOCxmit144.Location = new System.Drawing.Point(221, 218);
             this.chkOCxmit144.Name = "chkOCxmit144";
             this.chkOCxmit144.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit144.TabIndex = 183;
@@ -21943,7 +21943,7 @@ namespace Thetis
             // 
             this.chkOCxmit136.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit136.Image = null;
-            this.chkOCxmit136.Location = new System.Drawing.Point(253, 269);
+            this.chkOCxmit136.Location = new System.Drawing.Point(253, 234);
             this.chkOCxmit136.Name = "chkOCxmit136";
             this.chkOCxmit136.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit136.TabIndex = 211;
@@ -21954,7 +21954,7 @@ namespace Thetis
             // 
             this.chkOCxmit143.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit143.Image = null;
-            this.chkOCxmit143.Location = new System.Drawing.Point(205, 253);
+            this.chkOCxmit143.Location = new System.Drawing.Point(205, 218);
             this.chkOCxmit143.Name = "chkOCxmit143";
             this.chkOCxmit143.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit143.TabIndex = 182;
@@ -21965,7 +21965,7 @@ namespace Thetis
             // 
             this.chkOCxmit135.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit135.Image = null;
-            this.chkOCxmit135.Location = new System.Drawing.Point(237, 269);
+            this.chkOCxmit135.Location = new System.Drawing.Point(237, 234);
             this.chkOCxmit135.Name = "chkOCxmit135";
             this.chkOCxmit135.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit135.TabIndex = 210;
@@ -21976,7 +21976,7 @@ namespace Thetis
             // 
             this.chkOCxmit142.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit142.Image = null;
-            this.chkOCxmit142.Location = new System.Drawing.Point(189, 253);
+            this.chkOCxmit142.Location = new System.Drawing.Point(189, 218);
             this.chkOCxmit142.Name = "chkOCxmit142";
             this.chkOCxmit142.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit142.TabIndex = 181;
@@ -21987,7 +21987,7 @@ namespace Thetis
             // 
             this.chkOCxmit134.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit134.Image = null;
-            this.chkOCxmit134.Location = new System.Drawing.Point(221, 269);
+            this.chkOCxmit134.Location = new System.Drawing.Point(221, 234);
             this.chkOCxmit134.Name = "chkOCxmit134";
             this.chkOCxmit134.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit134.TabIndex = 209;
@@ -21998,7 +21998,7 @@ namespace Thetis
             // 
             this.chkOCxmit141.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit141.Image = null;
-            this.chkOCxmit141.Location = new System.Drawing.Point(173, 253);
+            this.chkOCxmit141.Location = new System.Drawing.Point(173, 218);
             this.chkOCxmit141.Name = "chkOCxmit141";
             this.chkOCxmit141.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit141.TabIndex = 180;
@@ -22009,7 +22009,7 @@ namespace Thetis
             // 
             this.chkOCxmit133.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit133.Image = null;
-            this.chkOCxmit133.Location = new System.Drawing.Point(205, 269);
+            this.chkOCxmit133.Location = new System.Drawing.Point(205, 234);
             this.chkOCxmit133.Name = "chkOCxmit133";
             this.chkOCxmit133.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit133.TabIndex = 208;
@@ -22020,7 +22020,7 @@ namespace Thetis
             // 
             this.chkOCrcv147.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv147.Image = null;
-            this.chkOCrcv147.Location = new System.Drawing.Point(141, 252);
+            this.chkOCrcv147.Location = new System.Drawing.Point(141, 217);
             this.chkOCrcv147.Name = "chkOCrcv147";
             this.chkOCrcv147.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv147.TabIndex = 179;
@@ -22031,7 +22031,7 @@ namespace Thetis
             // 
             this.chkOCxmit132.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit132.Image = null;
-            this.chkOCxmit132.Location = new System.Drawing.Point(189, 269);
+            this.chkOCxmit132.Location = new System.Drawing.Point(189, 234);
             this.chkOCxmit132.Name = "chkOCxmit132";
             this.chkOCxmit132.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit132.TabIndex = 207;
@@ -22042,7 +22042,7 @@ namespace Thetis
             // 
             this.chkOCrcv146.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv146.Image = null;
-            this.chkOCrcv146.Location = new System.Drawing.Point(125, 252);
+            this.chkOCrcv146.Location = new System.Drawing.Point(125, 217);
             this.chkOCrcv146.Name = "chkOCrcv146";
             this.chkOCrcv146.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv146.TabIndex = 178;
@@ -22053,7 +22053,7 @@ namespace Thetis
             // 
             this.chkOCxmit131.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit131.Image = null;
-            this.chkOCxmit131.Location = new System.Drawing.Point(173, 269);
+            this.chkOCxmit131.Location = new System.Drawing.Point(173, 234);
             this.chkOCxmit131.Name = "chkOCxmit131";
             this.chkOCxmit131.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit131.TabIndex = 206;
@@ -22064,7 +22064,7 @@ namespace Thetis
             // 
             this.chkOCrcv145.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv145.Image = null;
-            this.chkOCrcv145.Location = new System.Drawing.Point(109, 252);
+            this.chkOCrcv145.Location = new System.Drawing.Point(109, 217);
             this.chkOCrcv145.Name = "chkOCrcv145";
             this.chkOCrcv145.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv145.TabIndex = 177;
@@ -22075,7 +22075,7 @@ namespace Thetis
             // 
             this.chkOCrcv137.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv137.Image = null;
-            this.chkOCrcv137.Location = new System.Drawing.Point(141, 268);
+            this.chkOCrcv137.Location = new System.Drawing.Point(141, 233);
             this.chkOCrcv137.Name = "chkOCrcv137";
             this.chkOCrcv137.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv137.TabIndex = 205;
@@ -22086,7 +22086,7 @@ namespace Thetis
             // 
             this.chkOCrcv144.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv144.Image = null;
-            this.chkOCrcv144.Location = new System.Drawing.Point(93, 252);
+            this.chkOCrcv144.Location = new System.Drawing.Point(93, 217);
             this.chkOCrcv144.Name = "chkOCrcv144";
             this.chkOCrcv144.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv144.TabIndex = 176;
@@ -22097,7 +22097,7 @@ namespace Thetis
             // 
             this.chkOCrcv136.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv136.Image = null;
-            this.chkOCrcv136.Location = new System.Drawing.Point(125, 268);
+            this.chkOCrcv136.Location = new System.Drawing.Point(125, 233);
             this.chkOCrcv136.Name = "chkOCrcv136";
             this.chkOCrcv136.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv136.TabIndex = 204;
@@ -22108,7 +22108,7 @@ namespace Thetis
             // 
             this.chkOCrcv143.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv143.Image = null;
-            this.chkOCrcv143.Location = new System.Drawing.Point(77, 252);
+            this.chkOCrcv143.Location = new System.Drawing.Point(77, 217);
             this.chkOCrcv143.Name = "chkOCrcv143";
             this.chkOCrcv143.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv143.TabIndex = 175;
@@ -22119,7 +22119,7 @@ namespace Thetis
             // 
             this.chkOCrcv135.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv135.Image = null;
-            this.chkOCrcv135.Location = new System.Drawing.Point(109, 268);
+            this.chkOCrcv135.Location = new System.Drawing.Point(109, 233);
             this.chkOCrcv135.Name = "chkOCrcv135";
             this.chkOCrcv135.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv135.TabIndex = 203;
@@ -22130,7 +22130,7 @@ namespace Thetis
             // 
             this.chkOCrcv142.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv142.Image = null;
-            this.chkOCrcv142.Location = new System.Drawing.Point(61, 252);
+            this.chkOCrcv142.Location = new System.Drawing.Point(61, 217);
             this.chkOCrcv142.Name = "chkOCrcv142";
             this.chkOCrcv142.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv142.TabIndex = 174;
@@ -22141,7 +22141,7 @@ namespace Thetis
             // 
             this.chkOCrcv134.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv134.Image = null;
-            this.chkOCrcv134.Location = new System.Drawing.Point(93, 268);
+            this.chkOCrcv134.Location = new System.Drawing.Point(93, 233);
             this.chkOCrcv134.Name = "chkOCrcv134";
             this.chkOCrcv134.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv134.TabIndex = 202;
@@ -22152,7 +22152,7 @@ namespace Thetis
             // 
             this.chkOCrcv141.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv141.Image = null;
-            this.chkOCrcv141.Location = new System.Drawing.Point(45, 252);
+            this.chkOCrcv141.Location = new System.Drawing.Point(45, 217);
             this.chkOCrcv141.Name = "chkOCrcv141";
             this.chkOCrcv141.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv141.TabIndex = 173;
@@ -22163,7 +22163,7 @@ namespace Thetis
             // 
             this.chkOCrcv133.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv133.Image = null;
-            this.chkOCrcv133.Location = new System.Drawing.Point(77, 268);
+            this.chkOCrcv133.Location = new System.Drawing.Point(77, 233);
             this.chkOCrcv133.Name = "chkOCrcv133";
             this.chkOCrcv133.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv133.TabIndex = 201;
@@ -22174,7 +22174,7 @@ namespace Thetis
             // 
             this.chkOCxmit167.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit167.Image = null;
-            this.chkOCxmit167.Location = new System.Drawing.Point(269, 237);
+            this.chkOCxmit167.Location = new System.Drawing.Point(269, 202);
             this.chkOCxmit167.Name = "chkOCxmit167";
             this.chkOCxmit167.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit167.TabIndex = 172;
@@ -22185,7 +22185,7 @@ namespace Thetis
             // 
             this.chkOCrcv132.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv132.Image = null;
-            this.chkOCrcv132.Location = new System.Drawing.Point(61, 268);
+            this.chkOCrcv132.Location = new System.Drawing.Point(61, 233);
             this.chkOCrcv132.Name = "chkOCrcv132";
             this.chkOCrcv132.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv132.TabIndex = 200;
@@ -22196,7 +22196,7 @@ namespace Thetis
             // 
             this.chkOCxmit166.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit166.Image = null;
-            this.chkOCxmit166.Location = new System.Drawing.Point(253, 237);
+            this.chkOCxmit166.Location = new System.Drawing.Point(253, 202);
             this.chkOCxmit166.Name = "chkOCxmit166";
             this.chkOCxmit166.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit166.TabIndex = 171;
@@ -22207,7 +22207,7 @@ namespace Thetis
             // 
             this.chkOCrcv131.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv131.Image = null;
-            this.chkOCrcv131.Location = new System.Drawing.Point(45, 268);
+            this.chkOCrcv131.Location = new System.Drawing.Point(45, 233);
             this.chkOCrcv131.Name = "chkOCrcv131";
             this.chkOCrcv131.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv131.TabIndex = 199;
@@ -22218,7 +22218,7 @@ namespace Thetis
             // 
             this.chkOCxmit165.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit165.Image = null;
-            this.chkOCxmit165.Location = new System.Drawing.Point(237, 237);
+            this.chkOCxmit165.Location = new System.Drawing.Point(237, 202);
             this.chkOCxmit165.Name = "chkOCxmit165";
             this.chkOCxmit165.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit165.TabIndex = 170;
@@ -22229,7 +22229,7 @@ namespace Thetis
             // 
             this.chkOCxmit164.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit164.Image = null;
-            this.chkOCxmit164.Location = new System.Drawing.Point(221, 237);
+            this.chkOCxmit164.Location = new System.Drawing.Point(221, 202);
             this.chkOCxmit164.Name = "chkOCxmit164";
             this.chkOCxmit164.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit164.TabIndex = 169;
@@ -22240,7 +22240,7 @@ namespace Thetis
             // 
             this.chkOCxmit163.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit163.Image = null;
-            this.chkOCxmit163.Location = new System.Drawing.Point(205, 237);
+            this.chkOCxmit163.Location = new System.Drawing.Point(205, 202);
             this.chkOCxmit163.Name = "chkOCxmit163";
             this.chkOCxmit163.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit163.TabIndex = 168;
@@ -22251,7 +22251,7 @@ namespace Thetis
             // 
             this.chkOCxmit162.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit162.Image = null;
-            this.chkOCxmit162.Location = new System.Drawing.Point(189, 237);
+            this.chkOCxmit162.Location = new System.Drawing.Point(189, 202);
             this.chkOCxmit162.Name = "chkOCxmit162";
             this.chkOCxmit162.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit162.TabIndex = 167;
@@ -22262,7 +22262,7 @@ namespace Thetis
             // 
             this.chkOCxmit161.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit161.Image = null;
-            this.chkOCxmit161.Location = new System.Drawing.Point(173, 237);
+            this.chkOCxmit161.Location = new System.Drawing.Point(173, 202);
             this.chkOCxmit161.Name = "chkOCxmit161";
             this.chkOCxmit161.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit161.TabIndex = 166;
@@ -22273,7 +22273,7 @@ namespace Thetis
             // 
             this.chkOCrcv167.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv167.Image = null;
-            this.chkOCrcv167.Location = new System.Drawing.Point(141, 236);
+            this.chkOCrcv167.Location = new System.Drawing.Point(141, 201);
             this.chkOCrcv167.Name = "chkOCrcv167";
             this.chkOCrcv167.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv167.TabIndex = 165;
@@ -22284,7 +22284,7 @@ namespace Thetis
             // 
             this.chkOCrcv166.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv166.Image = null;
-            this.chkOCrcv166.Location = new System.Drawing.Point(125, 236);
+            this.chkOCrcv166.Location = new System.Drawing.Point(125, 201);
             this.chkOCrcv166.Name = "chkOCrcv166";
             this.chkOCrcv166.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv166.TabIndex = 164;
@@ -22295,7 +22295,7 @@ namespace Thetis
             // 
             this.chkOCrcv165.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv165.Image = null;
-            this.chkOCrcv165.Location = new System.Drawing.Point(109, 236);
+            this.chkOCrcv165.Location = new System.Drawing.Point(109, 201);
             this.chkOCrcv165.Name = "chkOCrcv165";
             this.chkOCrcv165.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv165.TabIndex = 163;
@@ -22306,7 +22306,7 @@ namespace Thetis
             // 
             this.chkOCrcv164.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv164.Image = null;
-            this.chkOCrcv164.Location = new System.Drawing.Point(93, 236);
+            this.chkOCrcv164.Location = new System.Drawing.Point(93, 201);
             this.chkOCrcv164.Name = "chkOCrcv164";
             this.chkOCrcv164.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv164.TabIndex = 162;
@@ -22317,7 +22317,7 @@ namespace Thetis
             // 
             this.chkOCrcv163.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv163.Image = null;
-            this.chkOCrcv163.Location = new System.Drawing.Point(77, 236);
+            this.chkOCrcv163.Location = new System.Drawing.Point(77, 201);
             this.chkOCrcv163.Name = "chkOCrcv163";
             this.chkOCrcv163.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv163.TabIndex = 161;
@@ -22328,7 +22328,7 @@ namespace Thetis
             // 
             this.chkOCrcv162.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv162.Image = null;
-            this.chkOCrcv162.Location = new System.Drawing.Point(61, 236);
+            this.chkOCrcv162.Location = new System.Drawing.Point(61, 201);
             this.chkOCrcv162.Name = "chkOCrcv162";
             this.chkOCrcv162.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv162.TabIndex = 160;
@@ -22339,7 +22339,7 @@ namespace Thetis
             // 
             this.chkOCrcv161.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv161.Image = null;
-            this.chkOCrcv161.Location = new System.Drawing.Point(45, 236);
+            this.chkOCrcv161.Location = new System.Drawing.Point(45, 201);
             this.chkOCrcv161.Name = "chkOCrcv161";
             this.chkOCrcv161.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv161.TabIndex = 159;
@@ -22350,7 +22350,7 @@ namespace Thetis
             // 
             this.chkOCxmit197.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit197.Image = null;
-            this.chkOCxmit197.Location = new System.Drawing.Point(269, 221);
+            this.chkOCxmit197.Location = new System.Drawing.Point(269, 186);
             this.chkOCxmit197.Name = "chkOCxmit197";
             this.chkOCxmit197.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit197.TabIndex = 158;
@@ -22361,7 +22361,7 @@ namespace Thetis
             // 
             this.chkOCxmit196.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit196.Image = null;
-            this.chkOCxmit196.Location = new System.Drawing.Point(253, 221);
+            this.chkOCxmit196.Location = new System.Drawing.Point(253, 186);
             this.chkOCxmit196.Name = "chkOCxmit196";
             this.chkOCxmit196.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit196.TabIndex = 157;
@@ -22372,7 +22372,7 @@ namespace Thetis
             // 
             this.chkOCxmit195.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit195.Image = null;
-            this.chkOCxmit195.Location = new System.Drawing.Point(237, 221);
+            this.chkOCxmit195.Location = new System.Drawing.Point(237, 186);
             this.chkOCxmit195.Name = "chkOCxmit195";
             this.chkOCxmit195.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit195.TabIndex = 156;
@@ -22383,7 +22383,7 @@ namespace Thetis
             // 
             this.chkOCxmit194.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit194.Image = null;
-            this.chkOCxmit194.Location = new System.Drawing.Point(221, 221);
+            this.chkOCxmit194.Location = new System.Drawing.Point(221, 186);
             this.chkOCxmit194.Name = "chkOCxmit194";
             this.chkOCxmit194.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit194.TabIndex = 155;
@@ -22394,7 +22394,7 @@ namespace Thetis
             // 
             this.chkOCxmit193.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit193.Image = null;
-            this.chkOCxmit193.Location = new System.Drawing.Point(205, 221);
+            this.chkOCxmit193.Location = new System.Drawing.Point(205, 186);
             this.chkOCxmit193.Name = "chkOCxmit193";
             this.chkOCxmit193.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit193.TabIndex = 154;
@@ -22405,7 +22405,7 @@ namespace Thetis
             // 
             this.chkOCxmit192.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit192.Image = null;
-            this.chkOCxmit192.Location = new System.Drawing.Point(189, 221);
+            this.chkOCxmit192.Location = new System.Drawing.Point(189, 186);
             this.chkOCxmit192.Name = "chkOCxmit192";
             this.chkOCxmit192.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit192.TabIndex = 153;
@@ -22416,7 +22416,7 @@ namespace Thetis
             // 
             this.chkOCxmit191.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit191.Image = null;
-            this.chkOCxmit191.Location = new System.Drawing.Point(173, 221);
+            this.chkOCxmit191.Location = new System.Drawing.Point(173, 186);
             this.chkOCxmit191.Name = "chkOCxmit191";
             this.chkOCxmit191.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit191.TabIndex = 152;
@@ -22427,7 +22427,7 @@ namespace Thetis
             // 
             this.chkOCrcv197.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv197.Image = null;
-            this.chkOCrcv197.Location = new System.Drawing.Point(141, 220);
+            this.chkOCrcv197.Location = new System.Drawing.Point(141, 185);
             this.chkOCrcv197.Name = "chkOCrcv197";
             this.chkOCrcv197.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv197.TabIndex = 151;
@@ -22438,7 +22438,7 @@ namespace Thetis
             // 
             this.chkOCrcv196.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv196.Image = null;
-            this.chkOCrcv196.Location = new System.Drawing.Point(125, 220);
+            this.chkOCrcv196.Location = new System.Drawing.Point(125, 185);
             this.chkOCrcv196.Name = "chkOCrcv196";
             this.chkOCrcv196.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv196.TabIndex = 150;
@@ -22449,7 +22449,7 @@ namespace Thetis
             // 
             this.chkOCrcv195.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv195.Image = null;
-            this.chkOCrcv195.Location = new System.Drawing.Point(109, 220);
+            this.chkOCrcv195.Location = new System.Drawing.Point(109, 185);
             this.chkOCrcv195.Name = "chkOCrcv195";
             this.chkOCrcv195.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv195.TabIndex = 149;
@@ -22460,7 +22460,7 @@ namespace Thetis
             // 
             this.chkOCrcv194.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv194.Image = null;
-            this.chkOCrcv194.Location = new System.Drawing.Point(93, 220);
+            this.chkOCrcv194.Location = new System.Drawing.Point(93, 185);
             this.chkOCrcv194.Name = "chkOCrcv194";
             this.chkOCrcv194.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv194.TabIndex = 148;
@@ -22471,7 +22471,7 @@ namespace Thetis
             // 
             this.chkOCrcv193.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv193.Image = null;
-            this.chkOCrcv193.Location = new System.Drawing.Point(77, 220);
+            this.chkOCrcv193.Location = new System.Drawing.Point(77, 185);
             this.chkOCrcv193.Name = "chkOCrcv193";
             this.chkOCrcv193.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv193.TabIndex = 147;
@@ -22482,7 +22482,7 @@ namespace Thetis
             // 
             this.chkOCrcv192.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv192.Image = null;
-            this.chkOCrcv192.Location = new System.Drawing.Point(61, 220);
+            this.chkOCrcv192.Location = new System.Drawing.Point(61, 185);
             this.chkOCrcv192.Name = "chkOCrcv192";
             this.chkOCrcv192.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv192.TabIndex = 146;
@@ -22493,7 +22493,7 @@ namespace Thetis
             // 
             this.chkOCrcv191.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv191.Image = null;
-            this.chkOCrcv191.Location = new System.Drawing.Point(45, 220);
+            this.chkOCrcv191.Location = new System.Drawing.Point(45, 185);
             this.chkOCrcv191.Name = "chkOCrcv191";
             this.chkOCrcv191.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv191.TabIndex = 145;
@@ -22504,7 +22504,7 @@ namespace Thetis
             // 
             this.chkOCxmit227.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit227.Image = null;
-            this.chkOCxmit227.Location = new System.Drawing.Point(269, 205);
+            this.chkOCxmit227.Location = new System.Drawing.Point(269, 170);
             this.chkOCxmit227.Name = "chkOCxmit227";
             this.chkOCxmit227.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit227.TabIndex = 144;
@@ -22515,7 +22515,7 @@ namespace Thetis
             // 
             this.chkOCxmit226.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit226.Image = null;
-            this.chkOCxmit226.Location = new System.Drawing.Point(253, 205);
+            this.chkOCxmit226.Location = new System.Drawing.Point(253, 170);
             this.chkOCxmit226.Name = "chkOCxmit226";
             this.chkOCxmit226.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit226.TabIndex = 143;
@@ -22526,7 +22526,7 @@ namespace Thetis
             // 
             this.chkOCxmit225.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit225.Image = null;
-            this.chkOCxmit225.Location = new System.Drawing.Point(237, 205);
+            this.chkOCxmit225.Location = new System.Drawing.Point(237, 170);
             this.chkOCxmit225.Name = "chkOCxmit225";
             this.chkOCxmit225.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit225.TabIndex = 142;
@@ -22537,7 +22537,7 @@ namespace Thetis
             // 
             this.chkOCxmit224.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit224.Image = null;
-            this.chkOCxmit224.Location = new System.Drawing.Point(221, 205);
+            this.chkOCxmit224.Location = new System.Drawing.Point(221, 170);
             this.chkOCxmit224.Name = "chkOCxmit224";
             this.chkOCxmit224.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit224.TabIndex = 141;
@@ -22548,7 +22548,7 @@ namespace Thetis
             // 
             this.chkOCxmit223.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit223.Image = null;
-            this.chkOCxmit223.Location = new System.Drawing.Point(205, 205);
+            this.chkOCxmit223.Location = new System.Drawing.Point(205, 170);
             this.chkOCxmit223.Name = "chkOCxmit223";
             this.chkOCxmit223.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit223.TabIndex = 140;
@@ -22559,7 +22559,7 @@ namespace Thetis
             // 
             this.chkOCxmit222.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit222.Image = null;
-            this.chkOCxmit222.Location = new System.Drawing.Point(189, 205);
+            this.chkOCxmit222.Location = new System.Drawing.Point(189, 170);
             this.chkOCxmit222.Name = "chkOCxmit222";
             this.chkOCxmit222.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit222.TabIndex = 139;
@@ -22570,7 +22570,7 @@ namespace Thetis
             // 
             this.chkOCxmit221.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit221.Image = null;
-            this.chkOCxmit221.Location = new System.Drawing.Point(173, 205);
+            this.chkOCxmit221.Location = new System.Drawing.Point(173, 170);
             this.chkOCxmit221.Name = "chkOCxmit221";
             this.chkOCxmit221.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit221.TabIndex = 138;
@@ -22581,7 +22581,7 @@ namespace Thetis
             // 
             this.chkOCrcv227.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv227.Image = null;
-            this.chkOCrcv227.Location = new System.Drawing.Point(141, 204);
+            this.chkOCrcv227.Location = new System.Drawing.Point(141, 169);
             this.chkOCrcv227.Name = "chkOCrcv227";
             this.chkOCrcv227.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv227.TabIndex = 137;
@@ -22592,7 +22592,7 @@ namespace Thetis
             // 
             this.chkOCrcv226.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv226.Image = null;
-            this.chkOCrcv226.Location = new System.Drawing.Point(125, 204);
+            this.chkOCrcv226.Location = new System.Drawing.Point(125, 169);
             this.chkOCrcv226.Name = "chkOCrcv226";
             this.chkOCrcv226.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv226.TabIndex = 136;
@@ -22603,7 +22603,7 @@ namespace Thetis
             // 
             this.chkOCrcv225.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv225.Image = null;
-            this.chkOCrcv225.Location = new System.Drawing.Point(109, 204);
+            this.chkOCrcv225.Location = new System.Drawing.Point(109, 169);
             this.chkOCrcv225.Name = "chkOCrcv225";
             this.chkOCrcv225.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv225.TabIndex = 135;
@@ -22614,7 +22614,7 @@ namespace Thetis
             // 
             this.chkOCrcv224.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv224.Image = null;
-            this.chkOCrcv224.Location = new System.Drawing.Point(93, 204);
+            this.chkOCrcv224.Location = new System.Drawing.Point(93, 169);
             this.chkOCrcv224.Name = "chkOCrcv224";
             this.chkOCrcv224.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv224.TabIndex = 134;
@@ -22625,7 +22625,7 @@ namespace Thetis
             // 
             this.chkOCrcv223.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv223.Image = null;
-            this.chkOCrcv223.Location = new System.Drawing.Point(77, 204);
+            this.chkOCrcv223.Location = new System.Drawing.Point(77, 169);
             this.chkOCrcv223.Name = "chkOCrcv223";
             this.chkOCrcv223.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv223.TabIndex = 133;
@@ -22636,7 +22636,7 @@ namespace Thetis
             // 
             this.chkOCrcv222.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv222.Image = null;
-            this.chkOCrcv222.Location = new System.Drawing.Point(61, 204);
+            this.chkOCrcv222.Location = new System.Drawing.Point(61, 169);
             this.chkOCrcv222.Name = "chkOCrcv222";
             this.chkOCrcv222.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv222.TabIndex = 132;
@@ -22647,7 +22647,7 @@ namespace Thetis
             // 
             this.chkOCrcv221.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv221.Image = null;
-            this.chkOCrcv221.Location = new System.Drawing.Point(45, 204);
+            this.chkOCrcv221.Location = new System.Drawing.Point(45, 169);
             this.chkOCrcv221.Name = "chkOCrcv221";
             this.chkOCrcv221.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv221.TabIndex = 131;
@@ -22658,7 +22658,7 @@ namespace Thetis
             // 
             this.chkOCxmit257.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit257.Image = null;
-            this.chkOCxmit257.Location = new System.Drawing.Point(269, 189);
+            this.chkOCxmit257.Location = new System.Drawing.Point(269, 154);
             this.chkOCxmit257.Name = "chkOCxmit257";
             this.chkOCxmit257.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit257.TabIndex = 130;
@@ -22669,7 +22669,7 @@ namespace Thetis
             // 
             this.chkOCxmit256.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit256.Image = null;
-            this.chkOCxmit256.Location = new System.Drawing.Point(253, 189);
+            this.chkOCxmit256.Location = new System.Drawing.Point(253, 154);
             this.chkOCxmit256.Name = "chkOCxmit256";
             this.chkOCxmit256.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit256.TabIndex = 129;
@@ -22680,7 +22680,7 @@ namespace Thetis
             // 
             this.chkOCxmit255.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit255.Image = null;
-            this.chkOCxmit255.Location = new System.Drawing.Point(237, 189);
+            this.chkOCxmit255.Location = new System.Drawing.Point(237, 154);
             this.chkOCxmit255.Name = "chkOCxmit255";
             this.chkOCxmit255.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit255.TabIndex = 128;
@@ -22691,7 +22691,7 @@ namespace Thetis
             // 
             this.chkOCxmit254.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit254.Image = null;
-            this.chkOCxmit254.Location = new System.Drawing.Point(221, 189);
+            this.chkOCxmit254.Location = new System.Drawing.Point(221, 154);
             this.chkOCxmit254.Name = "chkOCxmit254";
             this.chkOCxmit254.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit254.TabIndex = 127;
@@ -22702,7 +22702,7 @@ namespace Thetis
             // 
             this.chkOCxmit253.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit253.Image = null;
-            this.chkOCxmit253.Location = new System.Drawing.Point(205, 189);
+            this.chkOCxmit253.Location = new System.Drawing.Point(205, 154);
             this.chkOCxmit253.Name = "chkOCxmit253";
             this.chkOCxmit253.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit253.TabIndex = 126;
@@ -22713,7 +22713,7 @@ namespace Thetis
             // 
             this.chkOCxmit252.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit252.Image = null;
-            this.chkOCxmit252.Location = new System.Drawing.Point(189, 189);
+            this.chkOCxmit252.Location = new System.Drawing.Point(189, 154);
             this.chkOCxmit252.Name = "chkOCxmit252";
             this.chkOCxmit252.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit252.TabIndex = 125;
@@ -22724,7 +22724,7 @@ namespace Thetis
             // 
             this.chkOCxmit251.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCxmit251.Image = null;
-            this.chkOCxmit251.Location = new System.Drawing.Point(173, 189);
+            this.chkOCxmit251.Location = new System.Drawing.Point(173, 154);
             this.chkOCxmit251.Name = "chkOCxmit251";
             this.chkOCxmit251.Size = new System.Drawing.Size(16, 16);
             this.chkOCxmit251.TabIndex = 124;
@@ -22735,7 +22735,7 @@ namespace Thetis
             // 
             this.chkOCrcv257.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv257.Image = null;
-            this.chkOCrcv257.Location = new System.Drawing.Point(141, 188);
+            this.chkOCrcv257.Location = new System.Drawing.Point(141, 153);
             this.chkOCrcv257.Name = "chkOCrcv257";
             this.chkOCrcv257.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv257.TabIndex = 123;
@@ -22746,7 +22746,7 @@ namespace Thetis
             // 
             this.chkOCrcv256.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv256.Image = null;
-            this.chkOCrcv256.Location = new System.Drawing.Point(125, 188);
+            this.chkOCrcv256.Location = new System.Drawing.Point(125, 153);
             this.chkOCrcv256.Name = "chkOCrcv256";
             this.chkOCrcv256.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv256.TabIndex = 122;
@@ -22757,7 +22757,7 @@ namespace Thetis
             // 
             this.chkOCrcv255.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv255.Image = null;
-            this.chkOCrcv255.Location = new System.Drawing.Point(109, 188);
+            this.chkOCrcv255.Location = new System.Drawing.Point(109, 153);
             this.chkOCrcv255.Name = "chkOCrcv255";
             this.chkOCrcv255.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv255.TabIndex = 121;
@@ -22768,7 +22768,7 @@ namespace Thetis
             // 
             this.chkOCrcv254.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv254.Image = null;
-            this.chkOCrcv254.Location = new System.Drawing.Point(93, 188);
+            this.chkOCrcv254.Location = new System.Drawing.Point(93, 153);
             this.chkOCrcv254.Name = "chkOCrcv254";
             this.chkOCrcv254.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv254.TabIndex = 120;
@@ -22779,7 +22779,7 @@ namespace Thetis
             // 
             this.chkOCrcv253.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv253.Image = null;
-            this.chkOCrcv253.Location = new System.Drawing.Point(77, 188);
+            this.chkOCrcv253.Location = new System.Drawing.Point(77, 153);
             this.chkOCrcv253.Name = "chkOCrcv253";
             this.chkOCrcv253.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv253.TabIndex = 119;
@@ -22790,7 +22790,7 @@ namespace Thetis
             // 
             this.chkOCrcv252.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv252.Image = null;
-            this.chkOCrcv252.Location = new System.Drawing.Point(61, 188);
+            this.chkOCrcv252.Location = new System.Drawing.Point(61, 153);
             this.chkOCrcv252.Name = "chkOCrcv252";
             this.chkOCrcv252.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv252.TabIndex = 118;
@@ -22801,7 +22801,7 @@ namespace Thetis
             // 
             this.chkOCrcv251.BackColor = System.Drawing.SystemColors.Control;
             this.chkOCrcv251.Image = null;
-            this.chkOCrcv251.Location = new System.Drawing.Point(45, 188);
+            this.chkOCrcv251.Location = new System.Drawing.Point(45, 153);
             this.chkOCrcv251.Name = "chkOCrcv251";
             this.chkOCrcv251.Size = new System.Drawing.Size(16, 16);
             this.chkOCrcv251.TabIndex = 117;
@@ -24590,7 +24590,7 @@ namespace Thetis
             this.rad6LPFled.Enabled = false;
             this.rad6LPFled.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.rad6LPFled.Image = null;
-            this.rad6LPFled.Location = new System.Drawing.Point(4, 196);
+            this.rad6LPFled.Location = new System.Drawing.Point(4, 161);
             this.rad6LPFled.Name = "rad6LPFled";
             this.rad6LPFled.Size = new System.Drawing.Size(13, 12);
             this.rad6LPFled.TabIndex = 6;
@@ -24786,7 +24786,7 @@ namespace Thetis
             this.chkDisableHPFonPSb.Checked = true;
             this.chkDisableHPFonPSb.CheckState = System.Windows.Forms.CheckState.Checked;
             this.chkDisableHPFonPSb.Image = null;
-            this.chkDisableHPFonPSb.Location = new System.Drawing.Point(140, 276);
+            this.chkDisableHPFonPSb.Location = new System.Drawing.Point(140, 241);
             this.chkDisableHPFonPSb.Name = "chkDisableHPFonPSb";
             this.chkDisableHPFonPSb.Size = new System.Drawing.Size(117, 17);
             this.chkDisableHPFonPSb.TabIndex = 112;
@@ -24800,7 +24800,7 @@ namespace Thetis
             this.labelTS321.AutoSize = true;
             this.labelTS321.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.labelTS321.Image = null;
-            this.labelTS321.Location = new System.Drawing.Point(13, 222);
+            this.labelTS321.Location = new System.Drawing.Point(13, 187);
             this.labelTS321.Name = "labelTS321";
             this.labelTS321.Size = new System.Drawing.Size(83, 13);
             this.labelTS321.TabIndex = 111;
@@ -24813,7 +24813,7 @@ namespace Thetis
             this.chkDisable6mLNAonTX.Checked = true;
             this.chkDisable6mLNAonTX.CheckState = System.Windows.Forms.CheckState.Checked;
             this.chkDisable6mLNAonTX.Image = null;
-            this.chkDisable6mLNAonTX.Location = new System.Drawing.Point(63, 243);
+            this.chkDisable6mLNAonTX.Location = new System.Drawing.Point(63, 208);
             this.chkDisable6mLNAonTX.Name = "chkDisable6mLNAonTX";
             this.chkDisable6mLNAonTX.Size = new System.Drawing.Size(40, 17);
             this.chkDisable6mLNAonTX.TabIndex = 110;
@@ -24825,7 +24825,7 @@ namespace Thetis
             // 
             this.chkDisable6mLNAonRX.AutoSize = true;
             this.chkDisable6mLNAonRX.Image = null;
-            this.chkDisable6mLNAonRX.Location = new System.Drawing.Point(16, 243);
+            this.chkDisable6mLNAonRX.Location = new System.Drawing.Point(16, 208);
             this.chkDisable6mLNAonRX.Name = "chkDisable6mLNAonRX";
             this.chkDisable6mLNAonRX.Size = new System.Drawing.Size(41, 17);
             this.chkDisable6mLNAonRX.TabIndex = 109;
@@ -24837,7 +24837,7 @@ namespace Thetis
             // 
             this.chkDisableHPFonTX.AutoSize = true;
             this.chkDisableHPFonTX.Image = null;
-            this.chkDisableHPFonTX.Location = new System.Drawing.Point(140, 248);
+            this.chkDisableHPFonTX.Location = new System.Drawing.Point(140, 213);
             this.chkDisableHPFonTX.Name = "chkDisableHPFonTX";
             this.chkDisableHPFonTX.Size = new System.Drawing.Size(117, 17);
             this.chkDisableHPFonTX.TabIndex = 108;
@@ -24984,7 +24984,7 @@ namespace Thetis
             // 
             this.chkAlex6BPHPF.AutoSize = true;
             this.chkAlex6BPHPF.Image = null;
-            this.chkAlex6BPHPF.Location = new System.Drawing.Point(10, 192);
+            this.chkAlex6BPHPF.Location = new System.Drawing.Point(10, 157);
             this.chkAlex6BPHPF.Name = "chkAlex6BPHPF";
             this.chkAlex6BPHPF.Size = new System.Drawing.Size(15, 14);
             this.chkAlex6BPHPF.TabIndex = 104;
@@ -25218,7 +25218,7 @@ namespace Thetis
             this.radDHPFPSled.Enabled = false;
             this.radDHPFPSled.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.radDHPFPSled.Image = null;
-            this.radDHPFPSled.Location = new System.Drawing.Point(4, 256);
+            this.radDHPFPSled.Location = new System.Drawing.Point(4, 221);
             this.radDHPFPSled.Name = "radDHPFPSled";
             this.radDHPFPSled.Size = new System.Drawing.Size(13, 12);
             this.radDHPFPSled.TabIndex = 8;
@@ -25232,7 +25232,7 @@ namespace Thetis
             this.radDHPFTXled.Enabled = false;
             this.radDHPFTXled.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.radDHPFTXled.Image = null;
-            this.radDHPFTXled.Location = new System.Drawing.Point(4, 227);
+            this.radDHPFTXled.Location = new System.Drawing.Point(4, 192);
             this.radDHPFTXled.Name = "radDHPFTXled";
             this.radDHPFTXled.Size = new System.Drawing.Size(13, 12);
             this.radDHPFTXled.TabIndex = 7;
@@ -25245,7 +25245,7 @@ namespace Thetis
             this.radBPHPFled.Enabled = false;
             this.radBPHPFled.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.radBPHPFled.Image = null;
-            this.radBPHPFled.Location = new System.Drawing.Point(4, 199);
+            this.radBPHPFled.Location = new System.Drawing.Point(4, 164);
             this.radBPHPFled.Name = "radBPHPFled";
             this.radBPHPFled.Size = new System.Drawing.Size(13, 12);
             this.radBPHPFled.TabIndex = 6;
@@ -25361,7 +25361,7 @@ namespace Thetis
             // 
             this.labelTS132.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.labelTS132.Image = null;
-            this.labelTS132.Location = new System.Drawing.Point(28, 190);
+            this.labelTS132.Location = new System.Drawing.Point(28, 155);
             this.labelTS132.Name = "labelTS132";
             this.labelTS132.Size = new System.Drawing.Size(70, 16);
             this.labelTS132.TabIndex = 84;
@@ -25387,7 +25387,7 @@ namespace Thetis
             0,
             0,
             196608});
-            this.udAlex6BPFStart.Location = new System.Drawing.Point(101, 188);
+            this.udAlex6BPFStart.Location = new System.Drawing.Point(101, 153);
             this.udAlex6BPFStart.Maximum = new decimal(new int[] {
             525,
             0,
@@ -25428,7 +25428,7 @@ namespace Thetis
             0,
             0,
             196608});
-            this.udAlex6BPFEnd.Location = new System.Drawing.Point(193, 188);
+            this.udAlex6BPFEnd.Location = new System.Drawing.Point(193, 153);
             this.udAlex6BPFEnd.Maximum = new decimal(new int[] {
             6144,
             0,
@@ -25465,7 +25465,7 @@ namespace Thetis
             // 
             this.chkAlexHPFBypass.AutoSize = true;
             this.chkAlexHPFBypass.Image = null;
-            this.chkAlexHPFBypass.Location = new System.Drawing.Point(140, 220);
+            this.chkAlexHPFBypass.Location = new System.Drawing.Point(140, 185);
             this.chkAlexHPFBypass.Name = "chkAlexHPFBypass";
             this.chkAlexHPFBypass.Size = new System.Drawing.Size(127, 17);
             this.chkAlexHPFBypass.TabIndex = 81;
@@ -25989,7 +25989,7 @@ namespace Thetis
             this.labelTS116.AutoSize = true;
             this.labelTS116.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.labelTS116.Image = null;
-            this.labelTS116.Location = new System.Drawing.Point(13, 222);
+            this.labelTS116.Location = new System.Drawing.Point(13, 187);
             this.labelTS116.Name = "labelTS116";
             this.labelTS116.Size = new System.Drawing.Size(83, 13);
             this.labelTS116.TabIndex = 111;
@@ -26134,7 +26134,7 @@ namespace Thetis
             // 
             this.chkBPF1_6BP.AutoSize = true;
             this.chkBPF1_6BP.Image = null;
-            this.chkBPF1_6BP.Location = new System.Drawing.Point(10, 192);
+            this.chkBPF1_6BP.Location = new System.Drawing.Point(10, 157);
             this.chkBPF1_6BP.Name = "chkBPF1_6BP";
             this.chkBPF1_6BP.Size = new System.Drawing.Size(15, 14);
             this.chkBPF1_6BP.TabIndex = 104;
@@ -26368,7 +26368,7 @@ namespace Thetis
             this.radBPF1BPPSled.Enabled = false;
             this.radBPF1BPPSled.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.radBPF1BPPSled.Image = null;
-            this.radBPF1BPPSled.Location = new System.Drawing.Point(4, 256);
+            this.radBPF1BPPSled.Location = new System.Drawing.Point(4, 221);
             this.radBPF1BPPSled.Name = "radBPF1BPPSled";
             this.radBPF1BPPSled.Size = new System.Drawing.Size(13, 12);
             this.radBPF1BPPSled.TabIndex = 9;
@@ -26381,7 +26381,7 @@ namespace Thetis
             this.radBPF1BPTXled.Enabled = false;
             this.radBPF1BPTXled.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.radBPF1BPTXled.Image = null;
-            this.radBPF1BPTXled.Location = new System.Drawing.Point(4, 227);
+            this.radBPF1BPTXled.Location = new System.Drawing.Point(4, 192);
             this.radBPF1BPTXled.Name = "radBPF1BPTXled";
             this.radBPF1BPTXled.Size = new System.Drawing.Size(13, 12);
             this.radBPF1BPTXled.TabIndex = 7;
@@ -26394,7 +26394,7 @@ namespace Thetis
             this.radBPBPF1led.Enabled = false;
             this.radBPBPF1led.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.radBPBPF1led.Image = null;
-            this.radBPBPF1led.Location = new System.Drawing.Point(4, 199);
+            this.radBPBPF1led.Location = new System.Drawing.Point(4, 164);
             this.radBPBPF1led.Name = "radBPBPF1led";
             this.radBPBPF1led.Size = new System.Drawing.Size(13, 12);
             this.radBPBPF1led.TabIndex = 6;
@@ -26510,7 +26510,7 @@ namespace Thetis
             // 
             this.labelTS458.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.labelTS458.Image = null;
-            this.labelTS458.Location = new System.Drawing.Point(28, 190);
+            this.labelTS458.Location = new System.Drawing.Point(28, 155);
             this.labelTS458.Name = "labelTS458";
             this.labelTS458.Size = new System.Drawing.Size(70, 16);
             this.labelTS458.TabIndex = 84;
@@ -26525,7 +26525,7 @@ namespace Thetis
             0,
             0,
             196608});
-            this.ud6BPF1Start.Location = new System.Drawing.Point(101, 188);
+            this.ud6BPF1Start.Location = new System.Drawing.Point(101, 153);
             this.ud6BPF1Start.Maximum = new decimal(new int[] {
             50,
             0,
@@ -26566,7 +26566,7 @@ namespace Thetis
             0,
             0,
             196608});
-            this.ud6BPF1End.Location = new System.Drawing.Point(193, 188);
+            this.ud6BPF1End.Location = new System.Drawing.Point(193, 153);
             this.ud6BPF1End.Maximum = new decimal(new int[] {
             6144,
             0,
@@ -26750,7 +26750,7 @@ namespace Thetis
             this.radAlex26LPFled.Enabled = false;
             this.radAlex26LPFled.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.radAlex26LPFled.Image = null;
-            this.radAlex26LPFled.Location = new System.Drawing.Point(4, 196);
+            this.radAlex26LPFled.Location = new System.Drawing.Point(4, 161);
             this.radAlex26LPFled.Name = "radAlex26LPFled";
             this.radAlex26LPFled.Size = new System.Drawing.Size(13, 12);
             this.radAlex26LPFled.TabIndex = 6;
@@ -27130,7 +27130,7 @@ namespace Thetis
             0,
             0,
             262144});
-            this.udAlex26mLPFStart.Location = new System.Drawing.Point(30, 216);
+            this.udAlex26mLPFStart.Location = new System.Drawing.Point(30, 181);
             this.udAlex26mLPFStart.Maximum = new decimal(new int[] {
             52,
             0,
@@ -27159,7 +27159,7 @@ namespace Thetis
             0,
             0,
             262144});
-            this.udAlex26mLPFEnd.Location = new System.Drawing.Point(121, 216);
+            this.udAlex26mLPFEnd.Location = new System.Drawing.Point(121, 181);
             this.udAlex26mLPFEnd.Maximum = new decimal(new int[] {
             66,
             0,
@@ -27188,7 +27188,7 @@ namespace Thetis
             0,
             0,
             262144});
-            this.udAlex210mLPFStart.Location = new System.Drawing.Point(30, 190);
+            this.udAlex210mLPFStart.Location = new System.Drawing.Point(30, 155);
             this.udAlex210mLPFStart.Maximum = new decimal(new int[] {
             30,
             0,
@@ -27217,7 +27217,7 @@ namespace Thetis
             0,
             0,
             262144});
-            this.udAlex210mLPFEnd.Location = new System.Drawing.Point(121, 190);
+            this.udAlex210mLPFEnd.Location = new System.Drawing.Point(121, 155);
             this.udAlex210mLPFEnd.Maximum = new decimal(new int[] {
             30,
             0,
@@ -27242,7 +27242,7 @@ namespace Thetis
             // 
             this.lblAlex2LPF6m.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblAlex2LPF6m.Image = null;
-            this.lblAlex2LPF6m.Location = new System.Drawing.Point(199, 220);
+            this.lblAlex2LPF6m.Location = new System.Drawing.Point(199, 185);
             this.lblAlex2LPF6m.Name = "lblAlex2LPF6m";
             this.lblAlex2LPF6m.Size = new System.Drawing.Size(62, 16);
             this.lblAlex2LPF6m.TabIndex = 188;
@@ -27253,7 +27253,7 @@ namespace Thetis
             // 
             this.lblAlex2LPF12m.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblAlex2LPF12m.Image = null;
-            this.lblAlex2LPF12m.Location = new System.Drawing.Point(199, 194);
+            this.lblAlex2LPF12m.Location = new System.Drawing.Point(199, 159);
             this.lblAlex2LPF12m.Name = "lblAlex2LPF12m";
             this.lblAlex2LPF12m.Size = new System.Drawing.Size(56, 16);
             this.lblAlex2LPF12m.TabIndex = 189;
@@ -27363,7 +27363,7 @@ namespace Thetis
             // 
             this.chkAlex26BPHPF.AutoSize = true;
             this.chkAlex26BPHPF.Image = null;
-            this.chkAlex26BPHPF.Location = new System.Drawing.Point(10, 195);
+            this.chkAlex26BPHPF.Location = new System.Drawing.Point(10, 160);
             this.chkAlex26BPHPF.Name = "chkAlex26BPHPF";
             this.chkAlex26BPHPF.Size = new System.Drawing.Size(15, 14);
             this.chkAlex26BPHPF.TabIndex = 210;
@@ -27426,7 +27426,7 @@ namespace Thetis
             this.radAlex2BPHPFled.Enabled = false;
             this.radAlex2BPHPFled.FlatStyle = System.Windows.Forms.FlatStyle.Flat;
             this.radAlex2BPHPFled.Image = null;
-            this.radAlex2BPHPFled.Location = new System.Drawing.Point(4, 199);
+            this.radAlex2BPHPFled.Location = new System.Drawing.Point(4, 164);
             this.radAlex2BPHPFled.Name = "radAlex2BPHPFled";
             this.radAlex2BPHPFled.Size = new System.Drawing.Size(13, 12);
             this.radAlex2BPHPFled.TabIndex = 6;
@@ -27512,7 +27512,7 @@ namespace Thetis
             // 
             this.lblAlex2HPF6m.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblAlex2HPF6m.Image = null;
-            this.lblAlex2HPF6m.Location = new System.Drawing.Point(39, 193);
+            this.lblAlex2HPF6m.Location = new System.Drawing.Point(39, 158);
             this.lblAlex2HPF6m.Name = "lblAlex2HPF6m";
             this.lblAlex2HPF6m.Size = new System.Drawing.Size(56, 16);
             this.lblAlex2HPF6m.TabIndex = 203;
@@ -27527,7 +27527,7 @@ namespace Thetis
             0,
             0,
             262144});
-            this.udAlex26BPFStart.Location = new System.Drawing.Point(101, 191);
+            this.udAlex26BPFStart.Location = new System.Drawing.Point(101, 156);
             this.udAlex26BPFStart.Maximum = new decimal(new int[] {
             51,
             0,
@@ -27557,7 +27557,7 @@ namespace Thetis
             0,
             0,
             262144});
-            this.udAlex26BPFEnd.Location = new System.Drawing.Point(193, 191);
+            this.udAlex26BPFEnd.Location = new System.Drawing.Point(193, 156);
             this.udAlex26BPFEnd.Maximum = new decimal(new int[] {
             6144,
             0,
@@ -27583,7 +27583,7 @@ namespace Thetis
             // 
             this.chkAlex2HPFBypass.AutoSize = true;
             this.chkAlex2HPFBypass.Image = null;
-            this.chkAlex2HPFBypass.Location = new System.Drawing.Point(140, 223);
+            this.chkAlex2HPFBypass.Location = new System.Drawing.Point(140, 188);
             this.chkAlex2HPFBypass.Name = "chkAlex2HPFBypass";
             this.chkAlex2HPFBypass.Size = new System.Drawing.Size(126, 17);
             this.chkAlex2HPFBypass.TabIndex = 200;
@@ -28094,7 +28094,7 @@ namespace Thetis
             // lblAriesFW
             // 
             this.lblAriesFW.Image = null;
-            this.lblAriesFW.Location = new System.Drawing.Point(119, 205);
+            this.lblAriesFW.Location = new System.Drawing.Point(119, 170);
             this.lblAriesFW.Name = "lblAriesFW";
             this.lblAriesFW.Size = new System.Drawing.Size(198, 13);
             this.lblAriesFW.TabIndex = 118;
@@ -28105,7 +28105,7 @@ namespace Thetis
             // 
             this.labelTS529.AutoSize = true;
             this.labelTS529.Image = null;
-            this.labelTS529.Location = new System.Drawing.Point(23, 205);
+            this.labelTS529.Location = new System.Drawing.Point(23, 170);
             this.labelTS529.Name = "labelTS529";
             this.labelTS529.Size = new System.Drawing.Size(87, 13);
             this.labelTS529.TabIndex = 117;
@@ -28628,7 +28628,7 @@ namespace Thetis
             // chkMICVOXAllowBypass
             // 
             this.chkMICVOXAllowBypass.Image = null;
-            this.chkMICVOXAllowBypass.Location = new System.Drawing.Point(249, 264);
+            this.chkMICVOXAllowBypass.Location = new System.Drawing.Point(249, 229);
             this.chkMICVOXAllowBypass.Name = "chkMICVOXAllowBypass";
             this.chkMICVOXAllowBypass.Size = new System.Drawing.Size(271, 16);
             this.chkMICVOXAllowBypass.TabIndex = 90;
@@ -28746,7 +28746,7 @@ namespace Thetis
             this.grpVAC1monitor.Controls.Add(this.lblVAC1ovfl);
             this.grpVAC1monitor.Controls.Add(this.lblVAC1underflows);
             this.grpVAC1monitor.Controls.Add(this.lblVAC1overflows);
-            this.grpVAC1monitor.Location = new System.Drawing.Point(8, 303);
+            this.grpVAC1monitor.Location = new System.Drawing.Point(8, 268);
             this.grpVAC1monitor.Name = "grpVAC1monitor";
             this.grpVAC1monitor.Size = new System.Drawing.Size(413, 133);
             this.grpVAC1monitor.TabIndex = 83;
@@ -29186,7 +29186,7 @@ namespace Thetis
             // chkMOXAllowBypass
             // 
             this.chkMOXAllowBypass.Image = null;
-            this.chkMOXAllowBypass.Location = new System.Drawing.Point(249, 224);
+            this.chkMOXAllowBypass.Location = new System.Drawing.Point(249, 189);
             this.chkMOXAllowBypass.Name = "chkMOXAllowBypass";
             this.chkMOXAllowBypass.Size = new System.Drawing.Size(271, 16);
             this.chkMOXAllowBypass.TabIndex = 82;
@@ -29198,7 +29198,7 @@ namespace Thetis
             // chkSPACEAllowBypass
             // 
             this.chkSPACEAllowBypass.Image = null;
-            this.chkSPACEAllowBypass.Location = new System.Drawing.Point(249, 204);
+            this.chkSPACEAllowBypass.Location = new System.Drawing.Point(249, 169);
             this.chkSPACEAllowBypass.Name = "chkSPACEAllowBypass";
             this.chkSPACEAllowBypass.Size = new System.Drawing.Size(280, 16);
             this.chkSPACEAllowBypass.TabIndex = 81;
@@ -29269,7 +29269,7 @@ namespace Thetis
             // 
             this.chkVACCombine.Enabled = false;
             this.chkVACCombine.Image = null;
-            this.chkVACCombine.Location = new System.Drawing.Point(24, 251);
+            this.chkVACCombine.Location = new System.Drawing.Point(24, 216);
             this.chkVACCombine.Name = "chkVACCombine";
             this.chkVACCombine.Size = new System.Drawing.Size(117, 40);
             this.chkVACCombine.TabIndex = 76;
@@ -29283,7 +29283,7 @@ namespace Thetis
             this.chkVACAllowBypass.Checked = true;
             this.chkVACAllowBypass.CheckState = System.Windows.Forms.CheckState.Checked;
             this.chkVACAllowBypass.Image = null;
-            this.chkVACAllowBypass.Location = new System.Drawing.Point(249, 184);
+            this.chkVACAllowBypass.Location = new System.Drawing.Point(249, 149);
             this.chkVACAllowBypass.Name = "chkVACAllowBypass";
             this.chkVACAllowBypass.Size = new System.Drawing.Size(271, 16);
             this.chkVACAllowBypass.TabIndex = 75;
@@ -29295,7 +29295,7 @@ namespace Thetis
             // grpAudioVACAutoEnable
             // 
             this.grpAudioVACAutoEnable.Controls.Add(this.chkAudioVACAutoEnable);
-            this.grpAudioVACAutoEnable.Location = new System.Drawing.Point(8, 189);
+            this.grpAudioVACAutoEnable.Location = new System.Drawing.Point(8, 154);
             this.grpAudioVACAutoEnable.Name = "grpAudioVACAutoEnable";
             this.grpAudioVACAutoEnable.Size = new System.Drawing.Size(224, 56);
             this.grpAudioVACAutoEnable.TabIndex = 74;
@@ -29962,7 +29962,7 @@ namespace Thetis
             this.chkVAC2onSplit.Checked = true;
             this.chkVAC2onSplit.CheckState = System.Windows.Forms.CheckState.Checked;
             this.chkVAC2onSplit.Image = null;
-            this.chkVAC2onSplit.Location = new System.Drawing.Point(249, 184);
+            this.chkVAC2onSplit.Location = new System.Drawing.Point(249, 149);
             this.chkVAC2onSplit.Name = "chkVAC2onSplit";
             this.chkVAC2onSplit.Size = new System.Drawing.Size(126, 16);
             this.chkVAC2onSplit.TabIndex = 91;
@@ -30004,7 +30004,7 @@ namespace Thetis
             this.grpVAC2monitor.Controls.Add(this.lblVAC2ovfl);
             this.grpVAC2monitor.Controls.Add(this.lblVAC2underflows);
             this.grpVAC2monitor.Controls.Add(this.lblVAC2overflows);
-            this.grpVAC2monitor.Location = new System.Drawing.Point(8, 303);
+            this.grpVAC2monitor.Location = new System.Drawing.Point(8, 268);
             this.grpVAC2monitor.Name = "grpVAC2monitor";
             this.grpVAC2monitor.Size = new System.Drawing.Size(413, 133);
             this.grpVAC2monitor.TabIndex = 90;
@@ -30447,7 +30447,7 @@ namespace Thetis
             this.chkVAC2UseRX2.CheckState = System.Windows.Forms.CheckState.Checked;
             this.chkVAC2UseRX2.Enabled = false;
             this.chkVAC2UseRX2.Image = null;
-            this.chkVAC2UseRX2.Location = new System.Drawing.Point(249, 204);
+            this.chkVAC2UseRX2.Location = new System.Drawing.Point(249, 169);
             this.chkVAC2UseRX2.Name = "chkVAC2UseRX2";
             this.chkVAC2UseRX2.Size = new System.Drawing.Size(88, 16);
             this.chkVAC2UseRX2.TabIndex = 2;
@@ -30506,7 +30506,7 @@ namespace Thetis
             // 
             this.chkVAC2Combine.Enabled = false;
             this.chkVAC2Combine.Image = null;
-            this.chkVAC2Combine.Location = new System.Drawing.Point(24, 251);
+            this.chkVAC2Combine.Location = new System.Drawing.Point(24, 216);
             this.chkVAC2Combine.Name = "chkVAC2Combine";
             this.chkVAC2Combine.Size = new System.Drawing.Size(117, 40);
             this.chkVAC2Combine.TabIndex = 88;
@@ -30517,7 +30517,7 @@ namespace Thetis
             // grpVAC2AutoEnable
             // 
             this.grpVAC2AutoEnable.Controls.Add(this.chkVAC2AutoEnable);
-            this.grpVAC2AutoEnable.Location = new System.Drawing.Point(8, 189);
+            this.grpVAC2AutoEnable.Location = new System.Drawing.Point(8, 154);
             this.grpVAC2AutoEnable.Name = "grpVAC2AutoEnable";
             this.grpVAC2AutoEnable.Size = new System.Drawing.Size(224, 56);
             this.grpVAC2AutoEnable.TabIndex = 86;
@@ -31111,7 +31111,7 @@ namespace Thetis
             this.groupBoxTS29.Controls.Add(this.chkLinkRX0AF);
             this.groupBoxTS29.Controls.Add(this.chkLinkToRX2AF);
             this.groupBoxTS29.Controls.Add(this.chkLinkRX1AF);
-            this.groupBoxTS29.Location = new System.Drawing.Point(6, 198);
+            this.groupBoxTS29.Location = new System.Drawing.Point(6, 163);
             this.groupBoxTS29.Name = "groupBoxTS29";
             this.groupBoxTS29.Size = new System.Drawing.Size(200, 167);
             this.groupBoxTS29.TabIndex = 6;
@@ -31302,7 +31302,7 @@ namespace Thetis
             // 
             this.chkVAC2OldVarOut.AutoSize = true;
             this.chkVAC2OldVarOut.Image = null;
-            this.chkVAC2OldVarOut.Location = new System.Drawing.Point(202, 258);
+            this.chkVAC2OldVarOut.Location = new System.Drawing.Point(202, 223);
             this.chkVAC2OldVarOut.Name = "chkVAC2OldVarOut";
             this.chkVAC2OldVarOut.Size = new System.Drawing.Size(67, 17);
             this.chkVAC2OldVarOut.TabIndex = 100;
@@ -31314,7 +31314,7 @@ namespace Thetis
             // 
             this.chkVAC2OldVarIn.AutoSize = true;
             this.chkVAC2OldVarIn.Image = null;
-            this.chkVAC2OldVarIn.Location = new System.Drawing.Point(114, 258);
+            this.chkVAC2OldVarIn.Location = new System.Drawing.Point(114, 223);
             this.chkVAC2OldVarIn.Name = "chkVAC2OldVarIn";
             this.chkVAC2OldVarIn.Size = new System.Drawing.Size(67, 17);
             this.chkVAC2OldVarIn.TabIndex = 99;
@@ -31325,7 +31325,7 @@ namespace Thetis
             // txtVAC2OldVarOut
             // 
             this.txtVAC2OldVarOut.BackColor = System.Drawing.Color.LightCoral;
-            this.txtVAC2OldVarOut.Location = new System.Drawing.Point(202, 281);
+            this.txtVAC2OldVarOut.Location = new System.Drawing.Point(202, 246);
             this.txtVAC2OldVarOut.Name = "txtVAC2OldVarOut";
             this.txtVAC2OldVarOut.ReadOnly = true;
             this.txtVAC2OldVarOut.Size = new System.Drawing.Size(67, 20);
@@ -31336,7 +31336,7 @@ namespace Thetis
             // txtVAC2OldVarIn
             // 
             this.txtVAC2OldVarIn.BackColor = System.Drawing.Color.LightCoral;
-            this.txtVAC2OldVarIn.Location = new System.Drawing.Point(113, 281);
+            this.txtVAC2OldVarIn.Location = new System.Drawing.Point(113, 246);
             this.txtVAC2OldVarIn.Name = "txtVAC2OldVarIn";
             this.txtVAC2OldVarIn.ReadOnly = true;
             this.txtVAC2OldVarIn.Size = new System.Drawing.Size(67, 20);
@@ -31348,7 +31348,7 @@ namespace Thetis
             // 
             this.labelTS540.AutoSize = true;
             this.labelTS540.Image = null;
-            this.labelTS540.Location = new System.Drawing.Point(290, 208);
+            this.labelTS540.Location = new System.Drawing.Point(290, 173);
             this.labelTS540.Name = "labelTS540";
             this.labelTS540.Size = new System.Drawing.Size(33, 13);
             this.labelTS540.TabIndex = 96;
@@ -31371,7 +31371,7 @@ namespace Thetis
             0,
             0,
             0});
-            this.udVAC2FFMinOut.Location = new System.Drawing.Point(202, 180);
+            this.udVAC2FFMinOut.Location = new System.Drawing.Point(202, 145);
             this.udVAC2FFMinOut.Maximum = new decimal(new int[] {
             16777216,
             0,
@@ -31400,7 +31400,7 @@ namespace Thetis
             0,
             0,
             0});
-            this.udVAC2FFMinIn.Location = new System.Drawing.Point(113, 180);
+            this.udVAC2FFMinIn.Location = new System.Drawing.Point(113, 145);
             this.udVAC2FFMinIn.Maximum = new decimal(new int[] {
             16777216,
             0,
@@ -31426,7 +31426,7 @@ namespace Thetis
             // 
             this.labelTS542.AutoSize = true;
             this.labelTS542.Image = null;
-            this.labelTS542.Location = new System.Drawing.Point(14, 182);
+            this.labelTS542.Location = new System.Drawing.Point(14, 147);
             this.labelTS542.Name = "labelTS542";
             this.labelTS542.Size = new System.Drawing.Size(93, 13);
             this.labelTS542.TabIndex = 92;
@@ -31506,7 +31506,7 @@ namespace Thetis
             // 
             this.labelTS544.AutoSize = true;
             this.labelTS544.Image = null;
-            this.labelTS544.Location = new System.Drawing.Point(4, 258);
+            this.labelTS544.Location = new System.Drawing.Point(4, 223);
             this.labelTS544.Name = "labelTS544";
             this.labelTS544.Size = new System.Drawing.Size(103, 13);
             this.labelTS544.TabIndex = 88;
@@ -31521,7 +31521,7 @@ namespace Thetis
             0,
             0,
             262144});
-            this.udVAC2FFAlphaOut.Location = new System.Drawing.Point(202, 232);
+            this.udVAC2FFAlphaOut.Location = new System.Drawing.Point(202, 197);
             this.udVAC2FFAlphaOut.Maximum = new decimal(new int[] {
             1,
             0,
@@ -31551,7 +31551,7 @@ namespace Thetis
             0,
             0,
             262144});
-            this.udVAC2FFAlphaIn.Location = new System.Drawing.Point(113, 232);
+            this.udVAC2FFAlphaIn.Location = new System.Drawing.Point(113, 197);
             this.udVAC2FFAlphaIn.Maximum = new decimal(new int[] {
             1,
             0,
@@ -31580,7 +31580,7 @@ namespace Thetis
             0,
             0,
             0});
-            this.udVAC2FFMaxOut.Location = new System.Drawing.Point(202, 206);
+            this.udVAC2FFMaxOut.Location = new System.Drawing.Point(202, 171);
             this.udVAC2FFMaxOut.Maximum = new decimal(new int[] {
             16777216,
             0,
@@ -31609,7 +31609,7 @@ namespace Thetis
             0,
             0,
             0});
-            this.udVAC2FFMaxIn.Location = new System.Drawing.Point(113, 206);
+            this.udVAC2FFMaxIn.Location = new System.Drawing.Point(113, 171);
             this.udVAC2FFMaxIn.Maximum = new decimal(new int[] {
             16777216,
             0,
@@ -31635,7 +31635,7 @@ namespace Thetis
             // 
             this.labelTS545.AutoSize = true;
             this.labelTS545.Image = null;
-            this.labelTS545.Location = new System.Drawing.Point(57, 234);
+            this.labelTS545.Location = new System.Drawing.Point(57, 199);
             this.labelTS545.Name = "labelTS545";
             this.labelTS545.Size = new System.Drawing.Size(49, 13);
             this.labelTS545.TabIndex = 83;
@@ -31675,7 +31675,7 @@ namespace Thetis
             // 
             this.labelTS546.AutoSize = true;
             this.labelTS546.Image = null;
-            this.labelTS546.Location = new System.Drawing.Point(13, 208);
+            this.labelTS546.Location = new System.Drawing.Point(13, 173);
             this.labelTS546.Name = "labelTS546";
             this.labelTS546.Size = new System.Drawing.Size(96, 13);
             this.labelTS546.TabIndex = 81;
@@ -31805,7 +31805,7 @@ namespace Thetis
             // btnVAC2AdvancedDefault
             // 
             this.btnVAC2AdvancedDefault.Image = null;
-            this.btnVAC2AdvancedDefault.Location = new System.Drawing.Point(275, 300);
+            this.btnVAC2AdvancedDefault.Location = new System.Drawing.Point(275, 265);
             this.btnVAC2AdvancedDefault.Name = "btnVAC2AdvancedDefault";
             this.btnVAC2AdvancedDefault.Selectable = true;
             this.btnVAC2AdvancedDefault.Size = new System.Drawing.Size(65, 25);
@@ -31959,7 +31959,7 @@ namespace Thetis
             // 
             this.chkVAC1OldVarOut.AutoSize = true;
             this.chkVAC1OldVarOut.Image = null;
-            this.chkVAC1OldVarOut.Location = new System.Drawing.Point(202, 258);
+            this.chkVAC1OldVarOut.Location = new System.Drawing.Point(202, 223);
             this.chkVAC1OldVarOut.Name = "chkVAC1OldVarOut";
             this.chkVAC1OldVarOut.Size = new System.Drawing.Size(67, 17);
             this.chkVAC1OldVarOut.TabIndex = 78;
@@ -31972,7 +31972,7 @@ namespace Thetis
             // 
             this.chkVAC1OldVarIn.AutoSize = true;
             this.chkVAC1OldVarIn.Image = null;
-            this.chkVAC1OldVarIn.Location = new System.Drawing.Point(114, 258);
+            this.chkVAC1OldVarIn.Location = new System.Drawing.Point(114, 223);
             this.chkVAC1OldVarIn.Name = "chkVAC1OldVarIn";
             this.chkVAC1OldVarIn.Size = new System.Drawing.Size(67, 17);
             this.chkVAC1OldVarIn.TabIndex = 77;
@@ -31984,7 +31984,7 @@ namespace Thetis
             // txtVAC1OldVarOut
             // 
             this.txtVAC1OldVarOut.BackColor = System.Drawing.Color.LightCoral;
-            this.txtVAC1OldVarOut.Location = new System.Drawing.Point(202, 281);
+            this.txtVAC1OldVarOut.Location = new System.Drawing.Point(202, 246);
             this.txtVAC1OldVarOut.Name = "txtVAC1OldVarOut";
             this.txtVAC1OldVarOut.ReadOnly = true;
             this.txtVAC1OldVarOut.Size = new System.Drawing.Size(67, 20);
@@ -31995,7 +31995,7 @@ namespace Thetis
             // txtVAC1OldVarIn
             // 
             this.txtVAC1OldVarIn.BackColor = System.Drawing.Color.LightCoral;
-            this.txtVAC1OldVarIn.Location = new System.Drawing.Point(113, 281);
+            this.txtVAC1OldVarIn.Location = new System.Drawing.Point(113, 246);
             this.txtVAC1OldVarIn.Name = "txtVAC1OldVarIn";
             this.txtVAC1OldVarIn.ReadOnly = true;
             this.txtVAC1OldVarIn.Size = new System.Drawing.Size(67, 20);
@@ -32007,7 +32007,7 @@ namespace Thetis
             // 
             this.labelTS539.AutoSize = true;
             this.labelTS539.Image = null;
-            this.labelTS539.Location = new System.Drawing.Point(290, 208);
+            this.labelTS539.Location = new System.Drawing.Point(290, 173);
             this.labelTS539.Name = "labelTS539";
             this.labelTS539.Size = new System.Drawing.Size(33, 13);
             this.labelTS539.TabIndex = 73;
@@ -32026,7 +32026,7 @@ namespace Thetis
             // pbVAC1FFAlphaInfo
             // 
             this.pbVAC1FFAlphaInfo.Image = ((System.Drawing.Image)(resources.GetObject("pbVAC1FFAlphaInfo.Image")));
-            this.pbVAC1FFAlphaInfo.Location = new System.Drawing.Point(325, 232);
+            this.pbVAC1FFAlphaInfo.Location = new System.Drawing.Point(325, 197);
             this.pbVAC1FFAlphaInfo.Name = "pbVAC1FFAlphaInfo";
             this.pbVAC1FFAlphaInfo.Size = new System.Drawing.Size(20, 20);
             this.pbVAC1FFAlphaInfo.TabIndex = 71;
@@ -32037,7 +32037,7 @@ namespace Thetis
             // pbVAC1FFMaxInfo
             // 
             this.pbVAC1FFMaxInfo.Image = ((System.Drawing.Image)(resources.GetObject("pbVAC1FFMaxInfo.Image")));
-            this.pbVAC1FFMaxInfo.Location = new System.Drawing.Point(325, 208);
+            this.pbVAC1FFMaxInfo.Location = new System.Drawing.Point(325, 173);
             this.pbVAC1FFMaxInfo.Name = "pbVAC1FFMaxInfo";
             this.pbVAC1FFMaxInfo.Size = new System.Drawing.Size(20, 20);
             this.pbVAC1FFMaxInfo.TabIndex = 70;
@@ -32048,7 +32048,7 @@ namespace Thetis
             // pbVAC1FFMinInfo
             // 
             this.pbVAC1FFMinInfo.Image = ((System.Drawing.Image)(resources.GetObject("pbVAC1FFMinInfo.Image")));
-            this.pbVAC1FFMinInfo.Location = new System.Drawing.Point(325, 182);
+            this.pbVAC1FFMinInfo.Location = new System.Drawing.Point(325, 147);
             this.pbVAC1FFMinInfo.Name = "pbVAC1FFMinInfo";
             this.pbVAC1FFMinInfo.Size = new System.Drawing.Size(20, 20);
             this.pbVAC1FFMinInfo.TabIndex = 69;
@@ -32085,7 +32085,7 @@ namespace Thetis
             0,
             0,
             0});
-            this.udVAC1FFMinOut.Location = new System.Drawing.Point(202, 180);
+            this.udVAC1FFMinOut.Location = new System.Drawing.Point(202, 145);
             this.udVAC1FFMinOut.Maximum = new decimal(new int[] {
             16777216,
             0,
@@ -32115,7 +32115,7 @@ namespace Thetis
             0,
             0,
             0});
-            this.udVAC1FFMinIn.Location = new System.Drawing.Point(113, 180);
+            this.udVAC1FFMinIn.Location = new System.Drawing.Point(113, 145);
             this.udVAC1FFMinIn.Maximum = new decimal(new int[] {
             16777216,
             0,
@@ -32142,7 +32142,7 @@ namespace Thetis
             // 
             this.labelTS102.AutoSize = true;
             this.labelTS102.Image = null;
-            this.labelTS102.Location = new System.Drawing.Point(14, 182);
+            this.labelTS102.Location = new System.Drawing.Point(14, 147);
             this.labelTS102.Name = "labelTS102";
             this.labelTS102.Size = new System.Drawing.Size(93, 13);
             this.labelTS102.TabIndex = 64;
@@ -32224,7 +32224,7 @@ namespace Thetis
             // 
             this.labelTS94.AutoSize = true;
             this.labelTS94.Image = null;
-            this.labelTS94.Location = new System.Drawing.Point(4, 258);
+            this.labelTS94.Location = new System.Drawing.Point(4, 223);
             this.labelTS94.Name = "labelTS94";
             this.labelTS94.Size = new System.Drawing.Size(103, 13);
             this.labelTS94.TabIndex = 60;
@@ -32259,7 +32259,7 @@ namespace Thetis
             0,
             0,
             262144});
-            this.udVAC1FFAlphaOut.Location = new System.Drawing.Point(202, 232);
+            this.udVAC1FFAlphaOut.Location = new System.Drawing.Point(202, 197);
             this.udVAC1FFAlphaOut.Maximum = new decimal(new int[] {
             1,
             0,
@@ -32290,7 +32290,7 @@ namespace Thetis
             0,
             0,
             262144});
-            this.udVAC1FFAlphaIn.Location = new System.Drawing.Point(113, 232);
+            this.udVAC1FFAlphaIn.Location = new System.Drawing.Point(113, 197);
             this.udVAC1FFAlphaIn.Maximum = new decimal(new int[] {
             1,
             0,
@@ -32320,7 +32320,7 @@ namespace Thetis
             0,
             0,
             0});
-            this.udVAC1FFMaxOut.Location = new System.Drawing.Point(202, 206);
+            this.udVAC1FFMaxOut.Location = new System.Drawing.Point(202, 171);
             this.udVAC1FFMaxOut.Maximum = new decimal(new int[] {
             16777216,
             0,
@@ -32350,7 +32350,7 @@ namespace Thetis
             0,
             0,
             0});
-            this.udVAC1FFMaxIn.Location = new System.Drawing.Point(113, 206);
+            this.udVAC1FFMaxIn.Location = new System.Drawing.Point(113, 171);
             this.udVAC1FFMaxIn.Maximum = new decimal(new int[] {
             16777216,
             0,
@@ -32377,7 +32377,7 @@ namespace Thetis
             // 
             this.labelTS536.AutoSize = true;
             this.labelTS536.Image = null;
-            this.labelTS536.Location = new System.Drawing.Point(57, 234);
+            this.labelTS536.Location = new System.Drawing.Point(57, 199);
             this.labelTS536.Name = "labelTS536";
             this.labelTS536.Size = new System.Drawing.Size(49, 13);
             this.labelTS536.TabIndex = 49;
@@ -32418,7 +32418,7 @@ namespace Thetis
             // 
             this.labelTS535.AutoSize = true;
             this.labelTS535.Image = null;
-            this.labelTS535.Location = new System.Drawing.Point(13, 208);
+            this.labelTS535.Location = new System.Drawing.Point(13, 173);
             this.labelTS535.Name = "labelTS535";
             this.labelTS535.Size = new System.Drawing.Size(96, 13);
             this.labelTS535.TabIndex = 47;
@@ -32553,7 +32553,7 @@ namespace Thetis
             // btnVAC1AdvancedDefault
             // 
             this.btnVAC1AdvancedDefault.Image = null;
-            this.btnVAC1AdvancedDefault.Location = new System.Drawing.Point(275, 300);
+            this.btnVAC1AdvancedDefault.Location = new System.Drawing.Point(275, 265);
             this.btnVAC1AdvancedDefault.Name = "btnVAC1AdvancedDefault";
             this.btnVAC1AdvancedDefault.Selectable = true;
             this.btnVAC1AdvancedDefault.Size = new System.Drawing.Size(65, 25);
@@ -32808,7 +32808,7 @@ namespace Thetis
             this.labelTS286.AutoSize = true;
             this.labelTS286.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.labelTS286.Image = null;
-            this.labelTS286.Location = new System.Drawing.Point(30, 234);
+            this.labelTS286.Location = new System.Drawing.Point(30, 199);
             this.labelTS286.Name = "labelTS286";
             this.labelTS286.Size = new System.Drawing.Size(59, 16);
             this.labelTS286.TabIndex = 113;
@@ -32819,7 +32819,7 @@ namespace Thetis
             this.labelTS295.AutoSize = true;
             this.labelTS295.Font = new System.Drawing.Font("Courier New", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.labelTS295.Image = null;
-            this.labelTS295.Location = new System.Drawing.Point(37, 253);
+            this.labelTS295.Location = new System.Drawing.Point(37, 218);
             this.labelTS295.Name = "labelTS295";
             this.labelTS295.Size = new System.Drawing.Size(644, 154);
             this.labelTS295.TabIndex = 112;
@@ -32963,7 +32963,7 @@ namespace Thetis
             this.labelTS282.AutoSize = true;
             this.labelTS282.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.labelTS282.Image = null;
-            this.labelTS282.Location = new System.Drawing.Point(95, 204);
+            this.labelTS282.Location = new System.Drawing.Point(95, 169);
             this.labelTS282.Name = "labelTS282";
             this.labelTS282.Size = new System.Drawing.Size(544, 16);
             this.labelTS282.TabIndex = 94;
@@ -33140,7 +33140,7 @@ namespace Thetis
             // 
             this.labelStreamOutHint.AutoSize = false;
             this.labelStreamOutHint.Image = null;
-            this.labelStreamOutHint.Location = new System.Drawing.Point(14, 201);
+            this.labelStreamOutHint.Location = new System.Drawing.Point(14, 166);
             this.labelStreamOutHint.Name = "labelStreamOutHint";
             this.labelStreamOutHint.Size = new System.Drawing.Size(540, 48);
             this.labelStreamOutHint.TabIndex = 13;
@@ -33219,7 +33219,7 @@ namespace Thetis
             this.groupBoxStreamStatus.Controls.Add(this.progressStreamOutTx);
             this.groupBoxStreamStatus.Controls.Add(this.labelStreamOutTxBarTxt);
             this.groupBoxStreamStatus.Controls.Add(this.labelStreamOutStatus);
-            this.groupBoxStreamStatus.Location = new System.Drawing.Point(12, 275);
+            this.groupBoxStreamStatus.Location = new System.Drawing.Point(12, 240);
             this.groupBoxStreamStatus.Name = "groupBoxStreamStatus";
             this.groupBoxStreamStatus.Size = new System.Drawing.Size(688, 88);
             this.groupBoxStreamStatus.TabIndex = 1;
@@ -33669,7 +33669,7 @@ namespace Thetis
             this.groupBoxTS60.Controls.Add(this.chkRecording_playbackMox);
             this.groupBoxTS60.Controls.Add(this.chkBypassVACPlayingRecording);
             this.groupBoxTS60.Controls.Add(this.lblRecording_unable_to_get_space);
-            this.groupBoxTS60.Location = new System.Drawing.Point(9, 216);
+            this.groupBoxTS60.Location = new System.Drawing.Point(9, 181);
             this.groupBoxTS60.Name = "groupBoxTS60";
             this.groupBoxTS60.Size = new System.Drawing.Size(584, 220);
             this.groupBoxTS60.TabIndex = 1;
@@ -33740,7 +33740,7 @@ namespace Thetis
             // 
             this.labelTS660.AutoSize = true;
             this.labelTS660.Image = null;
-            this.labelTS660.Location = new System.Drawing.Point(288, 229);
+            this.labelTS660.Location = new System.Drawing.Point(288, 194);
             this.labelTS660.Name = "labelTS660";
             this.labelTS660.Size = new System.Drawing.Size(36, 13);
             this.labelTS660.TabIndex = 136;
@@ -33753,7 +33753,7 @@ namespace Thetis
             0,
             0,
             0});
-            this.nudRecording_stop_free_space.Location = new System.Drawing.Point(242, 225);
+            this.nudRecording_stop_free_space.Location = new System.Drawing.Point(242, 190);
             this.nudRecording_stop_free_space.Maximum = new decimal(new int[] {
             50,
             0,
@@ -33780,7 +33780,7 @@ namespace Thetis
             // 
             this.labelTS659.AutoSize = true;
             this.labelTS659.Image = null;
-            this.labelTS659.Location = new System.Drawing.Point(18, 229);
+            this.labelTS659.Location = new System.Drawing.Point(18, 194);
             this.labelTS659.Name = "labelTS659";
             this.labelTS659.Size = new System.Drawing.Size(207, 13);
             this.labelTS659.TabIndex = 97;
@@ -33981,7 +33981,7 @@ namespace Thetis
             // txtRecording_customFolder
             // 
             this.txtRecording_customFolder.Enabled = false;
-            this.txtRecording_customFolder.Location = new System.Drawing.Point(175, 199);
+            this.txtRecording_customFolder.Location = new System.Drawing.Point(175, 164);
             this.txtRecording_customFolder.Name = "txtRecording_customFolder";
             this.txtRecording_customFolder.Size = new System.Drawing.Size(297, 20);
             this.txtRecording_customFolder.TabIndex = 91;
@@ -33993,7 +33993,7 @@ namespace Thetis
             // 
             this.radRecording_storageCustom.AutoSize = true;
             this.radRecording_storageCustom.Image = null;
-            this.radRecording_storageCustom.Location = new System.Drawing.Point(71, 200);
+            this.radRecording_storageCustom.Location = new System.Drawing.Point(71, 165);
             this.radRecording_storageCustom.Name = "radRecording_storageCustom";
             this.radRecording_storageCustom.Size = new System.Drawing.Size(98, 17);
             this.radRecording_storageCustom.TabIndex = 90;
@@ -34095,7 +34095,7 @@ namespace Thetis
             // 
             this.labelTS9.AutoSize = true;
             this.labelTS9.Image = null;
-            this.labelTS9.Location = new System.Drawing.Point(12, 182);
+            this.labelTS9.Location = new System.Drawing.Point(12, 147);
             this.labelTS9.Name = "labelTS9";
             this.labelTS9.Size = new System.Drawing.Size(129, 13);
             this.labelTS9.TabIndex = 5;
@@ -34266,7 +34266,7 @@ namespace Thetis
             this.groupBoxTS13.Controls.Add(this.chkPeakBlobInsideFilterOnly);
             this.groupBoxTS13.Controls.Add(this.udPeakBlobs);
             this.groupBoxTS13.Controls.Add(this.chkPeakBlobsEnabled);
-            this.groupBoxTS13.Location = new System.Drawing.Point(6, 331);
+            this.groupBoxTS13.Location = new System.Drawing.Point(6, 296);
             this.groupBoxTS13.Name = "groupBoxTS13";
             this.groupBoxTS13.Size = new System.Drawing.Size(318, 97);
             this.groupBoxTS13.TabIndex = 48;
@@ -34607,7 +34607,7 @@ namespace Thetis
             this.chkSpectrumGlow.Checked = false;
             this.chkSpectrumGlow.CheckState = System.Windows.Forms.CheckState.Unchecked;
             this.chkSpectrumGlow.Image = null;
-            this.chkSpectrumGlow.Location = new System.Drawing.Point(9, 275);
+            this.chkSpectrumGlow.Location = new System.Drawing.Point(9, 240);
             this.chkSpectrumGlow.Name = "chkSpectrumGlow";
             this.chkSpectrumGlow.Size = new System.Drawing.Size(110, 17);
             this.chkSpectrumGlow.TabIndex = 97;
@@ -34620,7 +34620,7 @@ namespace Thetis
             // 
             this.chkAccurateFrameTiming.AutoSize = true;
             this.chkAccurateFrameTiming.Image = null;
-            this.chkAccurateFrameTiming.Location = new System.Drawing.Point(8, 189);
+            this.chkAccurateFrameTiming.Location = new System.Drawing.Point(8, 154);
             this.chkAccurateFrameTiming.Name = "chkAccurateFrameTiming";
             this.chkAccurateFrameTiming.Size = new System.Drawing.Size(128, 17);
             this.chkAccurateFrameTiming.TabIndex = 49;
@@ -34693,7 +34693,7 @@ namespace Thetis
             this.grpDisplayMultimeter.Controls.Add(this.lblDisplayMultiPeakHoldTime);
             this.grpDisplayMultimeter.Controls.Add(this.udDisplayMeterDelay);
             this.grpDisplayMultimeter.Controls.Add(this.lblDisplayMeterDelay);
-            this.grpDisplayMultimeter.Location = new System.Drawing.Point(6, 183);
+            this.grpDisplayMultimeter.Location = new System.Drawing.Point(6, 148);
             this.grpDisplayMultimeter.Name = "grpDisplayMultimeter";
             this.grpDisplayMultimeter.Size = new System.Drawing.Size(384, 142);
             this.grpDisplayMultimeter.TabIndex = 41;
@@ -35454,7 +35454,7 @@ namespace Thetis
             // btnRX1CopyLowHighWaterfall
             // 
             this.btnRX1CopyLowHighWaterfall.Image = null;
-            this.btnRX1CopyLowHighWaterfall.Location = new System.Drawing.Point(262, 199);
+            this.btnRX1CopyLowHighWaterfall.Location = new System.Drawing.Point(262, 164);
             this.btnRX1CopyLowHighWaterfall.Name = "btnRX1CopyLowHighWaterfall";
             this.btnRX1CopyLowHighWaterfall.Selectable = true;
             this.btnRX1CopyLowHighWaterfall.Size = new System.Drawing.Size(26, 23);
@@ -35534,7 +35534,7 @@ namespace Thetis
             // 
             this.labelTS91.AutoSize = true;
             this.labelTS91.Image = null;
-            this.labelTS91.Location = new System.Drawing.Point(38, 225);
+            this.labelTS91.Location = new System.Drawing.Point(38, 190);
             this.labelTS91.Name = "labelTS91";
             this.labelTS91.Size = new System.Drawing.Size(46, 13);
             this.labelTS91.TabIndex = 81;
@@ -35543,7 +35543,7 @@ namespace Thetis
             // tbRX1WaterfallOpacity
             // 
             this.tbRX1WaterfallOpacity.AutoSize = false;
-            this.tbRX1WaterfallOpacity.Location = new System.Drawing.Point(89, 225);
+            this.tbRX1WaterfallOpacity.Location = new System.Drawing.Point(89, 190);
             this.tbRX1WaterfallOpacity.Maximum = 100;
             this.tbRX1WaterfallOpacity.Name = "tbRX1WaterfallOpacity";
             this.tbRX1WaterfallOpacity.Size = new System.Drawing.Size(160, 18);
@@ -35603,7 +35603,7 @@ namespace Thetis
             // lblWaterfallLevels
             // 
             this.lblWaterfallLevels.AutoSize = true;
-            this.lblWaterfallLevels.Location = new System.Drawing.Point(8, 202);
+            this.lblWaterfallLevels.Location = new System.Drawing.Point(8, 167);
             this.lblWaterfallLevels.Name = "lblWaterfallLevels";
             this.lblWaterfallLevels.Size = new System.Drawing.Size(134, 13);
             this.lblWaterfallLevels.TabIndex = 80;
@@ -35613,7 +35613,7 @@ namespace Thetis
             // 
             // txtWaterFallBandLevel
             // 
-            this.txtWaterFallBandLevel.Location = new System.Drawing.Point(155, 199);
+            this.txtWaterFallBandLevel.Location = new System.Drawing.Point(155, 164);
             this.txtWaterFallBandLevel.Name = "txtWaterFallBandLevel";
             this.txtWaterFallBandLevel.ReadOnly = true;
             this.txtWaterFallBandLevel.Size = new System.Drawing.Size(94, 20);
@@ -35804,7 +35804,7 @@ namespace Thetis
             this.groupBoxTS21.Controls.Add(this.lblActivePeakHoldDropRX1);
             this.groupBoxTS21.Controls.Add(this.lblActivePeakHoldRX1);
             this.groupBoxTS21.Controls.Add(this.udActivePeakHoldDurationRX1);
-            this.groupBoxTS21.Location = new System.Drawing.Point(165, 336);
+            this.groupBoxTS21.Location = new System.Drawing.Point(165, 301);
             this.groupBoxTS21.Name = "groupBoxTS21";
             this.groupBoxTS21.Size = new System.Drawing.Size(153, 96);
             this.groupBoxTS21.TabIndex = 82;
@@ -35938,7 +35938,7 @@ namespace Thetis
             this.grpWaterfallAverage.Controls.Add(this.comboDispWFDetector);
             this.grpWaterfallAverage.Controls.Add(this.udDisplayAVTimeWF);
             this.grpWaterfallAverage.Controls.Add(this.labelTS374);
-            this.grpWaterfallAverage.Location = new System.Drawing.Point(165, 181);
+            this.grpWaterfallAverage.Location = new System.Drawing.Point(165, 146);
             this.grpWaterfallAverage.Name = "grpWaterfallAverage";
             this.grpWaterfallAverage.Size = new System.Drawing.Size(153, 150);
             this.grpWaterfallAverage.TabIndex = 80;
@@ -36318,7 +36318,7 @@ namespace Thetis
             this.grpDisplayAverage.Controls.Add(this.comboDispPanDetector);
             this.grpDisplayAverage.Controls.Add(this.udDisplayAVGTime);
             this.grpDisplayAverage.Controls.Add(this.lblDisplayAVGTime);
-            this.grpDisplayAverage.Location = new System.Drawing.Point(6, 181);
+            this.grpDisplayAverage.Location = new System.Drawing.Point(6, 146);
             this.grpDisplayAverage.Name = "grpDisplayAverage";
             this.grpDisplayAverage.Size = new System.Drawing.Size(153, 251);
             this.grpDisplayAverage.TabIndex = 38;
@@ -36331,7 +36331,7 @@ namespace Thetis
             this.chkDispNormalize.Checked = true;
             this.chkDispNormalize.CheckState = System.Windows.Forms.CheckState.Checked;
             this.chkDispNormalize.Image = null;
-            this.chkDispNormalize.Location = new System.Drawing.Point(6, 190);
+            this.chkDispNormalize.Location = new System.Drawing.Point(6, 155);
             this.chkDispNormalize.Name = "chkDispNormalize";
             this.chkDispNormalize.Size = new System.Drawing.Size(112, 17);
             this.chkDispNormalize.TabIndex = 64;
@@ -36343,7 +36343,7 @@ namespace Thetis
             // 
             this.chkShowRX1NoiseFloor.AutoSize = true;
             this.chkShowRX1NoiseFloor.Image = null;
-            this.chkShowRX1NoiseFloor.Location = new System.Drawing.Point(6, 213);
+            this.chkShowRX1NoiseFloor.Location = new System.Drawing.Point(6, 178);
             this.chkShowRX1NoiseFloor.Name = "chkShowRX1NoiseFloor";
             this.chkShowRX1NoiseFloor.Size = new System.Drawing.Size(109, 17);
             this.chkShowRX1NoiseFloor.TabIndex = 81;
@@ -36634,7 +36634,7 @@ namespace Thetis
             // btnRX2CopyLowHighWaterfall
             // 
             this.btnRX2CopyLowHighWaterfall.Image = null;
-            this.btnRX2CopyLowHighWaterfall.Location = new System.Drawing.Point(262, 199);
+            this.btnRX2CopyLowHighWaterfall.Location = new System.Drawing.Point(262, 164);
             this.btnRX2CopyLowHighWaterfall.Name = "btnRX2CopyLowHighWaterfall";
             this.btnRX2CopyLowHighWaterfall.Selectable = true;
             this.btnRX2CopyLowHighWaterfall.Size = new System.Drawing.Size(26, 23);
@@ -36714,7 +36714,7 @@ namespace Thetis
             // 
             this.labelTS92.AutoSize = true;
             this.labelTS92.Image = null;
-            this.labelTS92.Location = new System.Drawing.Point(38, 225);
+            this.labelTS92.Location = new System.Drawing.Point(38, 190);
             this.labelTS92.Name = "labelTS92";
             this.labelTS92.Size = new System.Drawing.Size(46, 13);
             this.labelTS92.TabIndex = 90;
@@ -36723,7 +36723,7 @@ namespace Thetis
             // tbRX2WaterfallOpacity
             // 
             this.tbRX2WaterfallOpacity.AutoSize = false;
-            this.tbRX2WaterfallOpacity.Location = new System.Drawing.Point(89, 225);
+            this.tbRX2WaterfallOpacity.Location = new System.Drawing.Point(89, 190);
             this.tbRX2WaterfallOpacity.Maximum = 100;
             this.tbRX2WaterfallOpacity.Name = "tbRX2WaterfallOpacity";
             this.tbRX2WaterfallOpacity.Size = new System.Drawing.Size(160, 18);
@@ -36783,7 +36783,7 @@ namespace Thetis
             // lblRX2WaterfallLevels
             // 
             this.lblRX2WaterfallLevels.AutoSize = true;
-            this.lblRX2WaterfallLevels.Location = new System.Drawing.Point(8, 202);
+            this.lblRX2WaterfallLevels.Location = new System.Drawing.Point(8, 167);
             this.lblRX2WaterfallLevels.Name = "lblRX2WaterfallLevels";
             this.lblRX2WaterfallLevels.Size = new System.Drawing.Size(134, 13);
             this.lblRX2WaterfallLevels.TabIndex = 80;
@@ -36793,7 +36793,7 @@ namespace Thetis
             // 
             // txtRX2WaterFallBandLevel
             // 
-            this.txtRX2WaterFallBandLevel.Location = new System.Drawing.Point(155, 199);
+            this.txtRX2WaterFallBandLevel.Location = new System.Drawing.Point(155, 164);
             this.txtRX2WaterFallBandLevel.Name = "txtRX2WaterFallBandLevel";
             this.txtRX2WaterFallBandLevel.ReadOnly = true;
             this.txtRX2WaterFallBandLevel.Size = new System.Drawing.Size(94, 20);
@@ -36982,7 +36982,7 @@ namespace Thetis
             this.groupBoxTS20.Controls.Add(this.lblActivePeakHoldDropRX2);
             this.groupBoxTS20.Controls.Add(this.lblActivePeakHoldRX2);
             this.groupBoxTS20.Controls.Add(this.udActivePeakHoldDurationRX2);
-            this.groupBoxTS20.Location = new System.Drawing.Point(165, 336);
+            this.groupBoxTS20.Location = new System.Drawing.Point(165, 301);
             this.groupBoxTS20.Name = "groupBoxTS20";
             this.groupBoxTS20.Size = new System.Drawing.Size(153, 96);
             this.groupBoxTS20.TabIndex = 83;
@@ -37117,7 +37117,7 @@ namespace Thetis
             this.grpRX2DisplayAveraging.Controls.Add(this.comboRX2DispWFDetector);
             this.grpRX2DisplayAveraging.Controls.Add(this.udRX2DisplayWFAVTime);
             this.grpRX2DisplayAveraging.Controls.Add(this.labelTS377);
-            this.grpRX2DisplayAveraging.Location = new System.Drawing.Point(165, 181);
+            this.grpRX2DisplayAveraging.Location = new System.Drawing.Point(165, 146);
             this.grpRX2DisplayAveraging.Name = "grpRX2DisplayAveraging";
             this.grpRX2DisplayAveraging.Size = new System.Drawing.Size(153, 150);
             this.grpRX2DisplayAveraging.TabIndex = 80;
@@ -37495,7 +37495,7 @@ namespace Thetis
             this.grpRX2DisplayAverage.Controls.Add(this.comboRX2DispPanDetector);
             this.grpRX2DisplayAverage.Controls.Add(this.udRX2DisplayAVGTime);
             this.grpRX2DisplayAverage.Controls.Add(this.labelTS143);
-            this.grpRX2DisplayAverage.Location = new System.Drawing.Point(6, 181);
+            this.grpRX2DisplayAverage.Location = new System.Drawing.Point(6, 146);
             this.grpRX2DisplayAverage.Name = "grpRX2DisplayAverage";
             this.grpRX2DisplayAverage.Size = new System.Drawing.Size(153, 251);
             this.grpRX2DisplayAverage.TabIndex = 47;
@@ -37508,7 +37508,7 @@ namespace Thetis
             this.chkDispRX2Normalize.Checked = true;
             this.chkDispRX2Normalize.CheckState = System.Windows.Forms.CheckState.Checked;
             this.chkDispRX2Normalize.Image = null;
-            this.chkDispRX2Normalize.Location = new System.Drawing.Point(6, 190);
+            this.chkDispRX2Normalize.Location = new System.Drawing.Point(6, 155);
             this.chkDispRX2Normalize.Name = "chkDispRX2Normalize";
             this.chkDispRX2Normalize.Size = new System.Drawing.Size(112, 17);
             this.chkDispRX2Normalize.TabIndex = 68;
@@ -37520,7 +37520,7 @@ namespace Thetis
             // 
             this.chkShowRX2NoiseFloor.AutoSize = true;
             this.chkShowRX2NoiseFloor.Image = null;
-            this.chkShowRX2NoiseFloor.Location = new System.Drawing.Point(6, 213);
+            this.chkShowRX2NoiseFloor.Location = new System.Drawing.Point(6, 178);
             this.chkShowRX2NoiseFloor.Name = "chkShowRX2NoiseFloor";
             this.chkShowRX2NoiseFloor.Size = new System.Drawing.Size(109, 17);
             this.chkShowRX2NoiseFloor.TabIndex = 82;
@@ -37936,7 +37936,7 @@ namespace Thetis
             this.groupBoxTS9.Controls.Add(this.comboTXDispWFDetector);
             this.groupBoxTS9.Controls.Add(this.udTXDisplayAVTime);
             this.groupBoxTS9.Controls.Add(this.labelTS388);
-            this.groupBoxTS9.Location = new System.Drawing.Point(165, 181);
+            this.groupBoxTS9.Location = new System.Drawing.Point(165, 146);
             this.groupBoxTS9.Name = "groupBoxTS9";
             this.groupBoxTS9.Size = new System.Drawing.Size(153, 150);
             this.groupBoxTS9.TabIndex = 84;
@@ -38181,7 +38181,7 @@ namespace Thetis
             this.groupBoxTS7.Controls.Add(this.comboTXDispPanDetector);
             this.groupBoxTS7.Controls.Add(this.udTXDisplayAVGTime);
             this.groupBoxTS7.Controls.Add(this.labelTS380);
-            this.groupBoxTS7.Location = new System.Drawing.Point(6, 181);
+            this.groupBoxTS7.Location = new System.Drawing.Point(6, 146);
             this.groupBoxTS7.Name = "groupBoxTS7";
             this.groupBoxTS7.Size = new System.Drawing.Size(153, 251);
             this.groupBoxTS7.TabIndex = 82;
@@ -38194,7 +38194,7 @@ namespace Thetis
             this.chkDispTXNormalize.Checked = true;
             this.chkDispTXNormalize.CheckState = System.Windows.Forms.CheckState.Checked;
             this.chkDispTXNormalize.Image = null;
-            this.chkDispTXNormalize.Location = new System.Drawing.Point(6, 190);
+            this.chkDispTXNormalize.Location = new System.Drawing.Point(6, 155);
             this.chkDispTXNormalize.Name = "chkDispTXNormalize";
             this.chkDispTXNormalize.Size = new System.Drawing.Size(112, 17);
             this.chkDispTXNormalize.TabIndex = 68;
@@ -38599,7 +38599,7 @@ namespace Thetis
             // lblWarningBufferType
             // 
             this.lblWarningBufferType.Image = null;
-            this.lblWarningBufferType.Location = new System.Drawing.Point(260, 392);
+            this.lblWarningBufferType.Location = new System.Drawing.Point(260, 357);
             this.lblWarningBufferType.Name = "lblWarningBufferType";
             this.lblWarningBufferType.Size = new System.Drawing.Size(115, 46);
             this.lblWarningBufferType.TabIndex = 55;
@@ -38608,7 +38608,7 @@ namespace Thetis
             // lblWarningFilterSize
             // 
             this.lblWarningFilterSize.Image = null;
-            this.lblWarningFilterSize.Location = new System.Drawing.Point(139, 392);
+            this.lblWarningFilterSize.Location = new System.Drawing.Point(139, 357);
             this.lblWarningFilterSize.Name = "lblWarningFilterSize";
             this.lblWarningFilterSize.Size = new System.Drawing.Size(115, 46);
             this.lblWarningFilterSize.TabIndex = 54;
@@ -38617,7 +38617,7 @@ namespace Thetis
             // lblWarningBufferSize
             // 
             this.lblWarningBufferSize.Image = null;
-            this.lblWarningBufferSize.Location = new System.Drawing.Point(13, 392);
+            this.lblWarningBufferSize.Location = new System.Drawing.Point(13, 357);
             this.lblWarningBufferSize.Name = "lblWarningBufferSize";
             this.lblWarningBufferSize.Size = new System.Drawing.Size(115, 46);
             this.lblWarningBufferSize.TabIndex = 53;
@@ -38626,7 +38626,7 @@ namespace Thetis
             // pbWarningBufferType
             // 
             this.pbWarningBufferType.Image = ((System.Drawing.Image)(resources.GetObject("pbWarningBufferType.Image")));
-            this.pbWarningBufferType.Location = new System.Drawing.Point(260, 369);
+            this.pbWarningBufferType.Location = new System.Drawing.Point(260, 334);
             this.pbWarningBufferType.Name = "pbWarningBufferType";
             this.pbWarningBufferType.Size = new System.Drawing.Size(20, 20);
             this.pbWarningBufferType.TabIndex = 52;
@@ -38635,7 +38635,7 @@ namespace Thetis
             // pbWarningFilterSize
             // 
             this.pbWarningFilterSize.Image = ((System.Drawing.Image)(resources.GetObject("pbWarningFilterSize.Image")));
-            this.pbWarningFilterSize.Location = new System.Drawing.Point(142, 369);
+            this.pbWarningFilterSize.Location = new System.Drawing.Point(142, 334);
             this.pbWarningFilterSize.Name = "pbWarningFilterSize";
             this.pbWarningFilterSize.Size = new System.Drawing.Size(20, 20);
             this.pbWarningFilterSize.TabIndex = 51;
@@ -38644,7 +38644,7 @@ namespace Thetis
             // pbWarningBufferSize
             // 
             this.pbWarningBufferSize.Image = ((System.Drawing.Image)(resources.GetObject("pbWarningBufferSize.Image")));
-            this.pbWarningBufferSize.Location = new System.Drawing.Point(16, 369);
+            this.pbWarningBufferSize.Location = new System.Drawing.Point(16, 334);
             this.pbWarningBufferSize.Name = "pbWarningBufferSize";
             this.pbWarningBufferSize.Size = new System.Drawing.Size(20, 20);
             this.pbWarningBufferSize.TabIndex = 50;
@@ -38748,7 +38748,7 @@ namespace Thetis
             this.grpDSPFiltTypeDig.Controls.Add(this.labelTS393);
             this.grpDSPFiltTypeDig.Controls.Add(this.comboDSPDigRXFiltType);
             this.grpDSPFiltTypeDig.Controls.Add(this.labelTS394);
-            this.grpDSPFiltTypeDig.Location = new System.Drawing.Point(8, 267);
+            this.grpDSPFiltTypeDig.Location = new System.Drawing.Point(8, 232);
             this.grpDSPFiltTypeDig.Name = "grpDSPFiltTypeDig";
             this.grpDSPFiltTypeDig.Size = new System.Drawing.Size(139, 72);
             this.grpDSPFiltTypeDig.TabIndex = 41;
@@ -38805,7 +38805,7 @@ namespace Thetis
             // 
             this.grpDSPFiltTypeCW.Controls.Add(this.labelTS395);
             this.grpDSPFiltTypeCW.Controls.Add(this.comboDSPCWRXFiltType);
-            this.grpDSPFiltTypeCW.Location = new System.Drawing.Point(8, 195);
+            this.grpDSPFiltTypeCW.Location = new System.Drawing.Point(8, 160);
             this.grpDSPFiltTypeCW.Name = "grpDSPFiltTypeCW";
             this.grpDSPFiltTypeCW.Size = new System.Drawing.Size(139, 72);
             this.grpDSPFiltTypeCW.TabIndex = 40;
@@ -38980,7 +38980,7 @@ namespace Thetis
             this.grpDSPFiltSizeDig.Controls.Add(this.labelTS400);
             this.grpDSPFiltSizeDig.Controls.Add(this.comboDSPDigRXFiltSize);
             this.grpDSPFiltSizeDig.Controls.Add(this.labelTS401);
-            this.grpDSPFiltSizeDig.Location = new System.Drawing.Point(8, 267);
+            this.grpDSPFiltSizeDig.Location = new System.Drawing.Point(8, 232);
             this.grpDSPFiltSizeDig.Name = "grpDSPFiltSizeDig";
             this.grpDSPFiltSizeDig.Size = new System.Drawing.Size(104, 72);
             this.grpDSPFiltSizeDig.TabIndex = 41;
@@ -39045,7 +39045,7 @@ namespace Thetis
             // 
             this.grpDSPFiltSizeCW.Controls.Add(this.labelTS402);
             this.grpDSPFiltSizeCW.Controls.Add(this.comboDSPCWRXFiltSize);
-            this.grpDSPFiltSizeCW.Location = new System.Drawing.Point(8, 195);
+            this.grpDSPFiltSizeCW.Location = new System.Drawing.Point(8, 160);
             this.grpDSPFiltSizeCW.Name = "grpDSPFiltSizeCW";
             this.grpDSPFiltSizeCW.Size = new System.Drawing.Size(104, 72);
             this.grpDSPFiltSizeCW.TabIndex = 40;
@@ -39232,7 +39232,7 @@ namespace Thetis
             this.grpDSPBufDig.Controls.Add(this.lblDSPDigBufferRX);
             this.grpDSPBufDig.Controls.Add(this.comboDSPDigRXBuf);
             this.grpDSPBufDig.Controls.Add(this.lblDSPDigBufferTX);
-            this.grpDSPBufDig.Location = new System.Drawing.Point(8, 267);
+            this.grpDSPBufDig.Location = new System.Drawing.Point(8, 232);
             this.grpDSPBufDig.Name = "grpDSPBufDig";
             this.grpDSPBufDig.Size = new System.Drawing.Size(104, 72);
             this.grpDSPBufDig.TabIndex = 41;
@@ -39297,7 +39297,7 @@ namespace Thetis
             // 
             this.grpDSPBufCW.Controls.Add(this.lblDSPCWBufferRX);
             this.grpDSPBufCW.Controls.Add(this.comboDSPCWRXBuf);
-            this.grpDSPBufCW.Location = new System.Drawing.Point(8, 195);
+            this.grpDSPBufCW.Location = new System.Drawing.Point(8, 160);
             this.grpDSPBufCW.Name = "grpDSPBufCW";
             this.grpDSPBufCW.Size = new System.Drawing.Size(104, 72);
             this.grpDSPBufCW.TabIndex = 40;
@@ -39474,7 +39474,7 @@ namespace Thetis
             // 
             this.grpCWEdgeLength.Controls.Add(this.udCWEdgeLength);
             this.grpCWEdgeLength.Controls.Add(this.lblCWEdgeLength);
-            this.grpCWEdgeLength.Location = new System.Drawing.Point(8, 256);
+            this.grpCWEdgeLength.Location = new System.Drawing.Point(8, 221);
             this.grpCWEdgeLength.Margin = new System.Windows.Forms.Padding(2);
             this.grpCWEdgeLength.Name = "grpCWEdgeLength";
             this.grpCWEdgeLength.Padding = new System.Windows.Forms.Padding(2);
@@ -39752,7 +39752,7 @@ namespace Thetis
             // 
             this.lblAutoModeSwitchCWms.AutoSize = true;
             this.lblAutoModeSwitchCWms.Image = null;
-            this.lblAutoModeSwitchCWms.Location = new System.Drawing.Point(160, 217);
+            this.lblAutoModeSwitchCWms.Location = new System.Drawing.Point(160, 182);
             this.lblAutoModeSwitchCWms.Name = "lblAutoModeSwitchCWms";
             this.lblAutoModeSwitchCWms.Size = new System.Drawing.Size(20, 13);
             this.lblAutoModeSwitchCWms.TabIndex = 50;
@@ -39762,7 +39762,7 @@ namespace Thetis
             // 
             this.chkCWDisableUI.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.chkCWDisableUI.Image = null;
-            this.chkCWDisableUI.Location = new System.Drawing.Point(16, 310);
+            this.chkCWDisableUI.Location = new System.Drawing.Point(16, 275);
             this.chkCWDisableUI.Name = "chkCWDisableUI";
             this.chkCWDisableUI.Size = new System.Drawing.Size(164, 21);
             this.chkCWDisableUI.TabIndex = 42;
@@ -39779,7 +39779,7 @@ namespace Thetis
             0,
             0,
             0});
-            this.nudAutoModeSwitchCWReturn.Location = new System.Drawing.Point(98, 213);
+            this.nudAutoModeSwitchCWReturn.Location = new System.Drawing.Point(98, 178);
             this.nudAutoModeSwitchCWReturn.Maximum = new decimal(new int[] {
             10000,
             0,
@@ -39806,7 +39806,7 @@ namespace Thetis
             // 
             this.chkAutoModeSwitchCWReturn.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.chkAutoModeSwitchCWReturn.Image = null;
-            this.chkAutoModeSwitchCWReturn.Location = new System.Drawing.Point(29, 214);
+            this.chkAutoModeSwitchCWReturn.Location = new System.Drawing.Point(29, 179);
             this.chkAutoModeSwitchCWReturn.Name = "chkAutoModeSwitchCWReturn";
             this.chkAutoModeSwitchCWReturn.Size = new System.Drawing.Size(63, 16);
             this.chkAutoModeSwitchCWReturn.TabIndex = 48;
@@ -39821,7 +39821,7 @@ namespace Thetis
             0,
             0,
             0});
-            this.udCWKeyerWeight.Location = new System.Drawing.Point(72, 263);
+            this.udCWKeyerWeight.Location = new System.Drawing.Point(72, 228);
             this.udCWKeyerWeight.Maximum = new decimal(new int[] {
             66,
             0,
@@ -39864,7 +39864,7 @@ namespace Thetis
             // 
             this.chkStrictCharSpacing.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.chkStrictCharSpacing.Image = null;
-            this.chkStrictCharSpacing.Location = new System.Drawing.Point(16, 236);
+            this.chkStrictCharSpacing.Location = new System.Drawing.Point(16, 201);
             this.chkStrictCharSpacing.Name = "chkStrictCharSpacing";
             this.chkStrictCharSpacing.Size = new System.Drawing.Size(121, 16);
             this.chkStrictCharSpacing.TabIndex = 46;
@@ -39901,7 +39901,7 @@ namespace Thetis
             // lblCWWeight
             // 
             this.lblCWWeight.Image = null;
-            this.lblCWWeight.Location = new System.Drawing.Point(13, 263);
+            this.lblCWWeight.Location = new System.Drawing.Point(13, 228);
             this.lblCWWeight.Name = "lblCWWeight";
             this.lblCWWeight.Size = new System.Drawing.Size(48, 16);
             this.lblCWWeight.TabIndex = 39;
@@ -39925,7 +39925,7 @@ namespace Thetis
             // 
             this.chkCWAutoSwitchMode.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.chkCWAutoSwitchMode.Image = null;
-            this.chkCWAutoSwitchMode.Location = new System.Drawing.Point(16, 192);
+            this.chkCWAutoSwitchMode.Location = new System.Drawing.Point(16, 157);
             this.chkCWAutoSwitchMode.Name = "chkCWAutoSwitchMode";
             this.chkCWAutoSwitchMode.Size = new System.Drawing.Size(122, 16);
             this.chkCWAutoSwitchMode.TabIndex = 41;
@@ -40460,7 +40460,7 @@ namespace Thetis
             this.chkRX2HangSpectrumLine.Checked = true;
             this.chkRX2HangSpectrumLine.CheckState = System.Windows.Forms.CheckState.Checked;
             this.chkRX2HangSpectrumLine.Image = null;
-            this.chkRX2HangSpectrumLine.Location = new System.Drawing.Point(165, 335);
+            this.chkRX2HangSpectrumLine.Location = new System.Drawing.Point(165, 300);
             this.chkRX2HangSpectrumLine.Name = "chkRX2HangSpectrumLine";
             this.chkRX2HangSpectrumLine.Size = new System.Drawing.Size(79, 16);
             this.chkRX2HangSpectrumLine.TabIndex = 129;
@@ -40473,7 +40473,7 @@ namespace Thetis
             this.chkAGCHangSpectrumLine.Checked = true;
             this.chkAGCHangSpectrumLine.CheckState = System.Windows.Forms.CheckState.Checked;
             this.chkAGCHangSpectrumLine.Image = null;
-            this.chkAGCHangSpectrumLine.Location = new System.Drawing.Point(165, 291);
+            this.chkAGCHangSpectrumLine.Location = new System.Drawing.Point(165, 256);
             this.chkAGCHangSpectrumLine.Name = "chkAGCHangSpectrumLine";
             this.chkAGCHangSpectrumLine.Size = new System.Drawing.Size(79, 16);
             this.chkAGCHangSpectrumLine.TabIndex = 125;
@@ -40486,7 +40486,7 @@ namespace Thetis
             this.chkDisplayRX2HangLine.Checked = true;
             this.chkDisplayRX2HangLine.CheckState = System.Windows.Forms.CheckState.Checked;
             this.chkDisplayRX2HangLine.Image = null;
-            this.chkDisplayRX2HangLine.Location = new System.Drawing.Point(11, 335);
+            this.chkDisplayRX2HangLine.Location = new System.Drawing.Point(11, 300);
             this.chkDisplayRX2HangLine.Name = "chkDisplayRX2HangLine";
             this.chkDisplayRX2HangLine.Size = new System.Drawing.Size(151, 18);
             this.chkDisplayRX2HangLine.TabIndex = 128;
@@ -40499,7 +40499,7 @@ namespace Thetis
             this.chkAGCDisplayHangLine.Checked = true;
             this.chkAGCDisplayHangLine.CheckState = System.Windows.Forms.CheckState.Checked;
             this.chkAGCDisplayHangLine.Image = null;
-            this.chkAGCDisplayHangLine.Location = new System.Drawing.Point(11, 291);
+            this.chkAGCDisplayHangLine.Location = new System.Drawing.Point(11, 256);
             this.chkAGCDisplayHangLine.Name = "chkAGCDisplayHangLine";
             this.chkAGCDisplayHangLine.Size = new System.Drawing.Size(152, 18);
             this.chkAGCDisplayHangLine.TabIndex = 124;
@@ -40512,7 +40512,7 @@ namespace Thetis
             this.chkRX2GainSpectrumLine.Checked = true;
             this.chkRX2GainSpectrumLine.CheckState = System.Windows.Forms.CheckState.Checked;
             this.chkRX2GainSpectrumLine.Image = null;
-            this.chkRX2GainSpectrumLine.Location = new System.Drawing.Point(165, 313);
+            this.chkRX2GainSpectrumLine.Location = new System.Drawing.Point(165, 278);
             this.chkRX2GainSpectrumLine.Name = "chkRX2GainSpectrumLine";
             this.chkRX2GainSpectrumLine.Size = new System.Drawing.Size(79, 16);
             this.chkRX2GainSpectrumLine.TabIndex = 127;
@@ -40525,7 +40525,7 @@ namespace Thetis
             this.chkSpectrumLine.Checked = true;
             this.chkSpectrumLine.CheckState = System.Windows.Forms.CheckState.Checked;
             this.chkSpectrumLine.Image = null;
-            this.chkSpectrumLine.Location = new System.Drawing.Point(165, 269);
+            this.chkSpectrumLine.Location = new System.Drawing.Point(165, 234);
             this.chkSpectrumLine.Name = "chkSpectrumLine";
             this.chkSpectrumLine.Size = new System.Drawing.Size(79, 16);
             this.chkSpectrumLine.TabIndex = 123;
@@ -40538,7 +40538,7 @@ namespace Thetis
             this.chkDisplayRX2GainLine.Checked = true;
             this.chkDisplayRX2GainLine.CheckState = System.Windows.Forms.CheckState.Checked;
             this.chkDisplayRX2GainLine.Image = null;
-            this.chkDisplayRX2GainLine.Location = new System.Drawing.Point(11, 313);
+            this.chkDisplayRX2GainLine.Location = new System.Drawing.Point(11, 278);
             this.chkDisplayRX2GainLine.Name = "chkDisplayRX2GainLine";
             this.chkDisplayRX2GainLine.Size = new System.Drawing.Size(151, 16);
             this.chkDisplayRX2GainLine.TabIndex = 126;
@@ -40551,7 +40551,7 @@ namespace Thetis
             this.chkShowAGC.Checked = true;
             this.chkShowAGC.CheckState = System.Windows.Forms.CheckState.Checked;
             this.chkShowAGC.Image = null;
-            this.chkShowAGC.Location = new System.Drawing.Point(11, 269);
+            this.chkShowAGC.Location = new System.Drawing.Point(11, 234);
             this.chkShowAGC.Name = "chkShowAGC";
             this.chkShowAGC.Size = new System.Drawing.Size(147, 16);
             this.chkShowAGC.TabIndex = 122;
@@ -40562,7 +40562,7 @@ namespace Thetis
             // labelTS138
             // 
             this.labelTS138.Image = null;
-            this.labelTS138.Location = new System.Drawing.Point(158, 230);
+            this.labelTS138.Location = new System.Drawing.Point(158, 195);
             this.labelTS138.Name = "labelTS138";
             this.labelTS138.Size = new System.Drawing.Size(36, 16);
             this.labelTS138.TabIndex = 121;
@@ -40593,7 +40593,7 @@ namespace Thetis
             // labelTS137
             // 
             this.labelTS137.Image = null;
-            this.labelTS137.Location = new System.Drawing.Point(158, 203);
+            this.labelTS137.Location = new System.Drawing.Point(158, 168);
             this.labelTS137.Name = "labelTS137";
             this.labelTS137.Size = new System.Drawing.Size(36, 16);
             this.labelTS137.TabIndex = 55;
@@ -40697,7 +40697,7 @@ namespace Thetis
             this.tbDSPAGCRX2HangThreshold.AutoSize = false;
             this.tbDSPAGCRX2HangThreshold.BackColor = System.Drawing.Color.Black;
             this.tbDSPAGCRX2HangThreshold.LargeChange = 1;
-            this.tbDSPAGCRX2HangThreshold.Location = new System.Drawing.Point(8, 230);
+            this.tbDSPAGCRX2HangThreshold.Location = new System.Drawing.Point(8, 195);
             this.tbDSPAGCRX2HangThreshold.Maximum = 100;
             this.tbDSPAGCRX2HangThreshold.Name = "tbDSPAGCRX2HangThreshold";
             this.tbDSPAGCRX2HangThreshold.Size = new System.Drawing.Size(144, 16);
@@ -40772,7 +40772,7 @@ namespace Thetis
             this.tbDSPAGCHangThreshold.AutoSize = false;
             this.tbDSPAGCHangThreshold.BackColor = System.Drawing.Color.Black;
             this.tbDSPAGCHangThreshold.LargeChange = 1;
-            this.tbDSPAGCHangThreshold.Location = new System.Drawing.Point(8, 203);
+            this.tbDSPAGCHangThreshold.Location = new System.Drawing.Point(8, 168);
             this.tbDSPAGCHangThreshold.Maximum = 100;
             this.tbDSPAGCHangThreshold.Name = "tbDSPAGCHangThreshold";
             this.tbDSPAGCHangThreshold.Size = new System.Drawing.Size(144, 16);
@@ -40784,7 +40784,7 @@ namespace Thetis
             // lblDSPAGCHangThreshold
             // 
             this.lblDSPAGCHangThreshold.Image = null;
-            this.lblDSPAGCHangThreshold.Location = new System.Drawing.Point(8, 186);
+            this.lblDSPAGCHangThreshold.Location = new System.Drawing.Point(8, 151);
             this.lblDSPAGCHangThreshold.Name = "lblDSPAGCHangThreshold";
             this.lblDSPAGCHangThreshold.Size = new System.Drawing.Size(97, 16);
             this.lblDSPAGCHangThreshold.TabIndex = 46;
@@ -40999,7 +40999,7 @@ namespace Thetis
             this.chkDSPTXMeterPeak.Checked = true;
             this.chkDSPTXMeterPeak.CheckState = System.Windows.Forms.CheckState.Checked;
             this.chkDSPTXMeterPeak.Image = null;
-            this.chkDSPTXMeterPeak.Location = new System.Drawing.Point(35, 377);
+            this.chkDSPTXMeterPeak.Location = new System.Drawing.Point(35, 342);
             this.chkDSPTXMeterPeak.Name = "chkDSPTXMeterPeak";
             this.chkDSPTXMeterPeak.Size = new System.Drawing.Size(198, 48);
             this.chkDSPTXMeterPeak.TabIndex = 38;
@@ -41744,7 +41744,7 @@ namespace Thetis
             this.grpFMTX.Controls.Add(this.udFMHighCutTX);
             this.grpFMTX.Controls.Add(this.udFMLowCutTX);
             this.grpFMTX.Controls.Add(this.chkEmphPos);
-            this.grpFMTX.Location = new System.Drawing.Point(8, 224);
+            this.grpFMTX.Location = new System.Drawing.Point(8, 189);
             this.grpFMTX.Name = "grpFMTX";
             this.grpFMTX.Size = new System.Drawing.Size(429, 101);
             this.grpFMTX.TabIndex = 0;
@@ -41900,7 +41900,7 @@ namespace Thetis
             this.grpDSPAudRX2Dolly.Controls.Add(this.udDSPRX2DollyF1);
             this.grpDSPAudRX2Dolly.Controls.Add(this.udDSPRX2DollyF0);
             this.grpDSPAudRX2Dolly.Controls.Add(this.chkDSPRX2DollyEnable);
-            this.grpDSPAudRX2Dolly.Location = new System.Drawing.Point(256, 395);
+            this.grpDSPAudRX2Dolly.Location = new System.Drawing.Point(256, 360);
             this.grpDSPAudRX2Dolly.Name = "grpDSPAudRX2Dolly";
             this.grpDSPAudRX2Dolly.Size = new System.Drawing.Size(321, 45);
             this.grpDSPAudRX2Dolly.TabIndex = 49;
@@ -42007,7 +42007,7 @@ namespace Thetis
             this.grpDSPAudRX1SubDolly.Controls.Add(this.udDSPRX1SubDollyF1);
             this.grpDSPAudRX1SubDolly.Controls.Add(this.udDSPRX1SubDollyF0);
             this.grpDSPAudRX1SubDolly.Controls.Add(this.chkDSPRX1SubDollyEnable);
-            this.grpDSPAudRX1SubDolly.Location = new System.Drawing.Point(256, 339);
+            this.grpDSPAudRX1SubDolly.Location = new System.Drawing.Point(256, 304);
             this.grpDSPAudRX1SubDolly.Name = "grpDSPAudRX1SubDolly";
             this.grpDSPAudRX1SubDolly.Size = new System.Drawing.Size(321, 45);
             this.grpDSPAudRX1SubDolly.TabIndex = 48;
@@ -42114,7 +42114,7 @@ namespace Thetis
             this.grpDSPAudRX1Dolly.Controls.Add(this.udDSPRX1DollyF1);
             this.grpDSPAudRX1Dolly.Controls.Add(this.udDSPRX1DollyF0);
             this.grpDSPAudRX1Dolly.Controls.Add(this.chkDSPRX1DollyEnable);
-            this.grpDSPAudRX1Dolly.Location = new System.Drawing.Point(256, 291);
+            this.grpDSPAudRX1Dolly.Location = new System.Drawing.Point(256, 256);
             this.grpDSPAudRX1Dolly.Name = "grpDSPAudRX1Dolly";
             this.grpDSPAudRX1Dolly.Size = new System.Drawing.Size(321, 45);
             this.grpDSPAudRX1Dolly.TabIndex = 3;
@@ -42283,7 +42283,7 @@ namespace Thetis
             this.grpDSPAudRX2APF.Controls.Add(this.labelRX2APFTune);
             this.grpDSPAudRX2APF.Controls.Add(this.labelRX2APFGain);
             this.grpDSPAudRX2APF.Controls.Add(this.chkDSPRX2APFEnable);
-            this.grpDSPAudRX2APF.Location = new System.Drawing.Point(6, 311);
+            this.grpDSPAudRX2APF.Location = new System.Drawing.Point(6, 276);
             this.grpDSPAudRX2APF.Name = "grpDSPAudRX2APF";
             this.grpDSPAudRX2APF.Size = new System.Drawing.Size(244, 129);
             this.grpDSPAudRX2APF.TabIndex = 46;
@@ -42976,7 +42976,7 @@ namespace Thetis
             // 
             this.labelTS327.AutoSize = true;
             this.labelTS327.Image = null;
-            this.labelTS327.Location = new System.Drawing.Point(15, 315);
+            this.labelTS327.Location = new System.Drawing.Point(15, 280);
             this.labelTS327.Name = "labelTS327";
             this.labelTS327.Size = new System.Drawing.Size(87, 13);
             this.labelTS327.TabIndex = 9;
@@ -42990,7 +42990,7 @@ namespace Thetis
             0,
             0,
             131072});
-            this.udDSPEERpdelay.Location = new System.Drawing.Point(114, 313);
+            this.udDSPEERpdelay.Location = new System.Drawing.Point(114, 278);
             this.udDSPEERpdelay.Maximum = new decimal(new int[] {
             1000,
             0,
@@ -43032,7 +43032,7 @@ namespace Thetis
             // 
             this.labelTS320.AutoSize = true;
             this.labelTS320.Image = null;
-            this.labelTS320.Location = new System.Drawing.Point(15, 233);
+            this.labelTS320.Location = new System.Drawing.Point(15, 198);
             this.labelTS320.Name = "labelTS320";
             this.labelTS320.Size = new System.Drawing.Size(76, 13);
             this.labelTS320.TabIndex = 6;
@@ -43046,7 +43046,7 @@ namespace Thetis
             0,
             0,
             131072});
-            this.udDSPEERmdelay.Location = new System.Drawing.Point(114, 231);
+            this.udDSPEERmdelay.Location = new System.Drawing.Point(114, 196);
             this.udDSPEERmdelay.Maximum = new decimal(new int[] {
             1000,
             0,
@@ -43073,7 +43073,7 @@ namespace Thetis
             // 
             this.labelTS319.AutoSize = true;
             this.labelTS319.Image = null;
-            this.labelTS319.Location = new System.Drawing.Point(15, 274);
+            this.labelTS319.Location = new System.Drawing.Point(15, 239);
             this.labelTS319.Name = "labelTS319";
             this.labelTS319.Size = new System.Drawing.Size(62, 13);
             this.labelTS319.TabIndex = 4;
@@ -43087,7 +43087,7 @@ namespace Thetis
             0,
             0,
             196608});
-            this.udDSPEERpgain.Location = new System.Drawing.Point(114, 272);
+            this.udDSPEERpgain.Location = new System.Drawing.Point(114, 237);
             this.udDSPEERpgain.Maximum = new decimal(new int[] {
             1,
             0,
@@ -43114,7 +43114,7 @@ namespace Thetis
             // 
             this.labelTS318.AutoSize = true;
             this.labelTS318.Image = null;
-            this.labelTS318.Location = new System.Drawing.Point(15, 193);
+            this.labelTS318.Location = new System.Drawing.Point(15, 158);
             this.labelTS318.Name = "labelTS318";
             this.labelTS318.Size = new System.Drawing.Size(51, 13);
             this.labelTS318.TabIndex = 2;
@@ -43128,7 +43128,7 @@ namespace Thetis
             0,
             0,
             196608});
-            this.udDSPEERmgain.Location = new System.Drawing.Point(114, 191);
+            this.udDSPEERmgain.Location = new System.Drawing.Point(114, 156);
             this.udDSPEERmgain.Maximum = new decimal(new int[] {
             1,
             0,
@@ -43933,7 +43933,7 @@ namespace Thetis
             // 
             this.chkNR2PostProc_enable_rx2.AutoSize = true;
             this.chkNR2PostProc_enable_rx2.Image = null;
-            this.chkNR2PostProc_enable_rx2.Location = new System.Drawing.Point(6, 318);
+            this.chkNR2PostProc_enable_rx2.Location = new System.Drawing.Point(6, 283);
             this.chkNR2PostProc_enable_rx2.Name = "chkNR2PostProc_enable_rx2";
             this.chkNR2PostProc_enable_rx2.Size = new System.Drawing.Size(100, 17);
             this.chkNR2PostProc_enable_rx2.TabIndex = 30;
@@ -43946,7 +43946,7 @@ namespace Thetis
             // 
             this.labelTS478.AutoSize = true;
             this.labelTS478.Image = null;
-            this.labelTS478.Location = new System.Drawing.Point(6, 362);
+            this.labelTS478.Location = new System.Drawing.Point(6, 327);
             this.labelTS478.Name = "labelTS478";
             this.labelTS478.Size = new System.Drawing.Size(40, 13);
             this.labelTS478.TabIndex = 29;
@@ -43956,7 +43956,7 @@ namespace Thetis
             // 
             this.labelTS479.AutoSize = true;
             this.labelTS479.Image = null;
-            this.labelTS479.Location = new System.Drawing.Point(6, 338);
+            this.labelTS479.Location = new System.Drawing.Point(6, 303);
             this.labelTS479.Name = "labelTS479";
             this.labelTS479.Size = new System.Drawing.Size(36, 13);
             this.labelTS479.TabIndex = 28;
@@ -43970,7 +43970,7 @@ namespace Thetis
             0,
             0,
             65536});
-            this.nudNR2PostProc_factor_rx2.Location = new System.Drawing.Point(54, 360);
+            this.nudNR2PostProc_factor_rx2.Location = new System.Drawing.Point(54, 325);
             this.nudNR2PostProc_factor_rx2.Margin = new System.Windows.Forms.Padding(2);
             this.nudNR2PostProc_factor_rx2.Maximum = new decimal(new int[] {
             100,
@@ -44003,7 +44003,7 @@ namespace Thetis
             0,
             0,
             65536});
-            this.nudNR2PostProc_level_rx2.Location = new System.Drawing.Point(54, 336);
+            this.nudNR2PostProc_level_rx2.Location = new System.Drawing.Point(54, 301);
             this.nudNR2PostProc_level_rx2.Margin = new System.Windows.Forms.Padding(2);
             this.nudNR2PostProc_level_rx2.Maximum = new decimal(new int[] {
             100,
@@ -44031,7 +44031,7 @@ namespace Thetis
             // 
             this.labelTS480.AutoSize = true;
             this.labelTS480.Image = null;
-            this.labelTS480.Location = new System.Drawing.Point(6, 410);
+            this.labelTS480.Location = new System.Drawing.Point(6, 375);
             this.labelTS480.Name = "labelTS480";
             this.labelTS480.Size = new System.Drawing.Size(38, 13);
             this.labelTS480.TabIndex = 25;
@@ -44041,7 +44041,7 @@ namespace Thetis
             // 
             this.labelTS481.AutoSize = true;
             this.labelTS481.Image = null;
-            this.labelTS481.Location = new System.Drawing.Point(6, 386);
+            this.labelTS481.Location = new System.Drawing.Point(6, 351);
             this.labelTS481.Name = "labelTS481";
             this.labelTS481.Size = new System.Drawing.Size(33, 13);
             this.labelTS481.TabIndex = 24;
@@ -44054,7 +44054,7 @@ namespace Thetis
             0,
             0,
             0});
-            this.nudNR2PostProc_taper_rx2.Location = new System.Drawing.Point(54, 408);
+            this.nudNR2PostProc_taper_rx2.Location = new System.Drawing.Point(54, 373);
             this.nudNR2PostProc_taper_rx2.Margin = new System.Windows.Forms.Padding(2);
             this.nudNR2PostProc_taper_rx2.Maximum = new decimal(new int[] {
             100,
@@ -44086,7 +44086,7 @@ namespace Thetis
             0,
             0,
             65536});
-            this.nudNR2PostProc_rate_rx2.Location = new System.Drawing.Point(54, 384);
+            this.nudNR2PostProc_rate_rx2.Location = new System.Drawing.Point(54, 349);
             this.nudNR2PostProc_rate_rx2.Margin = new System.Windows.Forms.Padding(2);
             this.nudNR2PostProc_rate_rx2.Maximum = new decimal(new int[] {
             1000,
@@ -44115,7 +44115,7 @@ namespace Thetis
             this.grpDSPNR2NPEMethodRX2.Controls.Add(this.radDSPNR2NSTATRX2);
             this.grpDSPNR2NPEMethodRX2.Controls.Add(this.radDSPNR2MMSERX2);
             this.grpDSPNR2NPEMethodRX2.Controls.Add(this.radDSPNR2OSMSRX2);
-            this.grpDSPNR2NPEMethodRX2.Location = new System.Drawing.Point(6, 212);
+            this.grpDSPNR2NPEMethodRX2.Location = new System.Drawing.Point(6, 177);
             this.grpDSPNR2NPEMethodRX2.Name = "grpDSPNR2NPEMethodRX2";
             this.grpDSPNR2NPEMethodRX2.Size = new System.Drawing.Size(100, 81);
             this.grpDSPNR2NPEMethodRX2.TabIndex = 2;
@@ -44171,7 +44171,7 @@ namespace Thetis
             this.chkDSPNR2AERX2.Checked = true;
             this.chkDSPNR2AERX2.CheckState = System.Windows.Forms.CheckState.Checked;
             this.chkDSPNR2AERX2.Image = null;
-            this.chkDSPNR2AERX2.Location = new System.Drawing.Point(6, 299);
+            this.chkDSPNR2AERX2.Location = new System.Drawing.Point(6, 264);
             this.chkDSPNR2AERX2.Name = "chkDSPNR2AERX2";
             this.chkDSPNR2AERX2.Size = new System.Drawing.Size(65, 17);
             this.chkDSPNR2AERX2.TabIndex = 1;
@@ -44341,7 +44341,7 @@ namespace Thetis
             // 
             this.groupBoxTS5.Controls.Add(this.radANF2PreAGC);
             this.groupBoxTS5.Controls.Add(this.radANFPostAGC2);
-            this.groupBoxTS5.Location = new System.Drawing.Point(126, 314);
+            this.groupBoxTS5.Location = new System.Drawing.Point(126, 279);
             this.groupBoxTS5.Name = "groupBoxTS5";
             this.groupBoxTS5.Size = new System.Drawing.Size(104, 90);
             this.groupBoxTS5.TabIndex = 42;
@@ -44400,7 +44400,7 @@ namespace Thetis
             // 
             this.chkNR2PostProc_enable_rx1.AutoSize = true;
             this.chkNR2PostProc_enable_rx1.Image = null;
-            this.chkNR2PostProc_enable_rx1.Location = new System.Drawing.Point(6, 318);
+            this.chkNR2PostProc_enable_rx1.Location = new System.Drawing.Point(6, 283);
             this.chkNR2PostProc_enable_rx1.Name = "chkNR2PostProc_enable_rx1";
             this.chkNR2PostProc_enable_rx1.Size = new System.Drawing.Size(100, 17);
             this.chkNR2PostProc_enable_rx1.TabIndex = 21;
@@ -44413,7 +44413,7 @@ namespace Thetis
             // 
             this.labelTS476.AutoSize = true;
             this.labelTS476.Image = null;
-            this.labelTS476.Location = new System.Drawing.Point(6, 362);
+            this.labelTS476.Location = new System.Drawing.Point(6, 327);
             this.labelTS476.Name = "labelTS476";
             this.labelTS476.Size = new System.Drawing.Size(40, 13);
             this.labelTS476.TabIndex = 20;
@@ -44423,7 +44423,7 @@ namespace Thetis
             // 
             this.labelTS477.AutoSize = true;
             this.labelTS477.Image = null;
-            this.labelTS477.Location = new System.Drawing.Point(6, 338);
+            this.labelTS477.Location = new System.Drawing.Point(6, 303);
             this.labelTS477.Name = "labelTS477";
             this.labelTS477.Size = new System.Drawing.Size(36, 13);
             this.labelTS477.TabIndex = 19;
@@ -44437,7 +44437,7 @@ namespace Thetis
             0,
             0,
             65536});
-            this.nudNR2PostProc_factor_rx1.Location = new System.Drawing.Point(54, 360);
+            this.nudNR2PostProc_factor_rx1.Location = new System.Drawing.Point(54, 325);
             this.nudNR2PostProc_factor_rx1.Margin = new System.Windows.Forms.Padding(2);
             this.nudNR2PostProc_factor_rx1.Maximum = new decimal(new int[] {
             100,
@@ -44470,7 +44470,7 @@ namespace Thetis
             0,
             0,
             65536});
-            this.nudNR2PostProc_level_rx1.Location = new System.Drawing.Point(54, 336);
+            this.nudNR2PostProc_level_rx1.Location = new System.Drawing.Point(54, 301);
             this.nudNR2PostProc_level_rx1.Margin = new System.Windows.Forms.Padding(2);
             this.nudNR2PostProc_level_rx1.Maximum = new decimal(new int[] {
             100,
@@ -44498,7 +44498,7 @@ namespace Thetis
             // 
             this.labelTS474.AutoSize = true;
             this.labelTS474.Image = null;
-            this.labelTS474.Location = new System.Drawing.Point(6, 410);
+            this.labelTS474.Location = new System.Drawing.Point(6, 375);
             this.labelTS474.Name = "labelTS474";
             this.labelTS474.Size = new System.Drawing.Size(38, 13);
             this.labelTS474.TabIndex = 16;
@@ -44508,7 +44508,7 @@ namespace Thetis
             // 
             this.labelTS475.AutoSize = true;
             this.labelTS475.Image = null;
-            this.labelTS475.Location = new System.Drawing.Point(6, 386);
+            this.labelTS475.Location = new System.Drawing.Point(6, 351);
             this.labelTS475.Name = "labelTS475";
             this.labelTS475.Size = new System.Drawing.Size(33, 13);
             this.labelTS475.TabIndex = 15;
@@ -44521,7 +44521,7 @@ namespace Thetis
             0,
             0,
             0});
-            this.nudNR2PostProc_taper_rx1.Location = new System.Drawing.Point(54, 408);
+            this.nudNR2PostProc_taper_rx1.Location = new System.Drawing.Point(54, 373);
             this.nudNR2PostProc_taper_rx1.Margin = new System.Windows.Forms.Padding(2);
             this.nudNR2PostProc_taper_rx1.Maximum = new decimal(new int[] {
             100,
@@ -44553,7 +44553,7 @@ namespace Thetis
             0,
             0,
             65536});
-            this.nudNR2PostProc_rate_rx1.Location = new System.Drawing.Point(54, 384);
+            this.nudNR2PostProc_rate_rx1.Location = new System.Drawing.Point(54, 349);
             this.nudNR2PostProc_rate_rx1.Margin = new System.Windows.Forms.Padding(2);
             this.nudNR2PostProc_rate_rx1.Maximum = new decimal(new int[] {
             1000,
@@ -44582,7 +44582,7 @@ namespace Thetis
             this.grpDSPNR2NPEMethod.Controls.Add(this.radDSPNR2NSTAT);
             this.grpDSPNR2NPEMethod.Controls.Add(this.radDSPNR2MMSE);
             this.grpDSPNR2NPEMethod.Controls.Add(this.radDSPNR2OSMS);
-            this.grpDSPNR2NPEMethod.Location = new System.Drawing.Point(6, 212);
+            this.grpDSPNR2NPEMethod.Location = new System.Drawing.Point(6, 177);
             this.grpDSPNR2NPEMethod.Name = "grpDSPNR2NPEMethod";
             this.grpDSPNR2NPEMethod.Size = new System.Drawing.Size(99, 81);
             this.grpDSPNR2NPEMethod.TabIndex = 2;
@@ -44638,7 +44638,7 @@ namespace Thetis
             this.chkDSPNR2AE.Checked = true;
             this.chkDSPNR2AE.CheckState = System.Windows.Forms.CheckState.Checked;
             this.chkDSPNR2AE.Image = null;
-            this.chkDSPNR2AE.Location = new System.Drawing.Point(6, 299);
+            this.chkDSPNR2AE.Location = new System.Drawing.Point(6, 264);
             this.chkDSPNR2AE.Name = "chkDSPNR2AE";
             this.chkDSPNR2AE.Size = new System.Drawing.Size(65, 17);
             this.chkDSPNR2AE.TabIndex = 1;
@@ -44985,7 +44985,7 @@ namespace Thetis
             // 
             this.groupBoxTS4.Controls.Add(this.radANFPreAGC);
             this.groupBoxTS4.Controls.Add(this.radANFPostAGC);
-            this.groupBoxTS4.Location = new System.Drawing.Point(8, 314);
+            this.groupBoxTS4.Location = new System.Drawing.Point(8, 279);
             this.groupBoxTS4.Name = "groupBoxTS4";
             this.groupBoxTS4.Size = new System.Drawing.Size(102, 90);
             this.groupBoxTS4.TabIndex = 41;
@@ -45583,7 +45583,7 @@ namespace Thetis
             // 
             this.chkVisualNotch.AutoSize = true;
             this.chkVisualNotch.Image = null;
-            this.chkVisualNotch.Location = new System.Drawing.Point(9, 206);
+            this.chkVisualNotch.Location = new System.Drawing.Point(9, 171);
             this.chkVisualNotch.Name = "chkVisualNotch";
             this.chkVisualNotch.Size = new System.Drawing.Size(444, 17);
             this.chkVisualNotch.TabIndex = 16;
@@ -45612,7 +45612,7 @@ namespace Thetis
             this.chkMNFAutoIncrease.Checked = true;
             this.chkMNFAutoIncrease.CheckState = System.Windows.Forms.CheckState.Checked;
             this.chkMNFAutoIncrease.Image = null;
-            this.chkMNFAutoIncrease.Location = new System.Drawing.Point(9, 183);
+            this.chkMNFAutoIncrease.Location = new System.Drawing.Point(9, 148);
             this.chkMNFAutoIncrease.Name = "chkMNFAutoIncrease";
             this.chkMNFAutoIncrease.Size = new System.Drawing.Size(322, 17);
             this.chkMNFAutoIncrease.TabIndex = 13;
@@ -45952,7 +45952,7 @@ namespace Thetis
             // 
             this.labelTS326.AutoSize = true;
             this.labelTS326.Image = null;
-            this.labelTS326.Location = new System.Drawing.Point(6, 196);
+            this.labelTS326.Location = new System.Drawing.Point(6, 161);
             this.labelTS326.Name = "labelTS326";
             this.labelTS326.Size = new System.Drawing.Size(63, 13);
             this.labelTS326.TabIndex = 18;
@@ -45968,7 +45968,7 @@ namespace Thetis
             "Mean-Hold",
             "Hold & Sample",
             "Linear Interpolate"});
-            this.comboDSPNOBmode.Location = new System.Drawing.Point(9, 215);
+            this.comboDSPNOBmode.Location = new System.Drawing.Point(9, 180);
             this.comboDSPNOBmode.Name = "comboDSPNOBmode";
             this.comboDSPNOBmode.Size = new System.Drawing.Size(95, 21);
             this.comboDSPNOBmode.TabIndex = 17;
@@ -46167,7 +46167,7 @@ namespace Thetis
             this.grpAntiVOX.Controls.Add(this.udAntiVoxGain);
             this.grpAntiVOX.Controls.Add(this.lblAntiVoxGain);
             this.grpAntiVOX.Controls.Add(this.chkAntiVoxEnable);
-            this.grpAntiVOX.Location = new System.Drawing.Point(8, 211);
+            this.grpAntiVOX.Location = new System.Drawing.Point(8, 176);
             this.grpAntiVOX.Name = "grpAntiVOX";
             this.grpAntiVOX.Size = new System.Drawing.Size(152, 129);
             this.grpAntiVOX.TabIndex = 3;
@@ -47449,7 +47449,7 @@ namespace Thetis
             // chkRadaeBypassAll
             // 
             this.chkRadaeBypassAll.AutoSize = true;
-            this.chkRadaeBypassAll.Location = new System.Drawing.Point(10, 127);
+            this.chkRadaeBypassAll.Location = new System.Drawing.Point(10, 122);
             this.chkRadaeBypassAll.Name = "chkRadaeBypassAll";
             this.chkRadaeBypassAll.TabIndex = 4;
             this.chkRadaeBypassAll.Text = "Bypass ALL (xradae_tx returns at top)";
@@ -48162,7 +48162,7 @@ namespace Thetis
             this.lblCFCFreq.AutoSize = true;
             this.lblCFCFreq.Font = new System.Drawing.Font("Microsoft Sans Serif", 7.5F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblCFCFreq.Image = null;
-            this.lblCFCFreq.Location = new System.Drawing.Point(69, 186);
+            this.lblCFCFreq.Location = new System.Drawing.Point(69, 151);
             this.lblCFCFreq.Name = "lblCFCFreq";
             this.lblCFCFreq.Size = new System.Drawing.Size(35, 13);
             this.lblCFCFreq.TabIndex = 148;
@@ -48240,7 +48240,7 @@ namespace Thetis
             0,
             0,
             0});
-            this.udCFC0.Location = new System.Drawing.Point(109, 193);
+            this.udCFC0.Location = new System.Drawing.Point(109, 158);
             this.udCFC0.Maximum = new decimal(new int[] {
             10000,
             0,
@@ -48356,7 +48356,7 @@ namespace Thetis
             0,
             0,
             0});
-            this.udCFC2.Location = new System.Drawing.Point(169, 193);
+            this.udCFC2.Location = new System.Drawing.Point(169, 158);
             this.udCFC2.Maximum = new decimal(new int[] {
             10000,
             0,
@@ -48385,7 +48385,7 @@ namespace Thetis
             0,
             0,
             0});
-            this.udCFC6.Location = new System.Drawing.Point(289, 193);
+            this.udCFC6.Location = new System.Drawing.Point(289, 158);
             this.udCFC6.Maximum = new decimal(new int[] {
             10000,
             0,
@@ -48472,7 +48472,7 @@ namespace Thetis
             0,
             0,
             0});
-            this.udCFC4.Location = new System.Drawing.Point(229, 193);
+            this.udCFC4.Location = new System.Drawing.Point(229, 158);
             this.udCFC4.Maximum = new decimal(new int[] {
             10000,
             0,
@@ -48677,7 +48677,7 @@ namespace Thetis
             // 
             this.chkPulsedTune.AutoSize = true;
             this.chkPulsedTune.Image = null;
-            this.chkPulsedTune.Location = new System.Drawing.Point(290, 363);
+            this.chkPulsedTune.Location = new System.Drawing.Point(290, 328);
             this.chkPulsedTune.Name = "chkPulsedTune";
             this.chkPulsedTune.Size = new System.Drawing.Size(15, 14);
             this.chkPulsedTune.TabIndex = 0;
@@ -48698,7 +48698,7 @@ namespace Thetis
             this.grpPulsedTune.Controls.Add(this.labelTS430);
             this.grpPulsedTune.Controls.Add(this.nudPulsedTune_percent);
             this.grpPulsedTune.Enabled = false;
-            this.grpPulsedTune.Location = new System.Drawing.Point(281, 363);
+            this.grpPulsedTune.Location = new System.Drawing.Point(281, 328);
             this.grpPulsedTune.Name = "grpPulsedTune";
             this.grpPulsedTune.Size = new System.Drawing.Size(335, 100);
             this.grpPulsedTune.TabIndex = 78;
@@ -48868,7 +48868,7 @@ namespace Thetis
             // chkRecoverPAProfileFromTXProfile
             // 
             this.chkRecoverPAProfileFromTXProfile.Image = null;
-            this.chkRecoverPAProfileFromTXProfile.Location = new System.Drawing.Point(23, 351);
+            this.chkRecoverPAProfileFromTXProfile.Location = new System.Drawing.Point(23, 316);
             this.chkRecoverPAProfileFromTXProfile.Name = "chkRecoverPAProfileFromTXProfile";
             this.chkRecoverPAProfileFromTXProfile.Size = new System.Drawing.Size(210, 18);
             this.chkRecoverPAProfileFromTXProfile.TabIndex = 77;
@@ -48880,7 +48880,7 @@ namespace Thetis
             // 
             this.chkHighlightTXProfileSaveItems.AutoSize = true;
             this.chkHighlightTXProfileSaveItems.Image = null;
-            this.chkHighlightTXProfileSaveItems.Location = new System.Drawing.Point(23, 441);
+            this.chkHighlightTXProfileSaveItems.Location = new System.Drawing.Point(23, 406);
             this.chkHighlightTXProfileSaveItems.Name = "chkHighlightTXProfileSaveItems";
             this.chkHighlightTXProfileSaveItems.Size = new System.Drawing.Size(172, 17);
             this.chkHighlightTXProfileSaveItems.TabIndex = 76;
@@ -48894,7 +48894,7 @@ namespace Thetis
             // chkRestoreVAC2DeviceDetailsFromTXProfile
             // 
             this.chkRestoreVAC2DeviceDetailsFromTXProfile.Image = null;
-            this.chkRestoreVAC2DeviceDetailsFromTXProfile.Location = new System.Drawing.Point(23, 319);
+            this.chkRestoreVAC2DeviceDetailsFromTXProfile.Location = new System.Drawing.Point(23, 284);
             this.chkRestoreVAC2DeviceDetailsFromTXProfile.Name = "chkRestoreVAC2DeviceDetailsFromTXProfile";
             this.chkRestoreVAC2DeviceDetailsFromTXProfile.Size = new System.Drawing.Size(262, 18);
             this.chkRestoreVAC2DeviceDetailsFromTXProfile.TabIndex = 75;
@@ -48904,7 +48904,7 @@ namespace Thetis
             // chkRestoreVAC1DeviceDetailsFromTXProfile
             // 
             this.chkRestoreVAC1DeviceDetailsFromTXProfile.Image = null;
-            this.chkRestoreVAC1DeviceDetailsFromTXProfile.Location = new System.Drawing.Point(23, 295);
+            this.chkRestoreVAC1DeviceDetailsFromTXProfile.Location = new System.Drawing.Point(23, 260);
             this.chkRestoreVAC1DeviceDetailsFromTXProfile.Name = "chkRestoreVAC1DeviceDetailsFromTXProfile";
             this.chkRestoreVAC1DeviceDetailsFromTXProfile.Size = new System.Drawing.Size(262, 18);
             this.chkRestoreVAC1DeviceDetailsFromTXProfile.TabIndex = 74;
@@ -48996,7 +48996,7 @@ namespace Thetis
             // chkSaveTXProfileOnExit
             // 
             this.chkSaveTXProfileOnExit.Image = null;
-            this.chkSaveTXProfileOnExit.Location = new System.Drawing.Point(23, 384);
+            this.chkSaveTXProfileOnExit.Location = new System.Drawing.Point(23, 349);
             this.chkSaveTXProfileOnExit.Name = "chkSaveTXProfileOnExit";
             this.chkSaveTXProfileOnExit.Size = new System.Drawing.Size(244, 18);
             this.chkSaveTXProfileOnExit.TabIndex = 67;
@@ -49007,7 +49007,7 @@ namespace Thetis
             // chkAutoSaveTXProfile
             // 
             this.chkAutoSaveTXProfile.Image = null;
-            this.chkAutoSaveTXProfile.Location = new System.Drawing.Point(23, 408);
+            this.chkAutoSaveTXProfile.Location = new System.Drawing.Point(23, 373);
             this.chkAutoSaveTXProfile.Name = "chkAutoSaveTXProfile";
             this.chkAutoSaveTXProfile.Size = new System.Drawing.Size(198, 18);
             this.chkAutoSaveTXProfile.TabIndex = 66;
@@ -49751,7 +49751,7 @@ namespace Thetis
             // pbPAProfileWarning
             // 
             this.pbPAProfileWarning.Image = ((System.Drawing.Image)(resources.GetObject("pbPAProfileWarning.Image")));
-            this.pbPAProfileWarning.Location = new System.Drawing.Point(16, 373);
+            this.pbPAProfileWarning.Location = new System.Drawing.Point(16, 338);
             this.pbPAProfileWarning.Name = "pbPAProfileWarning";
             this.pbPAProfileWarning.Size = new System.Drawing.Size(20, 20);
             this.pbPAProfileWarning.TabIndex = 170;
@@ -49843,7 +49843,7 @@ namespace Thetis
             this.lblPAProfileWarning.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblPAProfileWarning.ForeColor = System.Drawing.Color.Red;
             this.lblPAProfileWarning.Image = null;
-            this.lblPAProfileWarning.Location = new System.Drawing.Point(19, 354);
+            this.lblPAProfileWarning.Location = new System.Drawing.Point(19, 319);
             this.lblPAProfileWarning.Name = "lblPAProfileWarning";
             this.lblPAProfileWarning.Size = new System.Drawing.Size(240, 65);
             this.lblPAProfileWarning.TabIndex = 169;
@@ -49860,7 +49860,7 @@ namespace Thetis
             this.panelTS1.Controls.Add(this.labelTS165);
             this.panelTS1.Controls.Add(this.nudMaxPowerForBandPA);
             this.panelTS1.Controls.Add(this.lblMaxPowerForBandPA);
-            this.panelTS1.Location = new System.Drawing.Point(250, 349);
+            this.panelTS1.Location = new System.Drawing.Point(250, 314);
             this.panelTS1.Name = "panelTS1";
             this.panelTS1.Size = new System.Drawing.Size(271, 69);
             this.panelTS1.TabIndex = 168;
@@ -49984,7 +49984,7 @@ namespace Thetis
             // lblPAAdjust90
             // 
             this.lblPAAdjust90.Image = null;
-            this.lblPAAdjust90.Location = new System.Drawing.Point(9, 282);
+            this.lblPAAdjust90.Location = new System.Drawing.Point(9, 247);
             this.lblPAAdjust90.Name = "lblPAAdjust90";
             this.lblPAAdjust90.RightToLeft = System.Windows.Forms.RightToLeft.No;
             this.lblPAAdjust90.Size = new System.Drawing.Size(53, 13);
@@ -49995,7 +49995,7 @@ namespace Thetis
             // lblPAAdjust80
             // 
             this.lblPAAdjust80.Image = null;
-            this.lblPAAdjust80.Location = new System.Drawing.Point(9, 258);
+            this.lblPAAdjust80.Location = new System.Drawing.Point(9, 223);
             this.lblPAAdjust80.Name = "lblPAAdjust80";
             this.lblPAAdjust80.RightToLeft = System.Windows.Forms.RightToLeft.No;
             this.lblPAAdjust80.Size = new System.Drawing.Size(53, 13);
@@ -50006,7 +50006,7 @@ namespace Thetis
             // lblPAAdjust70
             // 
             this.lblPAAdjust70.Image = null;
-            this.lblPAAdjust70.Location = new System.Drawing.Point(9, 234);
+            this.lblPAAdjust70.Location = new System.Drawing.Point(9, 199);
             this.lblPAAdjust70.Name = "lblPAAdjust70";
             this.lblPAAdjust70.RightToLeft = System.Windows.Forms.RightToLeft.No;
             this.lblPAAdjust70.Size = new System.Drawing.Size(53, 13);
@@ -50017,7 +50017,7 @@ namespace Thetis
             // lblPAAdjust60
             // 
             this.lblPAAdjust60.Image = null;
-            this.lblPAAdjust60.Location = new System.Drawing.Point(9, 210);
+            this.lblPAAdjust60.Location = new System.Drawing.Point(9, 175);
             this.lblPAAdjust60.Name = "lblPAAdjust60";
             this.lblPAAdjust60.RightToLeft = System.Windows.Forms.RightToLeft.No;
             this.lblPAAdjust60.Size = new System.Drawing.Size(53, 13);
@@ -50028,7 +50028,7 @@ namespace Thetis
             // lblPAAdjust50
             // 
             this.lblPAAdjust50.Image = null;
-            this.lblPAAdjust50.Location = new System.Drawing.Point(9, 186);
+            this.lblPAAdjust50.Location = new System.Drawing.Point(9, 151);
             this.lblPAAdjust50.Name = "lblPAAdjust50";
             this.lblPAAdjust50.RightToLeft = System.Windows.Forms.RightToLeft.No;
             this.lblPAAdjust50.Size = new System.Drawing.Size(53, 13);
@@ -50088,7 +50088,7 @@ namespace Thetis
             0,
             0,
             65536});
-            this.nudAdjustGain90.Location = new System.Drawing.Point(68, 281);
+            this.nudAdjustGain90.Location = new System.Drawing.Point(68, 246);
             this.nudAdjustGain90.Maximum = new decimal(new int[] {
             6,
             0,
@@ -50118,7 +50118,7 @@ namespace Thetis
             0,
             0,
             65536});
-            this.nudAdjustGain80.Location = new System.Drawing.Point(68, 257);
+            this.nudAdjustGain80.Location = new System.Drawing.Point(68, 222);
             this.nudAdjustGain80.Maximum = new decimal(new int[] {
             6,
             0,
@@ -50148,7 +50148,7 @@ namespace Thetis
             0,
             0,
             65536});
-            this.nudAdjustGain70.Location = new System.Drawing.Point(68, 233);
+            this.nudAdjustGain70.Location = new System.Drawing.Point(68, 198);
             this.nudAdjustGain70.Maximum = new decimal(new int[] {
             6,
             0,
@@ -50178,7 +50178,7 @@ namespace Thetis
             0,
             0,
             65536});
-            this.nudAdjustGain60.Location = new System.Drawing.Point(68, 209);
+            this.nudAdjustGain60.Location = new System.Drawing.Point(68, 174);
             this.nudAdjustGain60.Maximum = new decimal(new int[] {
             6,
             0,
@@ -50208,7 +50208,7 @@ namespace Thetis
             0,
             0,
             65536});
-            this.nudAdjustGain50.Location = new System.Drawing.Point(68, 185);
+            this.nudAdjustGain50.Location = new System.Drawing.Point(68, 150);
             this.nudAdjustGain50.Maximum = new decimal(new int[] {
             6,
             0,
@@ -50378,7 +50378,7 @@ namespace Thetis
             // labelTS618
             // 
             this.labelTS618.Image = null;
-            this.labelTS618.Location = new System.Drawing.Point(261, 233);
+            this.labelTS618.Location = new System.Drawing.Point(261, 198);
             this.labelTS618.Name = "labelTS618";
             this.labelTS618.RightToLeft = System.Windows.Forms.RightToLeft.No;
             this.labelTS618.Size = new System.Drawing.Size(43, 16);
@@ -50394,7 +50394,7 @@ namespace Thetis
             0,
             0,
             65536});
-            this.nudVHF13.Location = new System.Drawing.Point(306, 232);
+            this.nudVHF13.Location = new System.Drawing.Point(306, 197);
             this.nudVHF13.Maximum = new decimal(new int[] {
             100,
             0,
@@ -50419,7 +50419,7 @@ namespace Thetis
             // labelTS619
             // 
             this.labelTS619.Image = null;
-            this.labelTS619.Location = new System.Drawing.Point(261, 209);
+            this.labelTS619.Location = new System.Drawing.Point(261, 174);
             this.labelTS619.Name = "labelTS619";
             this.labelTS619.RightToLeft = System.Windows.Forms.RightToLeft.No;
             this.labelTS619.Size = new System.Drawing.Size(43, 16);
@@ -50435,7 +50435,7 @@ namespace Thetis
             0,
             0,
             65536});
-            this.nudVHF12.Location = new System.Drawing.Point(306, 208);
+            this.nudVHF12.Location = new System.Drawing.Point(306, 173);
             this.nudVHF12.Maximum = new decimal(new int[] {
             100,
             0,
@@ -50460,7 +50460,7 @@ namespace Thetis
             // labelTS620
             // 
             this.labelTS620.Image = null;
-            this.labelTS620.Location = new System.Drawing.Point(261, 185);
+            this.labelTS620.Location = new System.Drawing.Point(261, 150);
             this.labelTS620.Name = "labelTS620";
             this.labelTS620.RightToLeft = System.Windows.Forms.RightToLeft.No;
             this.labelTS620.Size = new System.Drawing.Size(43, 16);
@@ -50476,7 +50476,7 @@ namespace Thetis
             0,
             0,
             65536});
-            this.nudVHF11.Location = new System.Drawing.Point(306, 184);
+            this.nudVHF11.Location = new System.Drawing.Point(306, 149);
             this.nudVHF11.Maximum = new decimal(new int[] {
             100,
             0,
@@ -50665,7 +50665,7 @@ namespace Thetis
             // labelTS625
             // 
             this.labelTS625.Image = null;
-            this.labelTS625.Location = new System.Drawing.Point(154, 233);
+            this.labelTS625.Location = new System.Drawing.Point(154, 198);
             this.labelTS625.Name = "labelTS625";
             this.labelTS625.RightToLeft = System.Windows.Forms.RightToLeft.No;
             this.labelTS625.Size = new System.Drawing.Size(40, 16);
@@ -50681,7 +50681,7 @@ namespace Thetis
             0,
             0,
             65536});
-            this.nudVHF6.Location = new System.Drawing.Point(194, 232);
+            this.nudVHF6.Location = new System.Drawing.Point(194, 197);
             this.nudVHF6.Maximum = new decimal(new int[] {
             100,
             0,
@@ -50706,7 +50706,7 @@ namespace Thetis
             // labelTS626
             // 
             this.labelTS626.Image = null;
-            this.labelTS626.Location = new System.Drawing.Point(154, 209);
+            this.labelTS626.Location = new System.Drawing.Point(154, 174);
             this.labelTS626.Name = "labelTS626";
             this.labelTS626.RightToLeft = System.Windows.Forms.RightToLeft.No;
             this.labelTS626.Size = new System.Drawing.Size(40, 16);
@@ -50722,7 +50722,7 @@ namespace Thetis
             0,
             0,
             65536});
-            this.nudVHF5.Location = new System.Drawing.Point(194, 208);
+            this.nudVHF5.Location = new System.Drawing.Point(194, 173);
             this.nudVHF5.Maximum = new decimal(new int[] {
             100,
             0,
@@ -50747,7 +50747,7 @@ namespace Thetis
             // labelTS627
             // 
             this.labelTS627.Image = null;
-            this.labelTS627.Location = new System.Drawing.Point(154, 185);
+            this.labelTS627.Location = new System.Drawing.Point(154, 150);
             this.labelTS627.Name = "labelTS627";
             this.labelTS627.RightToLeft = System.Windows.Forms.RightToLeft.No;
             this.labelTS627.Size = new System.Drawing.Size(40, 16);
@@ -50763,7 +50763,7 @@ namespace Thetis
             0,
             0,
             65536});
-            this.nudVHF4.Location = new System.Drawing.Point(194, 184);
+            this.nudVHF4.Location = new System.Drawing.Point(194, 149);
             this.nudVHF4.Maximum = new decimal(new int[] {
             100,
             0,
@@ -50957,7 +50957,7 @@ namespace Thetis
             0,
             0,
             65536});
-            this.nud6M.Location = new System.Drawing.Point(63, 328);
+            this.nud6M.Location = new System.Drawing.Point(63, 293);
             this.nud6M.Maximum = new decimal(new int[] {
             100,
             0,
@@ -50982,7 +50982,7 @@ namespace Thetis
             // labelTS632
             // 
             this.labelTS632.Image = null;
-            this.labelTS632.Location = new System.Drawing.Point(33, 329);
+            this.labelTS632.Location = new System.Drawing.Point(33, 294);
             this.labelTS632.Name = "labelTS632";
             this.labelTS632.RightToLeft = System.Windows.Forms.RightToLeft.No;
             this.labelTS632.Size = new System.Drawing.Size(24, 16);
@@ -50993,7 +50993,7 @@ namespace Thetis
             // labelTS633
             // 
             this.labelTS633.Image = null;
-            this.labelTS633.Location = new System.Drawing.Point(23, 305);
+            this.labelTS633.Location = new System.Drawing.Point(23, 270);
             this.labelTS633.Name = "labelTS633";
             this.labelTS633.RightToLeft = System.Windows.Forms.RightToLeft.No;
             this.labelTS633.Size = new System.Drawing.Size(40, 16);
@@ -51009,7 +51009,7 @@ namespace Thetis
             0,
             0,
             65536});
-            this.nud10M.Location = new System.Drawing.Point(63, 304);
+            this.nud10M.Location = new System.Drawing.Point(63, 269);
             this.nud10M.Maximum = new decimal(new int[] {
             100,
             0,
@@ -51034,7 +51034,7 @@ namespace Thetis
             // labelTS634
             // 
             this.labelTS634.Image = null;
-            this.labelTS634.Location = new System.Drawing.Point(23, 281);
+            this.labelTS634.Location = new System.Drawing.Point(23, 246);
             this.labelTS634.Name = "labelTS634";
             this.labelTS634.RightToLeft = System.Windows.Forms.RightToLeft.No;
             this.labelTS634.Size = new System.Drawing.Size(40, 16);
@@ -51050,7 +51050,7 @@ namespace Thetis
             0,
             0,
             65536});
-            this.nud12M.Location = new System.Drawing.Point(63, 280);
+            this.nud12M.Location = new System.Drawing.Point(63, 245);
             this.nud12M.Maximum = new decimal(new int[] {
             100,
             0,
@@ -51075,7 +51075,7 @@ namespace Thetis
             // labelTS635
             // 
             this.labelTS635.Image = null;
-            this.labelTS635.Location = new System.Drawing.Point(23, 257);
+            this.labelTS635.Location = new System.Drawing.Point(23, 222);
             this.labelTS635.Name = "labelTS635";
             this.labelTS635.RightToLeft = System.Windows.Forms.RightToLeft.No;
             this.labelTS635.Size = new System.Drawing.Size(40, 16);
@@ -51091,7 +51091,7 @@ namespace Thetis
             0,
             0,
             65536});
-            this.nud15M.Location = new System.Drawing.Point(63, 256);
+            this.nud15M.Location = new System.Drawing.Point(63, 221);
             this.nud15M.Maximum = new decimal(new int[] {
             100,
             0,
@@ -51116,7 +51116,7 @@ namespace Thetis
             // labelTS636
             // 
             this.labelTS636.Image = null;
-            this.labelTS636.Location = new System.Drawing.Point(23, 233);
+            this.labelTS636.Location = new System.Drawing.Point(23, 198);
             this.labelTS636.Name = "labelTS636";
             this.labelTS636.RightToLeft = System.Windows.Forms.RightToLeft.No;
             this.labelTS636.Size = new System.Drawing.Size(40, 16);
@@ -51132,7 +51132,7 @@ namespace Thetis
             0,
             0,
             65536});
-            this.nud17M.Location = new System.Drawing.Point(63, 232);
+            this.nud17M.Location = new System.Drawing.Point(63, 197);
             this.nud17M.Maximum = new decimal(new int[] {
             100,
             0,
@@ -51157,7 +51157,7 @@ namespace Thetis
             // labelTS637
             // 
             this.labelTS637.Image = null;
-            this.labelTS637.Location = new System.Drawing.Point(23, 209);
+            this.labelTS637.Location = new System.Drawing.Point(23, 174);
             this.labelTS637.Name = "labelTS637";
             this.labelTS637.RightToLeft = System.Windows.Forms.RightToLeft.No;
             this.labelTS637.Size = new System.Drawing.Size(40, 16);
@@ -51173,7 +51173,7 @@ namespace Thetis
             0,
             0,
             65536});
-            this.nud20M.Location = new System.Drawing.Point(63, 208);
+            this.nud20M.Location = new System.Drawing.Point(63, 173);
             this.nud20M.Maximum = new decimal(new int[] {
             100,
             0,
@@ -51198,7 +51198,7 @@ namespace Thetis
             // labelTS638
             // 
             this.labelTS638.Image = null;
-            this.labelTS638.Location = new System.Drawing.Point(23, 185);
+            this.labelTS638.Location = new System.Drawing.Point(23, 150);
             this.labelTS638.Name = "labelTS638";
             this.labelTS638.RightToLeft = System.Windows.Forms.RightToLeft.No;
             this.labelTS638.Size = new System.Drawing.Size(40, 16);
@@ -51214,7 +51214,7 @@ namespace Thetis
             0,
             0,
             65536});
-            this.nud30M.Location = new System.Drawing.Point(63, 184);
+            this.nud30M.Location = new System.Drawing.Point(63, 149);
             this.nud30M.Maximum = new decimal(new int[] {
             100,
             0,
@@ -51403,7 +51403,7 @@ namespace Thetis
             // btnResetPAProfile
             // 
             this.btnResetPAProfile.Image = null;
-            this.btnResetPAProfile.Location = new System.Drawing.Point(157, 296);
+            this.btnResetPAProfile.Location = new System.Drawing.Point(157, 261);
             this.btnResetPAProfile.Name = "btnResetPAProfile";
             this.btnResetPAProfile.Selectable = true;
             this.btnResetPAProfile.Size = new System.Drawing.Size(90, 52);
@@ -51474,7 +51474,7 @@ namespace Thetis
             // chkBypassANANPASettings
             // 
             this.chkBypassANANPASettings.Image = null;
-            this.chkBypassANANPASettings.Location = new System.Drawing.Point(85, 249);
+            this.chkBypassANANPASettings.Location = new System.Drawing.Point(85, 214);
             this.chkBypassANANPASettings.Name = "chkBypassANANPASettings";
             this.chkBypassANANPASettings.Size = new System.Drawing.Size(36, 16);
             this.chkBypassANANPASettings.TabIndex = 85;
@@ -51573,7 +51573,7 @@ namespace Thetis
             // chkPA60
             // 
             this.chkPA60.Image = null;
-            this.chkPA60.Location = new System.Drawing.Point(10, 183);
+            this.chkPA60.Location = new System.Drawing.Point(10, 148);
             this.chkPA60.Name = "chkPA60";
             this.chkPA60.Size = new System.Drawing.Size(40, 16);
             this.chkPA60.TabIndex = 26;
@@ -51582,7 +51582,7 @@ namespace Thetis
             // chkPA40
             // 
             this.chkPA40.Image = null;
-            this.chkPA40.Location = new System.Drawing.Point(10, 205);
+            this.chkPA40.Location = new System.Drawing.Point(10, 170);
             this.chkPA40.Name = "chkPA40";
             this.chkPA40.Size = new System.Drawing.Size(40, 16);
             this.chkPA40.TabIndex = 27;
@@ -51591,7 +51591,7 @@ namespace Thetis
             // chkPA30
             // 
             this.chkPA30.Image = null;
-            this.chkPA30.Location = new System.Drawing.Point(10, 227);
+            this.chkPA30.Location = new System.Drawing.Point(10, 192);
             this.chkPA30.Name = "chkPA30";
             this.chkPA30.Size = new System.Drawing.Size(40, 16);
             this.chkPA30.TabIndex = 28;
@@ -51600,7 +51600,7 @@ namespace Thetis
             // chkPA20
             // 
             this.chkPA20.Image = null;
-            this.chkPA20.Location = new System.Drawing.Point(10, 249);
+            this.chkPA20.Location = new System.Drawing.Point(10, 214);
             this.chkPA20.Name = "chkPA20";
             this.chkPA20.Size = new System.Drawing.Size(40, 16);
             this.chkPA20.TabIndex = 29;
@@ -51627,7 +51627,7 @@ namespace Thetis
             // chkPA12
             // 
             this.chkPA12.Image = null;
-            this.chkPA12.Location = new System.Drawing.Point(85, 183);
+            this.chkPA12.Location = new System.Drawing.Point(85, 148);
             this.chkPA12.Name = "chkPA12";
             this.chkPA12.Size = new System.Drawing.Size(40, 16);
             this.chkPA12.TabIndex = 32;
@@ -51636,7 +51636,7 @@ namespace Thetis
             // chkPA10
             // 
             this.chkPA10.Image = null;
-            this.chkPA10.Location = new System.Drawing.Point(85, 205);
+            this.chkPA10.Location = new System.Drawing.Point(85, 170);
             this.chkPA10.Name = "chkPA10";
             this.chkPA10.Size = new System.Drawing.Size(40, 16);
             this.chkPA10.TabIndex = 33;
@@ -51645,7 +51645,7 @@ namespace Thetis
             // chkPA6
             // 
             this.chkPA6.Image = null;
-            this.chkPA6.Location = new System.Drawing.Point(85, 227);
+            this.chkPA6.Location = new System.Drawing.Point(85, 192);
             this.chkPA6.Name = "chkPA6";
             this.chkPA6.Size = new System.Drawing.Size(36, 16);
             this.chkPA6.TabIndex = 84;
@@ -51669,7 +51669,7 @@ namespace Thetis
             // 
             // richTextBox1
             // 
-            this.richTextBox1.Location = new System.Drawing.Point(68, 310);
+            this.richTextBox1.Location = new System.Drawing.Point(68, 275);
             this.richTextBox1.Name = "richTextBox1";
             this.richTextBox1.ReadOnly = true;
             this.richTextBox1.Size = new System.Drawing.Size(567, 101);
@@ -51937,7 +51937,7 @@ namespace Thetis
             // label100PA70W
             // 
             this.label100PA70W.Image = null;
-            this.label100PA70W.Location = new System.Drawing.Point(8, 203);
+            this.label100PA70W.Location = new System.Drawing.Point(8, 168);
             this.label100PA70W.Name = "label100PA70W";
             this.label100PA70W.RightToLeft = System.Windows.Forms.RightToLeft.No;
             this.label100PA70W.Size = new System.Drawing.Size(40, 16);
@@ -51965,7 +51965,7 @@ namespace Thetis
             0,
             0,
             65536});
-            this.ud100PA70W.Location = new System.Drawing.Point(48, 203);
+            this.ud100PA70W.Location = new System.Drawing.Point(48, 168);
             this.ud100PA70W.Maximum = new decimal(new int[] {
             100,
             0,
@@ -52087,7 +52087,7 @@ namespace Thetis
             0,
             0,
             65536});
-            this.ud100PA140W.Location = new System.Drawing.Point(184, 203);
+            this.ud100PA140W.Location = new System.Drawing.Point(184, 168);
             this.ud100PA140W.Maximum = new decimal(new int[] {
             160,
             0,
@@ -52152,7 +52152,7 @@ namespace Thetis
             // label100PA140W
             // 
             this.label100PA140W.Image = null;
-            this.label100PA140W.Location = new System.Drawing.Point(144, 203);
+            this.label100PA140W.Location = new System.Drawing.Point(144, 168);
             this.label100PA140W.Name = "label100PA140W";
             this.label100PA140W.RightToLeft = System.Windows.Forms.RightToLeft.No;
             this.label100PA140W.Size = new System.Drawing.Size(40, 16);
@@ -52542,7 +52542,7 @@ namespace Thetis
             // label200PA140W
             // 
             this.label200PA140W.Image = null;
-            this.label200PA140W.Location = new System.Drawing.Point(8, 203);
+            this.label200PA140W.Location = new System.Drawing.Point(8, 168);
             this.label200PA140W.Name = "label200PA140W";
             this.label200PA140W.RightToLeft = System.Windows.Forms.RightToLeft.No;
             this.label200PA140W.Size = new System.Drawing.Size(40, 16);
@@ -52570,7 +52570,7 @@ namespace Thetis
             0,
             0,
             65536});
-            this.ud200PA140W.Location = new System.Drawing.Point(48, 203);
+            this.ud200PA140W.Location = new System.Drawing.Point(48, 168);
             this.ud200PA140W.Maximum = new decimal(new int[] {
             200,
             0,
@@ -52692,7 +52692,7 @@ namespace Thetis
             0,
             0,
             65536});
-            this.ud200PA280W.Location = new System.Drawing.Point(184, 203);
+            this.ud200PA280W.Location = new System.Drawing.Point(184, 168);
             this.ud200PA280W.Maximum = new decimal(new int[] {
             320,
             0,
@@ -52757,7 +52757,7 @@ namespace Thetis
             // label200PA280W
             // 
             this.label200PA280W.Image = null;
-            this.label200PA280W.Location = new System.Drawing.Point(144, 203);
+            this.label200PA280W.Location = new System.Drawing.Point(144, 168);
             this.label200PA280W.Name = "label200PA280W";
             this.label200PA280W.RightToLeft = System.Windows.Forms.RightToLeft.No;
             this.label200PA280W.Size = new System.Drawing.Size(40, 16);
@@ -52927,7 +52927,7 @@ namespace Thetis
             // btnResetWattMeterValues
             // 
             this.btnResetWattMeterValues.Image = null;
-            this.btnResetWattMeterValues.Location = new System.Drawing.Point(100, 237);
+            this.btnResetWattMeterValues.Location = new System.Drawing.Point(100, 202);
             this.btnResetWattMeterValues.Name = "btnResetWattMeterValues";
             this.btnResetWattMeterValues.Selectable = true;
             this.btnResetWattMeterValues.Size = new System.Drawing.Size(50, 23);
@@ -53159,7 +53159,7 @@ namespace Thetis
             // label10PA7W
             // 
             this.label10PA7W.Image = null;
-            this.label10PA7W.Location = new System.Drawing.Point(8, 203);
+            this.label10PA7W.Location = new System.Drawing.Point(8, 168);
             this.label10PA7W.Name = "label10PA7W";
             this.label10PA7W.RightToLeft = System.Windows.Forms.RightToLeft.No;
             this.label10PA7W.Size = new System.Drawing.Size(40, 16);
@@ -53187,7 +53187,7 @@ namespace Thetis
             0,
             0,
             65536});
-            this.ud10PA7W.Location = new System.Drawing.Point(48, 203);
+            this.ud10PA7W.Location = new System.Drawing.Point(48, 168);
             this.ud10PA7W.Maximum = new decimal(new int[] {
             10,
             0,
@@ -53308,7 +53308,7 @@ namespace Thetis
             0,
             0,
             65536});
-            this.ud10PA14W.Location = new System.Drawing.Point(184, 203);
+            this.ud10PA14W.Location = new System.Drawing.Point(184, 168);
             this.ud10PA14W.Maximum = new decimal(new int[] {
             16,
             0,
@@ -53372,7 +53372,7 @@ namespace Thetis
             // label10PA14W
             // 
             this.label10PA14W.Image = null;
-            this.label10PA14W.Location = new System.Drawing.Point(144, 203);
+            this.label10PA14W.Location = new System.Drawing.Point(144, 168);
             this.label10PA14W.Name = "label10PA14W";
             this.label10PA14W.RightToLeft = System.Windows.Forms.RightToLeft.No;
             this.label10PA14W.Size = new System.Drawing.Size(40, 16);
@@ -53539,7 +53539,7 @@ namespace Thetis
             this.textSWR.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(46)))), ((int)(((byte)(46)))));
             this.textSWR.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold);
             this.textSWR.ForeColor = System.Drawing.Color.White;
-            this.textSWR.Location = new System.Drawing.Point(10, 205);
+            this.textSWR.Location = new System.Drawing.Point(10, 170);
             this.textSWR.Name = "textSWR";
             this.textSWR.ReadOnly = true;
             this.textSWR.Size = new System.Drawing.Size(90, 20);
@@ -53549,7 +53549,7 @@ namespace Thetis
             // 
             this.labelTS256.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.labelTS256.Image = null;
-            this.labelTS256.Location = new System.Drawing.Point(7, 185);
+            this.labelTS256.Location = new System.Drawing.Point(7, 150);
             this.labelTS256.Name = "labelTS256";
             this.labelTS256.Size = new System.Drawing.Size(93, 16);
             this.labelTS256.TabIndex = 188;
@@ -53561,7 +53561,7 @@ namespace Thetis
             this.textCaldFwdPower.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(46)))), ((int)(((byte)(46)))), ((int)(((byte)(46)))));
             this.textCaldFwdPower.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold);
             this.textCaldFwdPower.ForeColor = System.Drawing.Color.White;
-            this.textCaldFwdPower.Location = new System.Drawing.Point(106, 205);
+            this.textCaldFwdPower.Location = new System.Drawing.Point(106, 170);
             this.textCaldFwdPower.Name = "textCaldFwdPower";
             this.textCaldFwdPower.ReadOnly = true;
             this.textCaldFwdPower.Size = new System.Drawing.Size(90, 20);
@@ -53571,7 +53571,7 @@ namespace Thetis
             // 
             this.labelTS255.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.labelTS255.Image = null;
-            this.labelTS255.Location = new System.Drawing.Point(103, 185);
+            this.labelTS255.Location = new System.Drawing.Point(103, 150);
             this.labelTS255.Name = "labelTS255";
             this.labelTS255.Size = new System.Drawing.Size(97, 16);
             this.labelTS255.TabIndex = 186;
@@ -53581,7 +53581,7 @@ namespace Thetis
             // btnResetPAValues
             // 
             this.btnResetPAValues.Image = null;
-            this.btnResetPAValues.Location = new System.Drawing.Point(245, 198);
+            this.btnResetPAValues.Location = new System.Drawing.Point(245, 163);
             this.btnResetPAValues.Name = "btnResetPAValues";
             this.btnResetPAValues.Selectable = true;
             this.btnResetPAValues.Size = new System.Drawing.Size(50, 23);
@@ -53857,7 +53857,7 @@ namespace Thetis
             this.groupBoxTS70.Controls.Add(this.radWaterfall_timelab_right);
             this.groupBoxTS70.Controls.Add(this.radWaterfall_timelab_left);
             this.groupBoxTS70.Controls.Add(this.radWaterfall_timelab_none);
-            this.groupBoxTS70.Location = new System.Drawing.Point(8, 304);
+            this.groupBoxTS70.Location = new System.Drawing.Point(8, 269);
             this.groupBoxTS70.Name = "groupBoxTS70";
             this.groupBoxTS70.Size = new System.Drawing.Size(294, 72);
             this.groupBoxTS70.TabIndex = 94;
@@ -54190,7 +54190,7 @@ namespace Thetis
             this.grpDisplayPeakCursor.Controls.Add(this.lblPeakBackground);
             this.grpDisplayPeakCursor.Controls.Add(this.clrbtnPeakText);
             this.grpDisplayPeakCursor.Controls.Add(this.lblPeakText);
-            this.grpDisplayPeakCursor.Location = new System.Drawing.Point(313, 296);
+            this.grpDisplayPeakCursor.Location = new System.Drawing.Point(313, 261);
             this.grpDisplayPeakCursor.Name = "grpDisplayPeakCursor";
             this.grpDisplayPeakCursor.Size = new System.Drawing.Size(144, 74);
             this.grpDisplayPeakCursor.TabIndex = 74;
@@ -54448,7 +54448,7 @@ namespace Thetis
             this.clrbtnInfoButtonsColor.Automatic = "Automatic";
             this.clrbtnInfoButtonsColor.Color = System.Drawing.Color.DarkOrange;
             this.clrbtnInfoButtonsColor.Image = null;
-            this.clrbtnInfoButtonsColor.Location = new System.Drawing.Point(102, 245);
+            this.clrbtnInfoButtonsColor.Location = new System.Drawing.Point(102, 210);
             this.clrbtnInfoButtonsColor.MoreColors = "More Colors...";
             this.clrbtnInfoButtonsColor.Name = "clrbtnInfoButtonsColor";
             this.clrbtnInfoButtonsColor.Selectable = true;
@@ -54459,7 +54459,7 @@ namespace Thetis
             // labelTS58
             // 
             this.labelTS58.Image = null;
-            this.labelTS58.Location = new System.Drawing.Point(13, 250);
+            this.labelTS58.Location = new System.Drawing.Point(13, 215);
             this.labelTS58.Name = "labelTS58";
             this.labelTS58.Size = new System.Drawing.Size(86, 23);
             this.labelTS58.TabIndex = 74;
@@ -54492,7 +54492,7 @@ namespace Thetis
             this.clrbtnVFOSmallColor.Automatic = "Automatic";
             this.clrbtnVFOSmallColor.Color = System.Drawing.Color.OrangeRed;
             this.clrbtnVFOSmallColor.Image = null;
-            this.clrbtnVFOSmallColor.Location = new System.Drawing.Point(102, 216);
+            this.clrbtnVFOSmallColor.Location = new System.Drawing.Point(102, 181);
             this.clrbtnVFOSmallColor.MoreColors = "More Colors...";
             this.clrbtnVFOSmallColor.Name = "clrbtnVFOSmallColor";
             this.clrbtnVFOSmallColor.Selectable = true;
@@ -54503,7 +54503,7 @@ namespace Thetis
             // lblVFOSmallColor
             // 
             this.lblVFOSmallColor.Image = null;
-            this.lblVFOSmallColor.Location = new System.Drawing.Point(13, 221);
+            this.lblVFOSmallColor.Location = new System.Drawing.Point(13, 186);
             this.lblVFOSmallColor.Name = "lblVFOSmallColor";
             this.lblVFOSmallColor.Size = new System.Drawing.Size(86, 24);
             this.lblVFOSmallColor.TabIndex = 70;
@@ -54514,7 +54514,7 @@ namespace Thetis
             this.chkVFOSmallLSD.Checked = true;
             this.chkVFOSmallLSD.CheckState = System.Windows.Forms.CheckState.Checked;
             this.chkVFOSmallLSD.Image = null;
-            this.chkVFOSmallLSD.Location = new System.Drawing.Point(16, 185);
+            this.chkVFOSmallLSD.Location = new System.Drawing.Point(16, 150);
             this.chkVFOSmallLSD.Name = "chkVFOSmallLSD";
             this.chkVFOSmallLSD.Size = new System.Drawing.Size(104, 24);
             this.chkVFOSmallLSD.TabIndex = 69;
@@ -54588,7 +54588,7 @@ namespace Thetis
             this.groupBoxTS18.Controls.Add(this.labelTS605);
             this.groupBoxTS18.Controls.Add(this.labelTS604);
             this.groupBoxTS18.Controls.Add(this.chkNoiseFloorShowDBM);
-            this.groupBoxTS18.Location = new System.Drawing.Point(283, 217);
+            this.groupBoxTS18.Location = new System.Drawing.Point(283, 182);
             this.groupBoxTS18.Name = "groupBoxTS18";
             this.groupBoxTS18.Size = new System.Drawing.Size(431, 66);
             this.groupBoxTS18.TabIndex = 97;
@@ -55030,7 +55030,7 @@ namespace Thetis
             // chkGridControl_minor
             // 
             this.chkGridControl_minor.Image = null;
-            this.chkGridControl_minor.Location = new System.Drawing.Point(130, 405);
+            this.chkGridControl_minor.Location = new System.Drawing.Point(130, 370);
             this.chkGridControl_minor.Name = "chkGridControl_minor";
             this.chkGridControl_minor.Size = new System.Drawing.Size(131, 18);
             this.chkGridControl_minor.TabIndex = 101;
@@ -55042,7 +55042,7 @@ namespace Thetis
             // 
             this.chkJoinBandEdges.AutoSize = true;
             this.chkJoinBandEdges.Image = null;
-            this.chkJoinBandEdges.Location = new System.Drawing.Point(130, 362);
+            this.chkJoinBandEdges.Location = new System.Drawing.Point(130, 327);
             this.chkJoinBandEdges.Name = "chkJoinBandEdges";
             this.chkJoinBandEdges.Size = new System.Drawing.Size(106, 17);
             this.chkJoinBandEdges.TabIndex = 100;
@@ -55054,7 +55054,7 @@ namespace Thetis
             // tbBandstackOverlayAlpha
             // 
             this.tbBandstackOverlayAlpha.AutoSize = false;
-            this.tbBandstackOverlayAlpha.Location = new System.Drawing.Point(180, 332);
+            this.tbBandstackOverlayAlpha.Location = new System.Drawing.Point(180, 297);
             this.tbBandstackOverlayAlpha.Maximum = 192;
             this.tbBandstackOverlayAlpha.Name = "tbBandstackOverlayAlpha";
             this.tbBandstackOverlayAlpha.Size = new System.Drawing.Size(66, 18);
@@ -55068,7 +55068,7 @@ namespace Thetis
             this.clrbtnBandstackOverlay.Automatic = "Automatic";
             this.clrbtnBandstackOverlay.Color = System.Drawing.Color.Orange;
             this.clrbtnBandstackOverlay.Image = null;
-            this.clrbtnBandstackOverlay.Location = new System.Drawing.Point(130, 332);
+            this.clrbtnBandstackOverlay.Location = new System.Drawing.Point(130, 297);
             this.clrbtnBandstackOverlay.MoreColors = "More Colors...";
             this.clrbtnBandstackOverlay.Name = "clrbtnBandstackOverlay";
             this.clrbtnBandstackOverlay.Selectable = true;
@@ -55080,7 +55080,7 @@ namespace Thetis
             // 
             this.labelTS532.AutoSize = true;
             this.labelTS532.Image = null;
-            this.labelTS532.Location = new System.Drawing.Point(6, 337);
+            this.labelTS532.Location = new System.Drawing.Point(6, 302);
             this.labelTS532.Name = "labelTS532";
             this.labelTS532.Size = new System.Drawing.Size(100, 13);
             this.labelTS532.TabIndex = 97;
@@ -55089,7 +55089,7 @@ namespace Thetis
             // tbDataLineAlpha
             // 
             this.tbDataLineAlpha.AutoSize = false;
-            this.tbDataLineAlpha.Location = new System.Drawing.Point(180, 221);
+            this.tbDataLineAlpha.Location = new System.Drawing.Point(180, 186);
             this.tbDataLineAlpha.Maximum = 255;
             this.tbDataLineAlpha.Name = "tbDataLineAlpha";
             this.tbDataLineAlpha.Size = new System.Drawing.Size(66, 18);
@@ -55101,7 +55101,7 @@ namespace Thetis
             // tbDataFillAlpha
             // 
             this.tbDataFillAlpha.AutoSize = false;
-            this.tbDataFillAlpha.Location = new System.Drawing.Point(180, 304);
+            this.tbDataFillAlpha.Location = new System.Drawing.Point(180, 269);
             this.tbDataFillAlpha.Maximum = 255;
             this.tbDataFillAlpha.Name = "tbDataFillAlpha";
             this.tbDataFillAlpha.Size = new System.Drawing.Size(66, 18);
@@ -55113,7 +55113,7 @@ namespace Thetis
             // tbActiveSpectralPeakAlpha
             // 
             this.tbActiveSpectralPeakAlpha.AutoSize = false;
-            this.tbActiveSpectralPeakAlpha.Location = new System.Drawing.Point(180, 193);
+            this.tbActiveSpectralPeakAlpha.Location = new System.Drawing.Point(180, 158);
             this.tbActiveSpectralPeakAlpha.Maximum = 255;
             this.tbActiveSpectralPeakAlpha.Name = "tbActiveSpectralPeakAlpha";
             this.tbActiveSpectralPeakAlpha.Size = new System.Drawing.Size(66, 18);
@@ -55128,7 +55128,7 @@ namespace Thetis
             this.clrbtnDataFill.Automatic = "Automatic";
             this.clrbtnDataFill.Color = System.Drawing.Color.Blue;
             this.clrbtnDataFill.Image = null;
-            this.clrbtnDataFill.Location = new System.Drawing.Point(130, 304);
+            this.clrbtnDataFill.Location = new System.Drawing.Point(130, 269);
             this.clrbtnDataFill.MoreColors = "More Colors...";
             this.clrbtnDataFill.Name = "clrbtnDataFill";
             this.clrbtnDataFill.Selectable = true;
@@ -55141,7 +55141,7 @@ namespace Thetis
             this.clrbtnActiveSpectralPeak.Automatic = "Automatic";
             this.clrbtnActiveSpectralPeak.Color = System.Drawing.Color.Gray;
             this.clrbtnActiveSpectralPeak.Image = null;
-            this.clrbtnActiveSpectralPeak.Location = new System.Drawing.Point(130, 193);
+            this.clrbtnActiveSpectralPeak.Location = new System.Drawing.Point(130, 158);
             this.clrbtnActiveSpectralPeak.MoreColors = "More Colors...";
             this.clrbtnActiveSpectralPeak.Name = "clrbtnActiveSpectralPeak";
             this.clrbtnActiveSpectralPeak.Selectable = true;
@@ -55153,7 +55153,7 @@ namespace Thetis
             // 
             this.lblDisplayDataFill.AutoSize = true;
             this.lblDisplayDataFill.Image = null;
-            this.lblDisplayDataFill.Location = new System.Drawing.Point(6, 309);
+            this.lblDisplayDataFill.Location = new System.Drawing.Point(6, 274);
             this.lblDisplayDataFill.Name = "lblDisplayDataFill";
             this.lblDisplayDataFill.Size = new System.Drawing.Size(48, 13);
             this.lblDisplayDataFill.TabIndex = 89;
@@ -55163,7 +55163,7 @@ namespace Thetis
             // 
             this.lblActiveSpectralPeakColour.AutoSize = true;
             this.lblActiveSpectralPeakColour.Image = null;
-            this.lblActiveSpectralPeakColour.Location = new System.Drawing.Point(6, 198);
+            this.lblActiveSpectralPeakColour.Location = new System.Drawing.Point(6, 163);
             this.lblActiveSpectralPeakColour.Name = "lblActiveSpectralPeakColour";
             this.lblActiveSpectralPeakColour.Size = new System.Drawing.Size(68, 13);
             this.lblActiveSpectralPeakColour.TabIndex = 93;
@@ -55173,7 +55173,7 @@ namespace Thetis
             // 
             this.chkShowZeroLine.AutoSize = true;
             this.chkShowZeroLine.Image = null;
-            this.chkShowZeroLine.Location = new System.Drawing.Point(9, 384);
+            this.chkShowZeroLine.Location = new System.Drawing.Point(9, 349);
             this.chkShowZeroLine.Name = "chkShowZeroLine";
             this.chkShowZeroLine.Size = new System.Drawing.Size(101, 17);
             this.chkShowZeroLine.TabIndex = 84;
@@ -55184,7 +55184,7 @@ namespace Thetis
             // chkGridControl
             // 
             this.chkGridControl.Image = null;
-            this.chkGridControl.Location = new System.Drawing.Point(130, 383);
+            this.chkGridControl.Location = new System.Drawing.Point(130, 348);
             this.chkGridControl.Name = "chkGridControl";
             this.chkGridControl.Size = new System.Drawing.Size(131, 18);
             this.chkGridControl.TabIndex = 83;
@@ -55220,7 +55220,7 @@ namespace Thetis
             // chkShowFreqOffset
             // 
             this.chkShowFreqOffset.Image = null;
-            this.chkShowFreqOffset.Location = new System.Drawing.Point(9, 362);
+            this.chkShowFreqOffset.Location = new System.Drawing.Point(9, 327);
             this.chkShowFreqOffset.Name = "chkShowFreqOffset";
             this.chkShowFreqOffset.Size = new System.Drawing.Size(120, 18);
             this.chkShowFreqOffset.TabIndex = 77;
@@ -55259,7 +55259,7 @@ namespace Thetis
             0,
             0,
             65536});
-            this.udDisplayLineWidth.Location = new System.Drawing.Point(130, 249);
+            this.udDisplayLineWidth.Location = new System.Drawing.Point(130, 214);
             this.udDisplayLineWidth.Maximum = new decimal(new int[] {
             50,
             0,
@@ -55309,7 +55309,7 @@ namespace Thetis
             // 
             this.lblDisplayLineWidth.AutoSize = true;
             this.lblDisplayLineWidth.Image = null;
-            this.lblDisplayLineWidth.Location = new System.Drawing.Point(6, 250);
+            this.lblDisplayLineWidth.Location = new System.Drawing.Point(6, 215);
             this.lblDisplayLineWidth.Name = "lblDisplayLineWidth";
             this.lblDisplayLineWidth.Size = new System.Drawing.Size(61, 13);
             this.lblDisplayLineWidth.TabIndex = 43;
@@ -55343,7 +55343,7 @@ namespace Thetis
             this.clrbtnDataLine.Automatic = "Automatic";
             this.clrbtnDataLine.Color = System.Drawing.Color.White;
             this.clrbtnDataLine.Image = null;
-            this.clrbtnDataLine.Location = new System.Drawing.Point(130, 221);
+            this.clrbtnDataLine.Location = new System.Drawing.Point(130, 186);
             this.clrbtnDataLine.MoreColors = "More Colors...";
             this.clrbtnDataLine.Name = "clrbtnDataLine";
             this.clrbtnDataLine.Selectable = true;
@@ -55368,7 +55368,7 @@ namespace Thetis
             // 
             this.lblDisplayDataLineColor.AutoSize = true;
             this.lblDisplayDataLineColor.Image = null;
-            this.lblDisplayDataLineColor.Location = new System.Drawing.Point(6, 226);
+            this.lblDisplayDataLineColor.Location = new System.Drawing.Point(6, 191);
             this.lblDisplayDataLineColor.Name = "lblDisplayDataLineColor";
             this.lblDisplayDataLineColor.Size = new System.Drawing.Size(56, 13);
             this.lblDisplayDataLineColor.TabIndex = 41;
@@ -55652,7 +55652,7 @@ namespace Thetis
             // tbTXTextAlpha
             // 
             this.tbTXTextAlpha.AutoSize = false;
-            this.tbTXTextAlpha.Location = new System.Drawing.Point(130, 185);
+            this.tbTXTextAlpha.Location = new System.Drawing.Point(130, 150);
             this.tbTXTextAlpha.Maximum = 255;
             this.tbTXTextAlpha.Name = "tbTXTextAlpha";
             this.tbTXTextAlpha.Size = new System.Drawing.Size(66, 18);
@@ -55664,7 +55664,7 @@ namespace Thetis
             // lblTXBandEdge
             // 
             this.lblTXBandEdge.Image = null;
-            this.lblTXBandEdge.Location = new System.Drawing.Point(8, 211);
+            this.lblTXBandEdge.Location = new System.Drawing.Point(8, 176);
             this.lblTXBandEdge.Name = "lblTXBandEdge";
             this.lblTXBandEdge.Size = new System.Drawing.Size(70, 24);
             this.lblTXBandEdge.TabIndex = 65;
@@ -55676,7 +55676,7 @@ namespace Thetis
             this.clrbtnTXBandEdge.Automatic = "Automatic";
             this.clrbtnTXBandEdge.Color = System.Drawing.Color.Red;
             this.clrbtnTXBandEdge.Image = null;
-            this.clrbtnTXBandEdge.Location = new System.Drawing.Point(82, 211);
+            this.clrbtnTXBandEdge.Location = new System.Drawing.Point(82, 176);
             this.clrbtnTXBandEdge.MoreColors = "More Colors...";
             this.clrbtnTXBandEdge.Name = "clrbtnTXBandEdge";
             this.clrbtnTXBandEdge.Selectable = true;
@@ -55864,7 +55864,7 @@ namespace Thetis
             this.clrbtnTXText.Automatic = "Automatic";
             this.clrbtnTXText.Color = System.Drawing.Color.Yellow;
             this.clrbtnTXText.Image = null;
-            this.clrbtnTXText.Location = new System.Drawing.Point(82, 185);
+            this.clrbtnTXText.Location = new System.Drawing.Point(82, 150);
             this.clrbtnTXText.MoreColors = "More Colors...";
             this.clrbtnTXText.Name = "clrbtnTXText";
             this.clrbtnTXText.Selectable = true;
@@ -55875,7 +55875,7 @@ namespace Thetis
             // lblTXTextColor
             // 
             this.lblTXTextColor.Image = null;
-            this.lblTXTextColor.Location = new System.Drawing.Point(8, 185);
+            this.lblTXTextColor.Location = new System.Drawing.Point(8, 150);
             this.lblTXTextColor.Name = "lblTXTextColor";
             this.lblTXTextColor.Size = new System.Drawing.Size(64, 20);
             this.lblTXTextColor.TabIndex = 39;
@@ -55898,7 +55898,7 @@ namespace Thetis
             // groupBoxTS52
             // 
             this.groupBoxTS52.Controls.Add(this.panelTS11);
-            this.groupBoxTS52.Location = new System.Drawing.Point(8, 344);
+            this.groupBoxTS52.Location = new System.Drawing.Point(8, 309);
             this.groupBoxTS52.Name = "groupBoxTS52";
             this.groupBoxTS52.Size = new System.Drawing.Size(710, 92);
             this.groupBoxTS52.TabIndex = 99;
@@ -56024,7 +56024,7 @@ namespace Thetis
             // 
             this.groupBoxTS53.Controls.Add(this.panelTS12);
             this.groupBoxTS53.Controls.Add(this.chkPanadpatorGradient_tx);
-            this.groupBoxTS53.Location = new System.Drawing.Point(8, 251);
+            this.groupBoxTS53.Location = new System.Drawing.Point(8, 216);
             this.groupBoxTS53.Name = "groupBoxTS53";
             this.groupBoxTS53.Size = new System.Drawing.Size(710, 92);
             this.groupBoxTS53.TabIndex = 100;
@@ -56482,7 +56482,7 @@ namespace Thetis
             this.groupBoxTS14.Controls.Add(this.tbSignalHistoryAlpha);
             this.groupBoxTS14.Controls.Add(this.clrbtnSignalHistoryColour);
             this.groupBoxTS14.Controls.Add(this.labelTS518);
-            this.groupBoxTS14.Location = new System.Drawing.Point(8, 335);
+            this.groupBoxTS14.Location = new System.Drawing.Point(8, 300);
             this.groupBoxTS14.Name = "groupBoxTS14";
             this.groupBoxTS14.Size = new System.Drawing.Size(324, 67);
             this.groupBoxTS14.TabIndex = 85;
@@ -57210,7 +57210,7 @@ namespace Thetis
             // 
             // ucMeterItemSignalType
             // 
-            this.ucMeterItemSignalType.Location = new System.Drawing.Point(137, 230);
+            this.ucMeterItemSignalType.Location = new System.Drawing.Point(137, 195);
             this.ucMeterItemSignalType.Name = "ucMeterItemSignalType";
             this.ucMeterItemSignalType.SignalType = Thetis.Reading.SIGNAL_STRENGTH;
             this.ucMeterItemSignalType.Size = new System.Drawing.Size(162, 24);
@@ -57366,7 +57366,7 @@ namespace Thetis
             // 
             this.chkMeterItemPeakValue.AutoSize = true;
             this.chkMeterItemPeakValue.Image = null;
-            this.chkMeterItemPeakValue.Location = new System.Drawing.Point(4, 230);
+            this.chkMeterItemPeakValue.Location = new System.Drawing.Point(4, 195);
             this.chkMeterItemPeakValue.Name = "chkMeterItemPeakValue";
             this.chkMeterItemPeakValue.Size = new System.Drawing.Size(81, 17);
             this.chkMeterItemPeakValue.TabIndex = 96;
@@ -57455,7 +57455,7 @@ namespace Thetis
             // 
             this.chkMeterItemPeakHold.AutoSize = true;
             this.chkMeterItemPeakHold.Image = null;
-            this.chkMeterItemPeakHold.Location = new System.Drawing.Point(183, 184);
+            this.chkMeterItemPeakHold.Location = new System.Drawing.Point(183, 149);
             this.chkMeterItemPeakHold.Name = "chkMeterItemPeakHold";
             this.chkMeterItemPeakHold.Size = new System.Drawing.Size(106, 17);
             this.chkMeterItemPeakHold.TabIndex = 3;
@@ -57467,7 +57467,7 @@ namespace Thetis
             // 
             this.chkMeterItemTitle.AutoSize = true;
             this.chkMeterItemTitle.Image = null;
-            this.chkMeterItemTitle.Location = new System.Drawing.Point(4, 207);
+            this.chkMeterItemTitle.Location = new System.Drawing.Point(4, 172);
             this.chkMeterItemTitle.Name = "chkMeterItemTitle";
             this.chkMeterItemTitle.Size = new System.Drawing.Size(76, 17);
             this.chkMeterItemTitle.TabIndex = 95;
@@ -57480,7 +57480,7 @@ namespace Thetis
             // 
             this.chkMeterItemSolid.AutoSize = true;
             this.chkMeterItemSolid.Image = null;
-            this.chkMeterItemSolid.Location = new System.Drawing.Point(4, 184);
+            this.chkMeterItemSolid.Location = new System.Drawing.Point(4, 149);
             this.chkMeterItemSolid.Name = "chkMeterItemSolid";
             this.chkMeterItemSolid.Size = new System.Drawing.Size(49, 17);
             this.chkMeterItemSolid.TabIndex = 115;
@@ -57517,7 +57517,7 @@ namespace Thetis
             this.clrbtnMeterItemPeakValueColour.Color = System.Drawing.Color.Yellow;
             this.clrbtnMeterItemPeakValueColour.ForeColor = System.Drawing.Color.Black;
             this.clrbtnMeterItemPeakValueColour.Image = null;
-            this.clrbtnMeterItemPeakValueColour.Location = new System.Drawing.Point(85, 226);
+            this.clrbtnMeterItemPeakValueColour.Location = new System.Drawing.Point(85, 191);
             this.clrbtnMeterItemPeakValueColour.MoreColors = "More Colors...";
             this.clrbtnMeterItemPeakValueColour.Name = "clrbtnMeterItemPeakValueColour";
             this.clrbtnMeterItemPeakValueColour.Selectable = true;
@@ -57560,7 +57560,7 @@ namespace Thetis
             0,
             0,
             65536});
-            this.nudMeterItemsPowerLimit.Location = new System.Drawing.Point(193, 276);
+            this.nudMeterItemsPowerLimit.Location = new System.Drawing.Point(193, 241);
             this.nudMeterItemsPowerLimit.Maximum = new decimal(new int[] {
             5000,
             0,
@@ -57589,7 +57589,7 @@ namespace Thetis
             this.clrbtnMeterItemPowerScale.Color = System.Drawing.Color.Yellow;
             this.clrbtnMeterItemPowerScale.ForeColor = System.Drawing.Color.Black;
             this.clrbtnMeterItemPowerScale.Image = null;
-            this.clrbtnMeterItemPowerScale.Location = new System.Drawing.Point(249, 275);
+            this.clrbtnMeterItemPowerScale.Location = new System.Drawing.Point(249, 240);
             this.clrbtnMeterItemPowerScale.MoreColors = "More Colors...";
             this.clrbtnMeterItemPowerScale.Name = "clrbtnMeterItemPowerScale";
             this.clrbtnMeterItemPowerScale.Selectable = true;
@@ -57616,7 +57616,7 @@ namespace Thetis
             this.clrbtnMeterItemMeterTitle.Color = System.Drawing.Color.Yellow;
             this.clrbtnMeterItemMeterTitle.ForeColor = System.Drawing.Color.Black;
             this.clrbtnMeterItemMeterTitle.Image = null;
-            this.clrbtnMeterItemMeterTitle.Location = new System.Drawing.Point(85, 203);
+            this.clrbtnMeterItemMeterTitle.Location = new System.Drawing.Point(85, 168);
             this.clrbtnMeterItemMeterTitle.MoreColors = "More Colors...";
             this.clrbtnMeterItemMeterTitle.Name = "clrbtnMeterItemMeterTitle";
             this.clrbtnMeterItemMeterTitle.Selectable = true;
@@ -57657,7 +57657,7 @@ namespace Thetis
             // lblMMPowerLimit
             // 
             this.lblMMPowerLimit.Image = null;
-            this.lblMMPowerLimit.Location = new System.Drawing.Point(143, 278);
+            this.lblMMPowerLimit.Location = new System.Drawing.Point(143, 243);
             this.lblMMPowerLimit.Name = "lblMMPowerLimit";
             this.lblMMPowerLimit.Size = new System.Drawing.Size(44, 16);
             this.lblMMPowerLimit.TabIndex = 113;
@@ -57678,7 +57678,7 @@ namespace Thetis
             // 
             this.lblMMEyeBezelSize.AutoSize = true;
             this.lblMMEyeBezelSize.Image = null;
-            this.lblMMEyeBezelSize.Location = new System.Drawing.Point(1, 277);
+            this.lblMMEyeBezelSize.Location = new System.Drawing.Point(1, 242);
             this.lblMMEyeBezelSize.Name = "lblMMEyeBezelSize";
             this.lblMMEyeBezelSize.Size = new System.Drawing.Size(59, 13);
             this.lblMMEyeBezelSize.TabIndex = 123;
@@ -57688,7 +57688,7 @@ namespace Thetis
             // 
             this.lblMMEyeSize.AutoSize = true;
             this.lblMMEyeSize.Image = null;
-            this.lblMMEyeSize.Location = new System.Drawing.Point(1, 256);
+            this.lblMMEyeSize.Location = new System.Drawing.Point(1, 221);
             this.lblMMEyeSize.Name = "lblMMEyeSize";
             this.lblMMEyeSize.Size = new System.Drawing.Size(51, 13);
             this.lblMMEyeSize.TabIndex = 109;
@@ -57702,7 +57702,7 @@ namespace Thetis
             0,
             0,
             131072});
-            this.nudMeterItemEyeBezelScale.Location = new System.Drawing.Point(69, 276);
+            this.nudMeterItemEyeBezelScale.Location = new System.Drawing.Point(69, 241);
             this.nudMeterItemEyeBezelScale.Maximum = new decimal(new int[] {
             1,
             0,
@@ -57729,7 +57729,7 @@ namespace Thetis
             // 
             this.chkMeterItemDarkMode.AutoSize = true;
             this.chkMeterItemDarkMode.Image = null;
-            this.chkMeterItemDarkMode.Location = new System.Drawing.Point(183, 255);
+            this.chkMeterItemDarkMode.Location = new System.Drawing.Point(183, 220);
             this.chkMeterItemDarkMode.Name = "chkMeterItemDarkMode";
             this.chkMeterItemDarkMode.Size = new System.Drawing.Size(79, 17);
             this.chkMeterItemDarkMode.TabIndex = 112;
@@ -57799,7 +57799,7 @@ namespace Thetis
             0,
             0,
             131072});
-            this.nudMeterItemEyeScale.Location = new System.Drawing.Point(69, 254);
+            this.nudMeterItemEyeScale.Location = new System.Drawing.Point(69, 219);
             this.nudMeterItemEyeScale.Maximum = new decimal(new int[] {
             1,
             0,
@@ -57828,7 +57828,7 @@ namespace Thetis
             this.clrbtnMeterItemPeakHold.Color = System.Drawing.Color.Yellow;
             this.clrbtnMeterItemPeakHold.ForeColor = System.Drawing.Color.Black;
             this.clrbtnMeterItemPeakHold.Image = null;
-            this.clrbtnMeterItemPeakHold.Location = new System.Drawing.Point(191, 203);
+            this.clrbtnMeterItemPeakHold.Location = new System.Drawing.Point(191, 168);
             this.clrbtnMeterItemPeakHold.MoreColors = "More Colors...";
             this.clrbtnMeterItemPeakHold.Name = "clrbtnMeterItemPeakHold";
             this.clrbtnMeterItemPeakHold.Selectable = true;
@@ -58508,7 +58508,7 @@ namespace Thetis
             // picSkinThumbnail
             // 
             this.picSkinThumbnail.BorderStyle = System.Windows.Forms.BorderStyle.Fixed3D;
-            this.picSkinThumbnail.Location = new System.Drawing.Point(199, 189);
+            this.picSkinThumbnail.Location = new System.Drawing.Point(199, 154);
             this.picSkinThumbnail.Name = "picSkinThumbnail";
             this.picSkinThumbnail.Size = new System.Drawing.Size(416, 234);
             this.picSkinThumbnail.TabIndex = 7;
@@ -58632,7 +58632,7 @@ namespace Thetis
             // 
             this.chkLegacyItems_hide_avg_peak.AutoSize = true;
             this.chkLegacyItems_hide_avg_peak.Image = null;
-            this.chkLegacyItems_hide_avg_peak.Location = new System.Drawing.Point(240, 248);
+            this.chkLegacyItems_hide_avg_peak.Location = new System.Drawing.Point(240, 213);
             this.chkLegacyItems_hide_avg_peak.Name = "chkLegacyItems_hide_avg_peak";
             this.chkLegacyItems_hide_avg_peak.Size = new System.Drawing.Size(153, 17);
             this.chkLegacyItems_hide_avg_peak.TabIndex = 100;
@@ -58644,7 +58644,7 @@ namespace Thetis
             // 
             this.chkLegacyItems_hide_mic_comp.AutoSize = true;
             this.chkLegacyItems_hide_mic_comp.Image = null;
-            this.chkLegacyItems_hide_mic_comp.Location = new System.Drawing.Point(240, 225);
+            this.chkLegacyItems_hide_mic_comp.Location = new System.Drawing.Point(240, 190);
             this.chkLegacyItems_hide_mic_comp.Name = "chkLegacyItems_hide_mic_comp";
             this.chkLegacyItems_hide_mic_comp.Size = new System.Drawing.Size(259, 17);
             this.chkLegacyItems_hide_mic_comp.TabIndex = 99;
@@ -58656,7 +58656,7 @@ namespace Thetis
             // 
             this.chkLegacyItems_hide_noise_mnf.AutoSize = true;
             this.chkLegacyItems_hide_noise_mnf.Image = null;
-            this.chkLegacyItems_hide_noise_mnf.Location = new System.Drawing.Point(240, 202);
+            this.chkLegacyItems_hide_noise_mnf.Location = new System.Drawing.Point(240, 167);
             this.chkLegacyItems_hide_noise_mnf.Name = "chkLegacyItems_hide_noise_mnf";
             this.chkLegacyItems_hide_noise_mnf.Size = new System.Drawing.Size(228, 17);
             this.chkLegacyItems_hide_noise_mnf.TabIndex = 98;
@@ -58704,7 +58704,7 @@ namespace Thetis
             // 
             this.chkLegacyItems_expand_spectral_top.AutoSize = true;
             this.chkLegacyItems_expand_spectral_top.Image = null;
-            this.chkLegacyItems_expand_spectral_top.Location = new System.Drawing.Point(19, 232);
+            this.chkLegacyItems_expand_spectral_top.Location = new System.Drawing.Point(19, 197);
             this.chkLegacyItems_expand_spectral_top.Name = "chkLegacyItems_expand_spectral_top";
             this.chkLegacyItems_expand_spectral_top.Size = new System.Drawing.Size(156, 17);
             this.chkLegacyItems_expand_spectral_top.TabIndex = 94;
@@ -58752,7 +58752,7 @@ namespace Thetis
             // 
             this.chkLegacyItems_expand_spectral.AutoSize = true;
             this.chkLegacyItems_expand_spectral.Image = null;
-            this.chkLegacyItems_expand_spectral.Location = new System.Drawing.Point(19, 209);
+            this.chkLegacyItems_expand_spectral.Location = new System.Drawing.Point(19, 174);
             this.chkLegacyItems_expand_spectral.Name = "chkLegacyItems_expand_spectral";
             this.chkLegacyItems_expand_spectral.Size = new System.Drawing.Size(183, 17);
             this.chkLegacyItems_expand_spectral.TabIndex = 90;
@@ -58820,7 +58820,7 @@ namespace Thetis
             this.grpKBPTT.Controls.Add(this.labelTS390);
             this.grpKBPTT.Controls.Add(this.comboKBPTTTx);
             this.grpKBPTT.Controls.Add(this.comboKBPTTRx);
-            this.grpKBPTT.Location = new System.Drawing.Point(264, 227);
+            this.grpKBPTT.Location = new System.Drawing.Point(264, 192);
             this.grpKBPTT.Name = "grpKBPTT";
             this.grpKBPTT.Size = new System.Drawing.Size(112, 72);
             this.grpKBPTT.TabIndex = 43;
@@ -58954,7 +58954,7 @@ namespace Thetis
             this.grpKBXIT.Controls.Add(this.lblKBXITDown);
             this.grpKBXIT.Controls.Add(this.comboKBXITUp);
             this.grpKBXIT.Controls.Add(this.comboKBXITDown);
-            this.grpKBXIT.Location = new System.Drawing.Point(136, 227);
+            this.grpKBXIT.Location = new System.Drawing.Point(136, 192);
             this.grpKBXIT.Name = "grpKBXIT";
             this.grpKBXIT.Size = new System.Drawing.Size(112, 72);
             this.grpKBXIT.TabIndex = 16;
@@ -59009,7 +59009,7 @@ namespace Thetis
             this.grpKBRIT.Controls.Add(this.lblKBRITDown);
             this.grpKBRIT.Controls.Add(this.comboKBRITUp);
             this.grpKBRIT.Controls.Add(this.comboKBRITDown);
-            this.grpKBRIT.Location = new System.Drawing.Point(8, 227);
+            this.grpKBRIT.Location = new System.Drawing.Point(8, 192);
             this.grpKBRIT.Name = "grpKBRIT";
             this.grpKBRIT.Size = new System.Drawing.Size(112, 72);
             this.grpKBRIT.TabIndex = 15;
@@ -59550,7 +59550,7 @@ namespace Thetis
             this.grpKBCW.Controls.Add(this.lblKBCWDash);
             this.grpKBCW.Controls.Add(this.comboKBCWDot);
             this.grpKBCW.Controls.Add(this.comboKBCWDash);
-            this.grpKBCW.Location = new System.Drawing.Point(8, 305);
+            this.grpKBCW.Location = new System.Drawing.Point(8, 270);
             this.grpKBCW.Name = "grpKBCW";
             this.grpKBCW.Size = new System.Drawing.Size(112, 72);
             this.grpKBCW.TabIndex = 13;
@@ -59648,7 +59648,7 @@ namespace Thetis
             // txtCAT1
             // 
             this.txtCAT1.BackColor = System.Drawing.SystemColors.Window;
-            this.txtCAT1.Location = new System.Drawing.Point(14, 272);
+            this.txtCAT1.Location = new System.Drawing.Point(14, 237);
             this.txtCAT1.Multiline = true;
             this.txtCAT1.Name = "txtCAT1";
             this.txtCAT1.Size = new System.Drawing.Size(160, 40);
@@ -59678,7 +59678,7 @@ namespace Thetis
             // txtCAT2
             // 
             this.txtCAT2.BackColor = System.Drawing.SystemColors.Window;
-            this.txtCAT2.Location = new System.Drawing.Point(180, 272);
+            this.txtCAT2.Location = new System.Drawing.Point(180, 237);
             this.txtCAT2.Multiline = true;
             this.txtCAT2.Name = "txtCAT2";
             this.txtCAT2.Size = new System.Drawing.Size(160, 40);
@@ -59692,7 +59692,7 @@ namespace Thetis
             this.grpPTTBitBang.Controls.Add(this.chkCATPTT_RTS);
             this.grpPTTBitBang.Controls.Add(this.chkCATPTT_DTR);
             this.grpPTTBitBang.Controls.Add(this.chkCATPTTEnabled);
-            this.grpPTTBitBang.Location = new System.Drawing.Point(12, 324);
+            this.grpPTTBitBang.Location = new System.Drawing.Point(12, 289);
             this.grpPTTBitBang.Name = "grpPTTBitBang";
             this.grpPTTBitBang.Size = new System.Drawing.Size(160, 112);
             this.grpPTTBitBang.TabIndex = 91;
@@ -59847,7 +59847,7 @@ namespace Thetis
             // 
             this.lblCAT4Data.AutoSize = true;
             this.lblCAT4Data.Image = null;
-            this.lblCAT4Data.Location = new System.Drawing.Point(24, 182);
+            this.lblCAT4Data.Location = new System.Drawing.Point(24, 147);
             this.lblCAT4Data.Name = "lblCAT4Data";
             this.lblCAT4Data.Size = new System.Drawing.Size(30, 13);
             this.lblCAT4Data.TabIndex = 92;
@@ -59857,7 +59857,7 @@ namespace Thetis
             // 
             this.lblCAT4Stop.AutoSize = true;
             this.lblCAT4Stop.Image = null;
-            this.lblCAT4Stop.Location = new System.Drawing.Point(24, 214);
+            this.lblCAT4Stop.Location = new System.Drawing.Point(24, 179);
             this.lblCAT4Stop.Name = "lblCAT4Stop";
             this.lblCAT4Stop.Size = new System.Drawing.Size(29, 13);
             this.lblCAT4Stop.TabIndex = 92;
@@ -59901,7 +59901,7 @@ namespace Thetis
             "1",
             "1.5",
             "2"});
-            this.comboCAT4stopbits.Location = new System.Drawing.Point(72, 211);
+            this.comboCAT4stopbits.Location = new System.Drawing.Point(72, 176);
             this.comboCAT4stopbits.Name = "comboCAT4stopbits";
             this.comboCAT4stopbits.Size = new System.Drawing.Size(72, 21);
             this.comboCAT4stopbits.TabIndex = 94;
@@ -60003,7 +60003,7 @@ namespace Thetis
             // 
             this.lblCAT3Data.AutoSize = true;
             this.lblCAT3Data.Image = null;
-            this.lblCAT3Data.Location = new System.Drawing.Point(24, 182);
+            this.lblCAT3Data.Location = new System.Drawing.Point(24, 147);
             this.lblCAT3Data.Name = "lblCAT3Data";
             this.lblCAT3Data.Size = new System.Drawing.Size(30, 13);
             this.lblCAT3Data.TabIndex = 92;
@@ -60013,7 +60013,7 @@ namespace Thetis
             // 
             this.lblCAT3Stop.AutoSize = true;
             this.lblCAT3Stop.Image = null;
-            this.lblCAT3Stop.Location = new System.Drawing.Point(25, 214);
+            this.lblCAT3Stop.Location = new System.Drawing.Point(25, 179);
             this.lblCAT3Stop.Name = "lblCAT3Stop";
             this.lblCAT3Stop.Size = new System.Drawing.Size(29, 13);
             this.lblCAT3Stop.TabIndex = 92;
@@ -60057,7 +60057,7 @@ namespace Thetis
             "1",
             "1.5",
             "2"});
-            this.comboCAT3stopbits.Location = new System.Drawing.Point(72, 211);
+            this.comboCAT3stopbits.Location = new System.Drawing.Point(72, 176);
             this.comboCAT3stopbits.Name = "comboCAT3stopbits";
             this.comboCAT3stopbits.Size = new System.Drawing.Size(72, 21);
             this.comboCAT3stopbits.TabIndex = 94;
@@ -60169,7 +60169,7 @@ namespace Thetis
             // 
             this.lblCAT2Stop.AutoSize = true;
             this.lblCAT2Stop.Image = null;
-            this.lblCAT2Stop.Location = new System.Drawing.Point(24, 214);
+            this.lblCAT2Stop.Location = new System.Drawing.Point(24, 179);
             this.lblCAT2Stop.Name = "lblCAT2Stop";
             this.lblCAT2Stop.Size = new System.Drawing.Size(29, 13);
             this.lblCAT2Stop.TabIndex = 92;
@@ -60213,7 +60213,7 @@ namespace Thetis
             "1",
             "1.5",
             "2"});
-            this.comboCAT2stopbits.Location = new System.Drawing.Point(72, 211);
+            this.comboCAT2stopbits.Location = new System.Drawing.Point(72, 176);
             this.comboCAT2stopbits.Name = "comboCAT2stopbits";
             this.comboCAT2stopbits.Size = new System.Drawing.Size(72, 21);
             this.comboCAT2stopbits.TabIndex = 94;
@@ -60329,7 +60329,7 @@ namespace Thetis
             // 
             this.lblCATData.AutoSize = true;
             this.lblCATData.Image = null;
-            this.lblCATData.Location = new System.Drawing.Point(24, 182);
+            this.lblCATData.Location = new System.Drawing.Point(24, 147);
             this.lblCATData.Name = "lblCATData";
             this.lblCATData.Size = new System.Drawing.Size(30, 13);
             this.lblCATData.TabIndex = 92;
@@ -60339,7 +60339,7 @@ namespace Thetis
             // 
             this.lblCATStop.AutoSize = true;
             this.lblCATStop.Image = null;
-            this.lblCATStop.Location = new System.Drawing.Point(24, 214);
+            this.lblCATStop.Location = new System.Drawing.Point(24, 179);
             this.lblCATStop.Name = "lblCATStop";
             this.lblCATStop.Size = new System.Drawing.Size(29, 13);
             this.lblCATStop.TabIndex = 92;
@@ -60383,7 +60383,7 @@ namespace Thetis
             "1",
             "1.5",
             "2"});
-            this.comboCATstopbits.Location = new System.Drawing.Point(72, 211);
+            this.comboCATstopbits.Location = new System.Drawing.Point(72, 176);
             this.comboCATstopbits.Name = "comboCATstopbits";
             this.comboCATstopbits.Size = new System.Drawing.Size(72, 21);
             this.comboCATstopbits.TabIndex = 94;
@@ -60451,7 +60451,7 @@ namespace Thetis
             // tbTCISpotBackPanel_alpha
             // 
             this.tbTCISpotBackPanel_alpha.AutoSize = false;
-            this.tbTCISpotBackPanel_alpha.Location = new System.Drawing.Point(166, 305);
+            this.tbTCISpotBackPanel_alpha.Location = new System.Drawing.Point(166, 270);
             this.tbTCISpotBackPanel_alpha.Maximum = 255;
             this.tbTCISpotBackPanel_alpha.Name = "tbTCISpotBackPanel_alpha";
             this.tbTCISpotBackPanel_alpha.Size = new System.Drawing.Size(66, 18);
@@ -60465,7 +60465,7 @@ namespace Thetis
             // 
             this.labelTS662.AutoSize = true;
             this.labelTS662.Image = null;
-            this.labelTS662.Location = new System.Drawing.Point(40, 308);
+            this.labelTS662.Location = new System.Drawing.Point(40, 273);
             this.labelTS662.Name = "labelTS662";
             this.labelTS662.Size = new System.Drawing.Size(120, 13);
             this.labelTS662.TabIndex = 117;
@@ -60477,7 +60477,7 @@ namespace Thetis
             this.chkTCI_spot_flags.Checked = true;
             this.chkTCI_spot_flags.CheckState = System.Windows.Forms.CheckState.Checked;
             this.chkTCI_spot_flags.Image = null;
-            this.chkTCI_spot_flags.Location = new System.Drawing.Point(316, 241);
+            this.chkTCI_spot_flags.Location = new System.Drawing.Point(316, 206);
             this.chkTCI_spot_flags.Name = "chkTCI_spot_flags";
             this.chkTCI_spot_flags.Size = new System.Drawing.Size(51, 17);
             this.chkTCI_spot_flags.TabIndex = 116;
@@ -60502,7 +60502,7 @@ namespace Thetis
             this.lblToggleToUseTCI.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblToggleToUseTCI.ForeColor = System.Drawing.Color.Red;
             this.lblToggleToUseTCI.Image = null;
-            this.lblToggleToUseTCI.Location = new System.Drawing.Point(253, 392);
+            this.lblToggleToUseTCI.Location = new System.Drawing.Point(253, 357);
             this.lblToggleToUseTCI.Name = "lblToggleToUseTCI";
             this.lblToggleToUseTCI.Size = new System.Drawing.Size(81, 26);
             this.lblToggleToUseTCI.TabIndex = 15;
@@ -60514,7 +60514,7 @@ namespace Thetis
             this.chkTCIServerListening.AutoSize = true;
             this.chkTCIServerListening.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.chkTCIServerListening.Image = null;
-            this.chkTCIServerListening.Location = new System.Drawing.Point(22, 400);
+            this.chkTCIServerListening.Location = new System.Drawing.Point(22, 365);
             this.chkTCIServerListening.Name = "chkTCIServerListening";
             this.chkTCIServerListening.Size = new System.Drawing.Size(138, 17);
             this.chkTCIServerListening.TabIndex = 13;
@@ -60526,7 +60526,7 @@ namespace Thetis
             // btnShowLog
             // 
             this.btnShowLog.Image = null;
-            this.btnShowLog.Location = new System.Drawing.Point(166, 394);
+            this.btnShowLog.Location = new System.Drawing.Point(166, 359);
             this.btnShowLog.Name = "btnShowLog";
             this.btnShowLog.Selectable = true;
             this.btnShowLog.Size = new System.Drawing.Size(82, 26);
@@ -60543,7 +60543,7 @@ namespace Thetis
             this.panelTS13.Controls.Add(this.labelTS644);
             this.panelTS13.Controls.Add(this.radTCI_spot_force_cwl);
             this.panelTS13.Controls.Add(this.radTCI_spot_force_cwu);
-            this.panelTS13.Location = new System.Drawing.Point(22, 351);
+            this.panelTS13.Location = new System.Drawing.Point(22, 316);
             this.panelTS13.Name = "panelTS13";
             this.panelTS13.Size = new System.Drawing.Size(271, 40);
             this.panelTS13.TabIndex = 112;
@@ -60607,7 +60607,7 @@ namespace Thetis
             // 
             this.chkOverrideSpotFlashColour.AutoSize = true;
             this.chkOverrideSpotFlashColour.Image = null;
-            this.chkOverrideSpotFlashColour.Location = new System.Drawing.Point(308, 286);
+            this.chkOverrideSpotFlashColour.Location = new System.Drawing.Point(308, 251);
             this.chkOverrideSpotFlashColour.Name = "chkOverrideSpotFlashColour";
             this.chkOverrideSpotFlashColour.Size = new System.Drawing.Size(15, 14);
             this.chkOverrideSpotFlashColour.TabIndex = 112;
@@ -60633,7 +60633,7 @@ namespace Thetis
             // 
             this.chkFlashNewTCISpots.AutoSize = true;
             this.chkFlashNewTCISpots.Image = null;
-            this.chkFlashNewTCISpots.Location = new System.Drawing.Point(221, 285);
+            this.chkFlashNewTCISpots.Location = new System.Drawing.Point(221, 250);
             this.chkFlashNewTCISpots.Name = "chkFlashNewTCISpots";
             this.chkFlashNewTCISpots.Size = new System.Drawing.Size(74, 17);
             this.chkFlashNewTCISpots.TabIndex = 103;
@@ -60645,7 +60645,7 @@ namespace Thetis
             // btnClearTCISpotsSWL
             // 
             this.btnClearTCISpotsSWL.Image = null;
-            this.btnClearTCISpotsSWL.Location = new System.Drawing.Point(254, 241);
+            this.btnClearTCISpotsSWL.Location = new System.Drawing.Point(254, 206);
             this.btnClearTCISpotsSWL.Name = "btnClearTCISpotsSWL";
             this.btnClearTCISpotsSWL.Selectable = true;
             this.btnClearTCISpotsSWL.Size = new System.Drawing.Size(56, 39);
@@ -60672,7 +60672,7 @@ namespace Thetis
             // 
             this.chkCWbecomesCWUabove10mhz.AutoSize = true;
             this.chkCWbecomesCWUabove10mhz.Image = null;
-            this.chkCWbecomesCWUabove10mhz.Location = new System.Drawing.Point(22, 197);
+            this.chkCWbecomesCWUabove10mhz.Location = new System.Drawing.Point(22, 162);
             this.chkCWbecomesCWUabove10mhz.Name = "chkCWbecomesCWUabove10mhz";
             this.chkCWbecomesCWUabove10mhz.Size = new System.Drawing.Size(235, 17);
             this.chkCWbecomesCWUabove10mhz.TabIndex = 100;
@@ -60684,7 +60684,7 @@ namespace Thetis
             // btnClearTCISpots
             // 
             this.btnClearTCISpots.Image = null;
-            this.btnClearTCISpots.Location = new System.Drawing.Point(184, 241);
+            this.btnClearTCISpots.Location = new System.Drawing.Point(184, 206);
             this.btnClearTCISpots.Name = "btnClearTCISpots";
             this.btnClearTCISpots.Selectable = true;
             this.btnClearTCISpots.Size = new System.Drawing.Size(68, 39);
@@ -60699,7 +60699,7 @@ namespace Thetis
             this.chkEmulateExpertSDR3Protocol.Checked = true;
             this.chkEmulateExpertSDR3Protocol.CheckState = System.Windows.Forms.CheckState.Checked;
             this.chkEmulateExpertSDR3Protocol.Image = null;
-            this.chkEmulateExpertSDR3Protocol.Location = new System.Drawing.Point(22, 218);
+            this.chkEmulateExpertSDR3Protocol.Location = new System.Drawing.Point(22, 183);
             this.chkEmulateExpertSDR3Protocol.Name = "chkEmulateExpertSDR3Protocol";
             this.chkEmulateExpertSDR3Protocol.Size = new System.Drawing.Size(167, 17);
             this.chkEmulateExpertSDR3Protocol.TabIndex = 72;
@@ -60712,7 +60712,7 @@ namespace Thetis
             // 
             this.chkEmulateSunSDR2Pro.AutoSize = true;
             this.chkEmulateSunSDR2Pro.Image = null;
-            this.chkEmulateSunSDR2Pro.Location = new System.Drawing.Point(199, 218);
+            this.chkEmulateSunSDR2Pro.Location = new System.Drawing.Point(199, 183);
             this.chkEmulateSunSDR2Pro.Name = "chkEmulateSunSDR2Pro";
             this.chkEmulateSunSDR2Pro.Size = new System.Drawing.Size(166, 17);
             this.chkEmulateSunSDR2Pro.TabIndex = 71;
@@ -60752,7 +60752,7 @@ namespace Thetis
             this.clrbtnOwnCallApearance.Automatic = "Automatic";
             this.clrbtnOwnCallApearance.Color = System.Drawing.Color.Yellow;
             this.clrbtnOwnCallApearance.Image = null;
-            this.clrbtnOwnCallApearance.Location = new System.Drawing.Point(294, 325);
+            this.clrbtnOwnCallApearance.Location = new System.Drawing.Point(294, 290);
             this.clrbtnOwnCallApearance.MoreColors = "More Colors...";
             this.clrbtnOwnCallApearance.Name = "clrbtnOwnCallApearance";
             this.clrbtnOwnCallApearance.Selectable = true;
@@ -60763,7 +60763,7 @@ namespace Thetis
             // 
             // txtOwnCallsign
             // 
-            this.txtOwnCallsign.Location = new System.Drawing.Point(184, 326);
+            this.txtOwnCallsign.Location = new System.Drawing.Point(184, 291);
             this.txtOwnCallsign.Name = "txtOwnCallsign";
             this.txtOwnCallsign.Size = new System.Drawing.Size(100, 20);
             this.txtOwnCallsign.TabIndex = 28;
@@ -60774,7 +60774,7 @@ namespace Thetis
             // 
             this.chkSpotOwnCallAppearance.AutoSize = true;
             this.chkSpotOwnCallAppearance.Image = null;
-            this.chkSpotOwnCallAppearance.Location = new System.Drawing.Point(22, 328);
+            this.chkSpotOwnCallAppearance.Location = new System.Drawing.Point(22, 293);
             this.chkSpotOwnCallAppearance.Name = "chkSpotOwnCallAppearance";
             this.chkSpotOwnCallAppearance.Size = new System.Drawing.Size(129, 17);
             this.chkSpotOwnCallAppearance.TabIndex = 27;
@@ -60787,7 +60787,7 @@ namespace Thetis
             // 
             this.chkShowTCISpots.AutoSize = true;
             this.chkShowTCISpots.Image = null;
-            this.chkShowTCISpots.Location = new System.Drawing.Point(22, 241);
+            this.chkShowTCISpots.Location = new System.Drawing.Point(22, 206);
             this.chkShowTCISpots.Name = "chkShowTCISpots";
             this.chkShowTCISpots.Size = new System.Drawing.Size(103, 17);
             this.chkShowTCISpots.TabIndex = 26;
@@ -60800,7 +60800,7 @@ namespace Thetis
             // 
             this.labelTS615.AutoSize = true;
             this.labelTS615.Image = null;
-            this.labelTS615.Location = new System.Drawing.Point(183, 285);
+            this.labelTS615.Location = new System.Drawing.Point(183, 250);
             this.labelTS615.Name = "labelTS615";
             this.labelTS615.Size = new System.Drawing.Size(28, 13);
             this.labelTS615.TabIndex = 25;
@@ -60813,7 +60813,7 @@ namespace Thetis
             0,
             0,
             0});
-            this.udTCISpotLifetime.Location = new System.Drawing.Point(117, 283);
+            this.udTCISpotLifetime.Location = new System.Drawing.Point(117, 248);
             this.udTCISpotLifetime.Maximum = new decimal(new int[] {
             1440,
             0,
@@ -60842,7 +60842,7 @@ namespace Thetis
             0,
             0,
             0});
-            this.udMaxTCISpots.Location = new System.Drawing.Point(117, 260);
+            this.udMaxTCISpots.Location = new System.Drawing.Point(117, 225);
             this.udMaxTCISpots.Maximum = new decimal(new int[] {
             1000,
             0,
@@ -60868,7 +60868,7 @@ namespace Thetis
             // 
             this.labelTS614.AutoSize = true;
             this.labelTS614.Image = null;
-            this.labelTS614.Location = new System.Drawing.Point(37, 285);
+            this.labelTS614.Location = new System.Drawing.Point(37, 250);
             this.labelTS614.Name = "labelTS614";
             this.labelTS614.Size = new System.Drawing.Size(74, 13);
             this.labelTS614.TabIndex = 22;
@@ -60878,7 +60878,7 @@ namespace Thetis
             // 
             this.labelTS613.AutoSize = true;
             this.labelTS613.Image = null;
-            this.labelTS613.Location = new System.Drawing.Point(37, 262);
+            this.labelTS613.Location = new System.Drawing.Point(37, 227);
             this.labelTS613.Name = "labelTS613";
             this.labelTS613.Size = new System.Drawing.Size(63, 13);
             this.labelTS613.TabIndex = 21;
@@ -61485,7 +61485,7 @@ namespace Thetis
             // 
             this.chkMidiControlIDincludesStatus.AutoSize = true;
             this.chkMidiControlIDincludesStatus.Image = null;
-            this.chkMidiControlIDincludesStatus.Location = new System.Drawing.Point(179, 188);
+            this.chkMidiControlIDincludesStatus.Location = new System.Drawing.Point(179, 153);
             this.chkMidiControlIDincludesStatus.Name = "chkMidiControlIDincludesStatus";
             this.chkMidiControlIDincludesStatus.Size = new System.Drawing.Size(114, 17);
             this.chkMidiControlIDincludesStatus.TabIndex = 115;
@@ -62225,7 +62225,7 @@ namespace Thetis
             // 
             this.chkAndrG2Panel.AutoSize = true;
             this.chkAndrG2Panel.Image = null;
-            this.chkAndrG2Panel.Location = new System.Drawing.Point(16, 212);
+            this.chkAndrG2Panel.Location = new System.Drawing.Point(16, 177);
             this.chkAndrG2Panel.Name = "chkAndrG2Panel";
             this.chkAndrG2Panel.Size = new System.Drawing.Size(106, 17);
             this.chkAndrG2Panel.TabIndex = 8;
@@ -62237,7 +62237,7 @@ namespace Thetis
             // 
             this.chkAndrStickyMenus.AutoSize = true;
             this.chkAndrStickyMenus.Image = null;
-            this.chkAndrStickyMenus.Location = new System.Drawing.Point(16, 189);
+            this.chkAndrStickyMenus.Location = new System.Drawing.Point(16, 154);
             this.chkAndrStickyMenus.Name = "chkAndrStickyMenus";
             this.chkAndrStickyMenus.Size = new System.Drawing.Size(104, 17);
             this.chkAndrStickyMenus.TabIndex = 6;
@@ -62341,7 +62341,7 @@ namespace Thetis
             // lblAndromedaVersion
             // 
             this.lblAndromedaVersion.Image = null;
-            this.lblAndromedaVersion.Location = new System.Drawing.Point(6, 187);
+            this.lblAndromedaVersion.Location = new System.Drawing.Point(6, 152);
             this.lblAndromedaVersion.Name = "lblAndromedaVersion";
             this.lblAndromedaVersion.Size = new System.Drawing.Size(221, 16);
             this.lblAndromedaVersion.TabIndex = 99;
@@ -62421,7 +62421,7 @@ namespace Thetis
             // btnMMIO_network_add_serial
             // 
             this.btnMMIO_network_add_serial.Image = null;
-            this.btnMMIO_network_add_serial.Location = new System.Drawing.Point(11, 310);
+            this.btnMMIO_network_add_serial.Location = new System.Drawing.Point(11, 275);
             this.btnMMIO_network_add_serial.Name = "btnMMIO_network_add_serial";
             this.btnMMIO_network_add_serial.Selectable = true;
             this.btnMMIO_network_add_serial.Size = new System.Drawing.Size(120, 23);
@@ -62434,7 +62434,7 @@ namespace Thetis
             // 
             this.buttonTS3.Enabled = false;
             this.buttonTS3.Image = null;
-            this.buttonTS3.Location = new System.Drawing.Point(11, 281);
+            this.buttonTS3.Location = new System.Drawing.Point(11, 246);
             this.buttonTS3.Name = "buttonTS3";
             this.buttonTS3.Selectable = true;
             this.buttonTS3.Size = new System.Drawing.Size(120, 23);
@@ -62445,7 +62445,7 @@ namespace Thetis
             // btnMMIO_network_add_tcpip_client
             // 
             this.btnMMIO_network_add_tcpip_client.Image = null;
-            this.btnMMIO_network_add_tcpip_client.Location = new System.Drawing.Point(11, 252);
+            this.btnMMIO_network_add_tcpip_client.Location = new System.Drawing.Point(11, 217);
             this.btnMMIO_network_add_tcpip_client.Name = "btnMMIO_network_add_tcpip_client";
             this.btnMMIO_network_add_tcpip_client.Selectable = true;
             this.btnMMIO_network_add_tcpip_client.Size = new System.Drawing.Size(120, 23);
@@ -62457,7 +62457,7 @@ namespace Thetis
             // btnMMIO_network_delete
             // 
             this.btnMMIO_network_delete.Image = global::Thetis.Properties.Resources.trash_black;
-            this.btnMMIO_network_delete.Location = new System.Drawing.Point(137, 194);
+            this.btnMMIO_network_delete.Location = new System.Drawing.Point(137, 159);
             this.btnMMIO_network_delete.Name = "btnMMIO_network_delete";
             this.btnMMIO_network_delete.Selectable = true;
             this.btnMMIO_network_delete.Size = new System.Drawing.Size(29, 52);
@@ -62536,7 +62536,7 @@ namespace Thetis
             // btnMMIO_network_udp_endpoint_ip_port
             // 
             this.btnMMIO_network_udp_endpoint_ip_port.Image = null;
-            this.btnMMIO_network_udp_endpoint_ip_port.Location = new System.Drawing.Point(240, 291);
+            this.btnMMIO_network_udp_endpoint_ip_port.Location = new System.Drawing.Point(240, 256);
             this.btnMMIO_network_udp_endpoint_ip_port.Name = "btnMMIO_network_udp_endpoint_ip_port";
             this.btnMMIO_network_udp_endpoint_ip_port.Selectable = true;
             this.btnMMIO_network_udp_endpoint_ip_port.Size = new System.Drawing.Size(42, 26);
@@ -62550,7 +62550,7 @@ namespace Thetis
             // 
             this.lblMMIO_network_udp_endpoint_ip_port.AutoSize = true;
             this.lblMMIO_network_udp_endpoint_ip_port.Image = null;
-            this.lblMMIO_network_udp_endpoint_ip_port.Location = new System.Drawing.Point(2, 297);
+            this.lblMMIO_network_udp_endpoint_ip_port.Location = new System.Drawing.Point(2, 262);
             this.lblMMIO_network_udp_endpoint_ip_port.Name = "lblMMIO_network_udp_endpoint_ip_port";
             this.lblMMIO_network_udp_endpoint_ip_port.Size = new System.Drawing.Size(110, 13);
             this.lblMMIO_network_udp_endpoint_ip_port.TabIndex = 130;
@@ -62558,7 +62558,7 @@ namespace Thetis
             // 
             // txtMMIO_network_udp_endpoint_ip_port
             // 
-            this.txtMMIO_network_udp_endpoint_ip_port.Location = new System.Drawing.Point(112, 293);
+            this.txtMMIO_network_udp_endpoint_ip_port.Location = new System.Drawing.Point(112, 258);
             this.txtMMIO_network_udp_endpoint_ip_port.Name = "txtMMIO_network_udp_endpoint_ip_port";
             this.txtMMIO_network_udp_endpoint_ip_port.Size = new System.Drawing.Size(122, 20);
             this.txtMMIO_network_udp_endpoint_ip_port.TabIndex = 129;
@@ -62570,7 +62570,7 @@ namespace Thetis
             // 
             // txtMMIO_network_terminator_out_custom
             // 
-            this.txtMMIO_network_terminator_out_custom.Location = new System.Drawing.Point(212, 264);
+            this.txtMMIO_network_terminator_out_custom.Location = new System.Drawing.Point(212, 229);
             this.txtMMIO_network_terminator_out_custom.MaxLength = 20;
             this.txtMMIO_network_terminator_out_custom.Name = "txtMMIO_network_terminator_out_custom";
             this.txtMMIO_network_terminator_out_custom.Size = new System.Drawing.Size(43, 20);
@@ -62580,7 +62580,7 @@ namespace Thetis
             // 
             // txtMMIO_network_terminator_in_custom
             // 
-            this.txtMMIO_network_terminator_in_custom.Location = new System.Drawing.Point(212, 205);
+            this.txtMMIO_network_terminator_in_custom.Location = new System.Drawing.Point(212, 170);
             this.txtMMIO_network_terminator_in_custom.MaxLength = 20;
             this.txtMMIO_network_terminator_in_custom.Name = "txtMMIO_network_terminator_in_custom";
             this.txtMMIO_network_terminator_in_custom.Size = new System.Drawing.Size(43, 20);
@@ -62592,7 +62592,7 @@ namespace Thetis
             // 
             this.lblMMIO_network_terminator_out.AutoSize = true;
             this.lblMMIO_network_terminator_out.Image = null;
-            this.lblMMIO_network_terminator_out.Location = new System.Drawing.Point(3, 267);
+            this.lblMMIO_network_terminator_out.Location = new System.Drawing.Point(3, 232);
             this.lblMMIO_network_terminator_out.Name = "lblMMIO_network_terminator_out";
             this.lblMMIO_network_terminator_out.Size = new System.Drawing.Size(84, 13);
             this.lblMMIO_network_terminator_out.TabIndex = 126;
@@ -62609,7 +62609,7 @@ namespace Thetis
             "LF",
             "CRLF",
             "CUSTOM"});
-            this.comboMMIO_network_terminator_out.Location = new System.Drawing.Point(89, 264);
+            this.comboMMIO_network_terminator_out.Location = new System.Drawing.Point(89, 229);
             this.comboMMIO_network_terminator_out.Name = "comboMMIO_network_terminator_out";
             this.comboMMIO_network_terminator_out.Size = new System.Drawing.Size(117, 21);
             this.comboMMIO_network_terminator_out.TabIndex = 125;
@@ -62619,7 +62619,7 @@ namespace Thetis
             // 
             this.lblMMIO_network_format_out.AutoSize = true;
             this.lblMMIO_network_format_out.Image = null;
-            this.lblMMIO_network_format_out.Location = new System.Drawing.Point(3, 238);
+            this.lblMMIO_network_format_out.Location = new System.Drawing.Point(3, 203);
             this.lblMMIO_network_format_out.Name = "lblMMIO_network_format_out";
             this.lblMMIO_network_format_out.Size = new System.Drawing.Size(66, 13);
             this.lblMMIO_network_format_out.TabIndex = 124;
@@ -62634,7 +62634,7 @@ namespace Thetis
             "JSON",
             "XML",
             "RAW"});
-            this.comboMMIO_network_format_out.Location = new System.Drawing.Point(71, 235);
+            this.comboMMIO_network_format_out.Location = new System.Drawing.Point(71, 200);
             this.comboMMIO_network_format_out.Name = "comboMMIO_network_format_out";
             this.comboMMIO_network_format_out.Size = new System.Drawing.Size(135, 21);
             this.comboMMIO_network_format_out.TabIndex = 123;
@@ -62644,7 +62644,7 @@ namespace Thetis
             // 
             this.lblMMIO_network_terminator_in.AutoSize = true;
             this.lblMMIO_network_terminator_in.Image = null;
-            this.lblMMIO_network_terminator_in.Location = new System.Drawing.Point(9, 208);
+            this.lblMMIO_network_terminator_in.Location = new System.Drawing.Point(9, 173);
             this.lblMMIO_network_terminator_in.Name = "lblMMIO_network_terminator_in";
             this.lblMMIO_network_terminator_in.Size = new System.Drawing.Size(77, 13);
             this.lblMMIO_network_terminator_in.TabIndex = 122;
@@ -62661,7 +62661,7 @@ namespace Thetis
             "LF",
             "CRLF",
             "CUSTOM"});
-            this.comboMMIO_network_terminator_in.Location = new System.Drawing.Point(89, 204);
+            this.comboMMIO_network_terminator_in.Location = new System.Drawing.Point(89, 169);
             this.comboMMIO_network_terminator_in.Name = "comboMMIO_network_terminator_in";
             this.comboMMIO_network_terminator_in.Size = new System.Drawing.Size(117, 21);
             this.comboMMIO_network_terminator_in.TabIndex = 121;
@@ -62670,7 +62670,7 @@ namespace Thetis
             // btnMMIO_network_copyvariable_clipboard
             // 
             this.btnMMIO_network_copyvariable_clipboard.Image = global::Thetis.Properties.Resources.copy;
-            this.btnMMIO_network_copyvariable_clipboard.Location = new System.Drawing.Point(288, 316);
+            this.btnMMIO_network_copyvariable_clipboard.Location = new System.Drawing.Point(288, 281);
             this.btnMMIO_network_copyvariable_clipboard.Name = "btnMMIO_network_copyvariable_clipboard";
             this.btnMMIO_network_copyvariable_clipboard.Selectable = true;
             this.btnMMIO_network_copyvariable_clipboard.Size = new System.Drawing.Size(27, 35);
@@ -62955,7 +62955,7 @@ namespace Thetis
             // radMMIO_network_add_udp
             // 
             this.radMMIO_network_add_udp.Image = null;
-            this.radMMIO_network_add_udp.Location = new System.Drawing.Point(11, 194);
+            this.radMMIO_network_add_udp.Location = new System.Drawing.Point(11, 159);
             this.radMMIO_network_add_udp.Name = "radMMIO_network_add_udp";
             this.radMMIO_network_add_udp.Selectable = true;
             this.radMMIO_network_add_udp.Size = new System.Drawing.Size(120, 23);
@@ -62967,7 +62967,7 @@ namespace Thetis
             // btnMMIO_network_add_tcpip
             // 
             this.btnMMIO_network_add_tcpip.Image = null;
-            this.btnMMIO_network_add_tcpip.Location = new System.Drawing.Point(11, 223);
+            this.btnMMIO_network_add_tcpip.Location = new System.Drawing.Point(11, 188);
             this.btnMMIO_network_add_tcpip.Name = "btnMMIO_network_add_tcpip";
             this.btnMMIO_network_add_tcpip.Selectable = true;
             this.btnMMIO_network_add_tcpip.Size = new System.Drawing.Size(120, 23);
@@ -63096,7 +63096,7 @@ namespace Thetis
             // 
             this.lblDiscordNotes.AutoSize = true;
             this.lblDiscordNotes.Image = null;
-            this.lblDiscordNotes.Location = new System.Drawing.Point(27, 215);
+            this.lblDiscordNotes.Location = new System.Drawing.Point(27, 180);
             this.lblDiscordNotes.Name = "lblDiscordNotes";
             this.lblDiscordNotes.Size = new System.Drawing.Size(38, 13);
             this.lblDiscordNotes.TabIndex = 9;
@@ -63104,7 +63104,7 @@ namespace Thetis
             // 
             // txtDiscordFilter
             // 
-            this.txtDiscordFilter.Location = new System.Drawing.Point(104, 184);
+            this.txtDiscordFilter.Location = new System.Drawing.Point(104, 149);
             this.txtDiscordFilter.MaxLength = 512;
             this.txtDiscordFilter.Name = "txtDiscordFilter";
             this.txtDiscordFilter.Size = new System.Drawing.Size(391, 20);
@@ -63118,7 +63118,7 @@ namespace Thetis
             // 
             this.labelTS291.AutoSize = true;
             this.labelTS291.Image = null;
-            this.labelTS291.Location = new System.Drawing.Point(66, 187);
+            this.labelTS291.Location = new System.Drawing.Point(66, 152);
             this.labelTS291.Name = "labelTS291";
             this.labelTS291.Size = new System.Drawing.Size(32, 13);
             this.labelTS291.TabIndex = 7;
@@ -63162,7 +63162,7 @@ namespace Thetis
             this.lblDiscordNotesText.AutoSize = true;
             this.lblDiscordNotesText.Font = new System.Drawing.Font("Microsoft Sans Serif", 9.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblDiscordNotesText.Image = null;
-            this.lblDiscordNotesText.Location = new System.Drawing.Point(48, 234);
+            this.lblDiscordNotesText.Location = new System.Drawing.Point(48, 199);
             this.lblDiscordNotesText.Name = "lblDiscordNotesText";
             this.lblDiscordNotesText.Size = new System.Drawing.Size(540, 128);
             this.lblDiscordNotesText.TabIndex = 4;
@@ -63234,7 +63234,7 @@ namespace Thetis
             this.groupBoxTS30.Controls.Add(this.btnShowSeqLog);
             this.groupBoxTS30.Controls.Add(this.chkShowDisplayDebug);
             this.groupBoxTS30.Controls.Add(this.chkShowControlDebug);
-            this.groupBoxTS30.Location = new System.Drawing.Point(11, 375);
+            this.groupBoxTS30.Location = new System.Drawing.Point(11, 340);
             this.groupBoxTS30.Name = "groupBoxTS30";
             this.groupBoxTS30.Size = new System.Drawing.Size(711, 92);
             this.groupBoxTS30.TabIndex = 120;
@@ -63386,7 +63386,7 @@ namespace Thetis
             this.grpPulse.Controls.Add(this.labelTS316);
             this.grpPulse.Controls.Add(this.udTXGenPulseFreq);
             this.grpPulse.Controls.Add(this.labelTS315);
-            this.grpPulse.Location = new System.Drawing.Point(7, 240);
+            this.grpPulse.Location = new System.Drawing.Point(7, 205);
             this.grpPulse.Name = "grpPulse";
             this.grpPulse.Size = new System.Drawing.Size(163, 92);
             this.grpPulse.TabIndex = 119;
@@ -63809,7 +63809,7 @@ namespace Thetis
             this.chkSigGenRX1.Checked = true;
             this.chkSigGenRX1.CheckState = System.Windows.Forms.CheckState.Checked;
             this.chkSigGenRX1.Image = null;
-            this.chkSigGenRX1.Location = new System.Drawing.Point(11, 257);
+            this.chkSigGenRX1.Location = new System.Drawing.Point(11, 222);
             this.chkSigGenRX1.Name = "chkSigGenRX1";
             this.chkSigGenRX1.Size = new System.Drawing.Size(47, 17);
             this.chkSigGenRX1.TabIndex = 116;
@@ -64036,7 +64036,7 @@ namespace Thetis
             // 
             this.chkSigGenRX2.AutoSize = true;
             this.chkSigGenRX2.Image = null;
-            this.chkSigGenRX2.Location = new System.Drawing.Point(101, 257);
+            this.chkSigGenRX2.Location = new System.Drawing.Point(101, 222);
             this.chkSigGenRX2.Name = "chkSigGenRX2";
             this.chkSigGenRX2.Size = new System.Drawing.Size(47, 17);
             this.chkSigGenRX2.TabIndex = 101;
@@ -64103,7 +64103,7 @@ namespace Thetis
             // 
             this.chkPulsed_TwoTone.AutoSize = true;
             this.chkPulsed_TwoTone.Image = null;
-            this.chkPulsed_TwoTone.Location = new System.Drawing.Point(144, 180);
+            this.chkPulsed_TwoTone.Location = new System.Drawing.Point(144, 145);
             this.chkPulsed_TwoTone.Name = "chkPulsed_TwoTone";
             this.chkPulsed_TwoTone.Size = new System.Drawing.Size(15, 14);
             this.chkPulsed_TwoTone.TabIndex = 128;
@@ -64152,7 +64152,7 @@ namespace Thetis
             this.grpPulsedTwoTone.Controls.Add(this.labelTS445);
             this.grpPulsedTwoTone.Controls.Add(this.nudPulsed_TwoTone_percent);
             this.grpPulsedTwoTone.Enabled = false;
-            this.grpPulsedTwoTone.Location = new System.Drawing.Point(135, 180);
+            this.grpPulsedTwoTone.Location = new System.Drawing.Point(135, 145);
             this.grpPulsedTwoTone.Name = "grpPulsedTwoTone";
             this.grpPulsedTwoTone.Size = new System.Drawing.Size(182, 173);
             this.grpPulsedTwoTone.TabIndex = 129;
@@ -64322,7 +64322,7 @@ namespace Thetis
             // 
             this.radUseFixedDrive2Tone.AutoSize = true;
             this.radUseFixedDrive2Tone.Image = null;
-            this.radUseFixedDrive2Tone.Location = new System.Drawing.Point(11, 229);
+            this.radUseFixedDrive2Tone.Location = new System.Drawing.Point(11, 194);
             this.radUseFixedDrive2Tone.Name = "radUseFixedDrive2Tone";
             this.radUseFixedDrive2Tone.Size = new System.Drawing.Size(100, 17);
             this.radUseFixedDrive2Tone.TabIndex = 125;
@@ -64335,7 +64335,7 @@ namespace Thetis
             // 
             this.radUseDriveSlider2Tone.AutoSize = true;
             this.radUseDriveSlider2Tone.Image = null;
-            this.radUseDriveSlider2Tone.Location = new System.Drawing.Point(11, 181);
+            this.radUseDriveSlider2Tone.Location = new System.Drawing.Point(11, 146);
             this.radUseDriveSlider2Tone.Name = "radUseDriveSlider2Tone";
             this.radUseDriveSlider2Tone.Size = new System.Drawing.Size(101, 17);
             this.radUseDriveSlider2Tone.TabIndex = 124;
@@ -64348,7 +64348,7 @@ namespace Thetis
             // 
             this.radUseTuneSlider2Tone.AutoSize = true;
             this.radUseTuneSlider2Tone.Image = null;
-            this.radUseTuneSlider2Tone.Location = new System.Drawing.Point(11, 205);
+            this.radUseTuneSlider2Tone.Location = new System.Drawing.Point(11, 170);
             this.radUseTuneSlider2Tone.Name = "radUseTuneSlider2Tone";
             this.radUseTuneSlider2Tone.Size = new System.Drawing.Size(101, 17);
             this.radUseTuneSlider2Tone.TabIndex = 123;
@@ -64424,7 +64424,7 @@ namespace Thetis
             this.chkInvertTones.Checked = true;
             this.chkInvertTones.CheckState = System.Windows.Forms.CheckState.Checked;
             this.chkInvertTones.Image = null;
-            this.chkInvertTones.Location = new System.Drawing.Point(11, 288);
+            this.chkInvertTones.Location = new System.Drawing.Point(11, 253);
             this.chkInvertTones.Name = "chkInvertTones";
             this.chkInvertTones.Size = new System.Drawing.Size(119, 17);
             this.chkInvertTones.TabIndex = 97;
@@ -64521,7 +64521,7 @@ namespace Thetis
             0,
             0,
             0});
-            this.udTestIMDPower.Location = new System.Drawing.Point(70, 256);
+            this.udTestIMDPower.Location = new System.Drawing.Point(70, 221);
             this.udTestIMDPower.Maximum = new decimal(new int[] {
             100,
             0,
@@ -64548,7 +64548,7 @@ namespace Thetis
             // 
             this.chkTestIMD.Appearance = System.Windows.Forms.Appearance.Button;
             this.chkTestIMD.Image = null;
-            this.chkTestIMD.Location = new System.Drawing.Point(41, 313);
+            this.chkTestIMD.Location = new System.Drawing.Point(41, 278);
             this.chkTestIMD.Name = "chkTestIMD";
             this.chkTestIMD.Size = new System.Drawing.Size(76, 31);
             this.chkTestIMD.TabIndex = 84;
@@ -64910,7 +64910,7 @@ namespace Thetis
             // btnWebImage_goto_next
             // 
             this.btnWebImage_goto_next.Image = null;
-            this.btnWebImage_goto_next.Location = new System.Drawing.Point(257, 197);
+            this.btnWebImage_goto_next.Location = new System.Drawing.Point(257, 162);
             this.btnWebImage_goto_next.Name = "btnWebImage_goto_next";
             this.btnWebImage_goto_next.Selectable = true;
             this.btnWebImage_goto_next.Size = new System.Drawing.Size(26, 26);
@@ -64922,7 +64922,7 @@ namespace Thetis
             // 
             // txtWebImage_background_4char
             // 
-            this.txtWebImage_background_4char.Location = new System.Drawing.Point(208, 201);
+            this.txtWebImage_background_4char.Location = new System.Drawing.Point(208, 166);
             this.txtWebImage_background_4char.MaxLength = 4;
             this.txtWebImage_background_4char.Name = "txtWebImage_background_4char";
             this.txtWebImage_background_4char.Size = new System.Drawing.Size(43, 20);
@@ -65031,7 +65031,7 @@ namespace Thetis
             // 
             // txtTextOverlay_tx_on_led_4char
             // 
-            this.txtTextOverlay_tx_on_led_4char.Location = new System.Drawing.Point(219, 273);
+            this.txtTextOverlay_tx_on_led_4char.Location = new System.Drawing.Point(219, 238);
             this.txtTextOverlay_tx_on_led_4char.MaxLength = 4;
             this.txtTextOverlay_tx_on_led_4char.Name = "txtTextOverlay_tx_on_led_4char";
             this.txtTextOverlay_tx_on_led_4char.Size = new System.Drawing.Size(43, 20);
@@ -65044,7 +65044,7 @@ namespace Thetis
             // 
             this.chkTextOverlay_tx_on_led.AutoSize = true;
             this.chkTextOverlay_tx_on_led.Image = null;
-            this.chkTextOverlay_tx_on_led.Location = new System.Drawing.Point(140, 277);
+            this.chkTextOverlay_tx_on_led.Location = new System.Drawing.Point(140, 242);
             this.chkTextOverlay_tx_on_led.Name = "chkTextOverlay_tx_on_led";
             this.chkTextOverlay_tx_on_led.Size = new System.Drawing.Size(76, 17);
             this.chkTextOverlay_tx_on_led.TabIndex = 168;
@@ -65055,7 +65055,7 @@ namespace Thetis
             // 
             // txtTextOverlay_rx_on_led_4char
             // 
-            this.txtTextOverlay_rx_on_led_4char.Location = new System.Drawing.Point(87, 273);
+            this.txtTextOverlay_rx_on_led_4char.Location = new System.Drawing.Point(87, 238);
             this.txtTextOverlay_rx_on_led_4char.MaxLength = 4;
             this.txtTextOverlay_rx_on_led_4char.Name = "txtTextOverlay_rx_on_led_4char";
             this.txtTextOverlay_rx_on_led_4char.Size = new System.Drawing.Size(43, 20);
@@ -65068,7 +65068,7 @@ namespace Thetis
             // 
             this.chkTextOverlay_rx_on_led.AutoSize = true;
             this.chkTextOverlay_rx_on_led.Image = null;
-            this.chkTextOverlay_rx_on_led.Location = new System.Drawing.Point(8, 277);
+            this.chkTextOverlay_rx_on_led.Location = new System.Drawing.Point(8, 242);
             this.chkTextOverlay_rx_on_led.Name = "chkTextOverlay_rx_on_led";
             this.chkTextOverlay_rx_on_led.Size = new System.Drawing.Size(77, 17);
             this.chkTextOverlay_rx_on_led.TabIndex = 166;
@@ -65080,7 +65080,7 @@ namespace Thetis
             // btnTextOverlay_copyfonts
             // 
             this.btnTextOverlay_copyfonts.Image = null;
-            this.btnTextOverlay_copyfonts.Location = new System.Drawing.Point(236, 230);
+            this.btnTextOverlay_copyfonts.Location = new System.Drawing.Point(236, 195);
             this.btnTextOverlay_copyfonts.Name = "btnTextOverlay_copyfonts";
             this.btnTextOverlay_copyfonts.Selectable = true;
             this.btnTextOverlay_copyfonts.Size = new System.Drawing.Size(28, 23);
@@ -65111,7 +65111,7 @@ namespace Thetis
             this.clrbtnTextOverlay_TextBackColour2.Color = System.Drawing.Color.LimeGreen;
             this.clrbtnTextOverlay_TextBackColour2.ForeColor = System.Drawing.Color.Black;
             this.clrbtnTextOverlay_TextBackColour2.Image = null;
-            this.clrbtnTextOverlay_TextBackColour2.Location = new System.Drawing.Point(133, 244);
+            this.clrbtnTextOverlay_TextBackColour2.Location = new System.Drawing.Point(133, 209);
             this.clrbtnTextOverlay_TextBackColour2.MoreColors = "More Colors...";
             this.clrbtnTextOverlay_TextBackColour2.Name = "clrbtnTextOverlay_TextBackColour2";
             this.clrbtnTextOverlay_TextBackColour2.Selectable = true;
@@ -65126,7 +65126,7 @@ namespace Thetis
             this.clrbtnTextOverlay_TextBackColour1.Color = System.Drawing.Color.LimeGreen;
             this.clrbtnTextOverlay_TextBackColour1.ForeColor = System.Drawing.Color.Black;
             this.clrbtnTextOverlay_TextBackColour1.Image = null;
-            this.clrbtnTextOverlay_TextBackColour1.Location = new System.Drawing.Point(133, 218);
+            this.clrbtnTextOverlay_TextBackColour1.Location = new System.Drawing.Point(133, 183);
             this.clrbtnTextOverlay_TextBackColour1.MoreColors = "More Colors...";
             this.clrbtnTextOverlay_TextBackColour1.Name = "clrbtnTextOverlay_TextBackColour1";
             this.clrbtnTextOverlay_TextBackColour1.Selectable = true;
@@ -65138,7 +65138,7 @@ namespace Thetis
             // btnTextOverlay_copyoffsets
             // 
             this.btnTextOverlay_copyoffsets.Image = null;
-            this.btnTextOverlay_copyoffsets.Location = new System.Drawing.Point(178, 368);
+            this.btnTextOverlay_copyoffsets.Location = new System.Drawing.Point(178, 333);
             this.btnTextOverlay_copyoffsets.Name = "btnTextOverlay_copyoffsets";
             this.btnTextOverlay_copyoffsets.Selectable = true;
             this.btnTextOverlay_copyoffsets.Size = new System.Drawing.Size(33, 23);
@@ -65156,7 +65156,7 @@ namespace Thetis
             0,
             0,
             196608});
-            this.nudTextOverlay_TXyOffset.Location = new System.Drawing.Point(97, 383);
+            this.nudTextOverlay_TXyOffset.Location = new System.Drawing.Point(97, 348);
             this.nudTextOverlay_TXyOffset.Maximum = new decimal(new int[] {
             10,
             0,
@@ -65187,7 +65187,7 @@ namespace Thetis
             0,
             0,
             196608});
-            this.nudTextOverlay_TXxOffset.Location = new System.Drawing.Point(97, 357);
+            this.nudTextOverlay_TXxOffset.Location = new System.Drawing.Point(97, 322);
             this.nudTextOverlay_TXxOffset.Maximum = new decimal(new int[] {
             10,
             0,
@@ -65218,7 +65218,7 @@ namespace Thetis
             0,
             0,
             196608});
-            this.nudTextOverlay_RXyOffset.Location = new System.Drawing.Point(97, 331);
+            this.nudTextOverlay_RXyOffset.Location = new System.Drawing.Point(97, 296);
             this.nudTextOverlay_RXyOffset.Maximum = new decimal(new int[] {
             10,
             0,
@@ -65249,7 +65249,7 @@ namespace Thetis
             0,
             0,
             196608});
-            this.nudTextOverlay_RXxOffset.Location = new System.Drawing.Point(97, 305);
+            this.nudTextOverlay_RXxOffset.Location = new System.Drawing.Point(97, 270);
             this.nudTextOverlay_RXxOffset.Maximum = new decimal(new int[] {
             10,
             0,
@@ -65278,7 +65278,7 @@ namespace Thetis
             this.clrbtnTextOverlay_TextColour2.Color = System.Drawing.Color.LimeGreen;
             this.clrbtnTextOverlay_TextColour2.ForeColor = System.Drawing.Color.Black;
             this.clrbtnTextOverlay_TextColour2.Image = null;
-            this.clrbtnTextOverlay_TextColour2.Location = new System.Drawing.Point(87, 244);
+            this.clrbtnTextOverlay_TextColour2.Location = new System.Drawing.Point(87, 209);
             this.clrbtnTextOverlay_TextColour2.MoreColors = "More Colors...";
             this.clrbtnTextOverlay_TextColour2.Name = "clrbtnTextOverlay_TextColour2";
             this.clrbtnTextOverlay_TextColour2.Selectable = true;
@@ -65293,7 +65293,7 @@ namespace Thetis
             this.clrbtnTextOverlay_TextColour1.Color = System.Drawing.Color.LimeGreen;
             this.clrbtnTextOverlay_TextColour1.ForeColor = System.Drawing.Color.Black;
             this.clrbtnTextOverlay_TextColour1.Image = null;
-            this.clrbtnTextOverlay_TextColour1.Location = new System.Drawing.Point(87, 218);
+            this.clrbtnTextOverlay_TextColour1.Location = new System.Drawing.Point(87, 183);
             this.clrbtnTextOverlay_TextColour1.MoreColors = "More Colors...";
             this.clrbtnTextOverlay_TextColour1.Name = "clrbtnTextOverlay_TextColour1";
             this.clrbtnTextOverlay_TextColour1.Selectable = true;
@@ -65993,7 +65993,7 @@ namespace Thetis
             // 
             this.chkLed_process_when_hidden.AutoSize = true;
             this.chkLed_process_when_hidden.Image = null;
-            this.chkLed_process_when_hidden.Location = new System.Drawing.Point(189, 388);
+            this.chkLed_process_when_hidden.Location = new System.Drawing.Point(189, 353);
             this.chkLed_process_when_hidden.Name = "chkLed_process_when_hidden";
             this.chkLed_process_when_hidden.Size = new System.Drawing.Size(128, 17);
             this.chkLed_process_when_hidden.TabIndex = 180;
@@ -66006,7 +66006,7 @@ namespace Thetis
             // btnLedIndicator_4char_copy
             // 
             this.btnLedIndicator_4char_copy.Image = global::Thetis.Properties.Resources.copy;
-            this.btnLedIndicator_4char_copy.Location = new System.Drawing.Point(290, 245);
+            this.btnLedIndicator_4char_copy.Location = new System.Drawing.Point(290, 210);
             this.btnLedIndicator_4char_copy.Name = "btnLedIndicator_4char_copy";
             this.btnLedIndicator_4char_copy.Selectable = true;
             this.btnLedIndicator_4char_copy.Size = new System.Drawing.Size(27, 27);
@@ -66017,7 +66017,7 @@ namespace Thetis
             // 
             // txtLedIndicator_4char
             // 
-            this.txtLedIndicator_4char.Location = new System.Drawing.Point(244, 247);
+            this.txtLedIndicator_4char.Location = new System.Drawing.Point(244, 212);
             this.txtLedIndicator_4char.MaxLength = 4;
             this.txtLedIndicator_4char.Name = "txtLedIndicator_4char";
             this.txtLedIndicator_4char.Size = new System.Drawing.Size(43, 20);
@@ -66060,7 +66060,7 @@ namespace Thetis
             // 
             this.chkLed_notx_false.AutoSize = true;
             this.chkLed_notx_false.Image = null;
-            this.chkLed_notx_false.Location = new System.Drawing.Point(213, 224);
+            this.chkLed_notx_false.Location = new System.Drawing.Point(213, 189);
             this.chkLed_notx_false.Name = "chkLed_notx_false";
             this.chkLed_notx_false.Size = new System.Drawing.Size(57, 17);
             this.chkLed_notx_false.TabIndex = 174;
@@ -66073,7 +66073,7 @@ namespace Thetis
             // 
             this.chkLed_notx_true.AutoSize = true;
             this.chkLed_notx_true.Image = null;
-            this.chkLed_notx_true.Location = new System.Drawing.Point(213, 200);
+            this.chkLed_notx_true.Location = new System.Drawing.Point(213, 165);
             this.chkLed_notx_true.Name = "chkLed_notx_true";
             this.chkLed_notx_true.Size = new System.Drawing.Size(57, 17);
             this.chkLed_notx_true.TabIndex = 173;
@@ -66085,7 +66085,7 @@ namespace Thetis
             // btnLedIndicator_copy_truefalse_colours
             // 
             this.btnLedIndicator_copy_truefalse_colours.Image = null;
-            this.btnLedIndicator_copy_truefalse_colours.Location = new System.Drawing.Point(115, 206);
+            this.btnLedIndicator_copy_truefalse_colours.Location = new System.Drawing.Point(115, 171);
             this.btnLedIndicator_copy_truefalse_colours.Name = "btnLedIndicator_copy_truefalse_colours";
             this.btnLedIndicator_copy_truefalse_colours.Selectable = true;
             this.btnLedIndicator_copy_truefalse_colours.Size = new System.Drawing.Size(33, 23);
@@ -66116,7 +66116,7 @@ namespace Thetis
             this.clrbtnLedIndicator_false.Color = System.Drawing.Color.LimeGreen;
             this.clrbtnLedIndicator_false.ForeColor = System.Drawing.Color.Black;
             this.clrbtnLedIndicator_false.Image = null;
-            this.clrbtnLedIndicator_false.Location = new System.Drawing.Point(65, 223);
+            this.clrbtnLedIndicator_false.Location = new System.Drawing.Point(65, 188);
             this.clrbtnLedIndicator_false.MoreColors = "More Colors...";
             this.clrbtnLedIndicator_false.Name = "clrbtnLedIndicator_false";
             this.clrbtnLedIndicator_false.Selectable = true;
@@ -66131,7 +66131,7 @@ namespace Thetis
             this.clrbtnLedIndicator_true.Color = System.Drawing.Color.LimeGreen;
             this.clrbtnLedIndicator_true.ForeColor = System.Drawing.Color.Black;
             this.clrbtnLedIndicator_true.Image = null;
-            this.clrbtnLedIndicator_true.Location = new System.Drawing.Point(65, 197);
+            this.clrbtnLedIndicator_true.Location = new System.Drawing.Point(65, 162);
             this.clrbtnLedIndicator_true.MoreColors = "More Colors...";
             this.clrbtnLedIndicator_true.Name = "clrbtnLedIndicator_true";
             this.clrbtnLedIndicator_true.Selectable = true;
@@ -66143,7 +66143,7 @@ namespace Thetis
             // btnLedIndicator_copy_sizex_to_y
             // 
             this.btnLedIndicator_copy_sizex_to_y.Image = null;
-            this.btnLedIndicator_copy_sizex_to_y.Location = new System.Drawing.Point(180, 348);
+            this.btnLedIndicator_copy_sizex_to_y.Location = new System.Drawing.Point(180, 313);
             this.btnLedIndicator_copy_sizex_to_y.Name = "btnLedIndicator_copy_sizex_to_y";
             this.btnLedIndicator_copy_sizex_to_y.Selectable = true;
             this.btnLedIndicator_copy_sizex_to_y.Size = new System.Drawing.Size(33, 23);
@@ -66161,7 +66161,7 @@ namespace Thetis
             0,
             0,
             196608});
-            this.nudLedIndicator_ySize.Location = new System.Drawing.Point(99, 363);
+            this.nudLedIndicator_ySize.Location = new System.Drawing.Point(99, 328);
             this.nudLedIndicator_ySize.Maximum = new decimal(new int[] {
             10,
             0,
@@ -66192,7 +66192,7 @@ namespace Thetis
             0,
             0,
             196608});
-            this.nudLedIndicator_xSize.Location = new System.Drawing.Point(99, 337);
+            this.nudLedIndicator_xSize.Location = new System.Drawing.Point(99, 302);
             this.nudLedIndicator_xSize.Maximum = new decimal(new int[] {
             10,
             0,
@@ -66223,7 +66223,7 @@ namespace Thetis
             0,
             0,
             196608});
-            this.nudLedIndicator_yOffset.Location = new System.Drawing.Point(99, 311);
+            this.nudLedIndicator_yOffset.Location = new System.Drawing.Point(99, 276);
             this.nudLedIndicator_yOffset.Maximum = new decimal(new int[] {
             10,
             0,
@@ -66254,7 +66254,7 @@ namespace Thetis
             0,
             0,
             196608});
-            this.nudLedIndicator_xOffset.Location = new System.Drawing.Point(99, 285);
+            this.nudLedIndicator_xOffset.Location = new System.Drawing.Point(99, 250);
             this.nudLedIndicator_xOffset.Maximum = new decimal(new int[] {
             10,
             0,
@@ -66371,7 +66371,7 @@ namespace Thetis
             this.clrbtnMultiMeter_vfo_sync.Color = System.Drawing.Color.Yellow;
             this.clrbtnMultiMeter_vfo_sync.ForeColor = System.Drawing.Color.Black;
             this.clrbtnMultiMeter_vfo_sync.Image = null;
-            this.clrbtnMultiMeter_vfo_sync.Location = new System.Drawing.Point(203, 317);
+            this.clrbtnMultiMeter_vfo_sync.Location = new System.Drawing.Point(203, 282);
             this.clrbtnMultiMeter_vfo_sync.MoreColors = "More Colors...";
             this.clrbtnMultiMeter_vfo_sync.Name = "clrbtnMultiMeter_vfo_sync";
             this.clrbtnMultiMeter_vfo_sync.Selectable = true;
@@ -66386,7 +66386,7 @@ namespace Thetis
             this.clrbtnMultiMeter_vfo_lock.Color = System.Drawing.Color.Yellow;
             this.clrbtnMultiMeter_vfo_lock.ForeColor = System.Drawing.Color.Black;
             this.clrbtnMultiMeter_vfo_lock.Image = null;
-            this.clrbtnMultiMeter_vfo_lock.Location = new System.Drawing.Point(203, 288);
+            this.clrbtnMultiMeter_vfo_lock.Location = new System.Drawing.Point(203, 253);
             this.clrbtnMultiMeter_vfo_lock.MoreColors = "More Colors...";
             this.clrbtnMultiMeter_vfo_lock.Name = "clrbtnMultiMeter_vfo_lock";
             this.clrbtnMultiMeter_vfo_lock.Selectable = true;
@@ -66429,7 +66429,7 @@ namespace Thetis
             this.clrbtnMultiMeter_vfo_show_bandtext.Color = System.Drawing.Color.Yellow;
             this.clrbtnMultiMeter_vfo_show_bandtext.ForeColor = System.Drawing.Color.Black;
             this.clrbtnMultiMeter_vfo_show_bandtext.Image = null;
-            this.clrbtnMultiMeter_vfo_show_bandtext.Location = new System.Drawing.Point(203, 238);
+            this.clrbtnMultiMeter_vfo_show_bandtext.Location = new System.Drawing.Point(203, 203);
             this.clrbtnMultiMeter_vfo_show_bandtext.MoreColors = "More Colors...";
             this.clrbtnMultiMeter_vfo_show_bandtext.Name = "clrbtnMultiMeter_vfo_show_bandtext";
             this.clrbtnMultiMeter_vfo_show_bandtext.Selectable = true;
@@ -66444,7 +66444,7 @@ namespace Thetis
             this.clrbtnMMVfoDigitHighlight.Color = System.Drawing.SystemColors.ControlLight;
             this.clrbtnMMVfoDigitHighlight.ForeColor = System.Drawing.Color.Black;
             this.clrbtnMMVfoDigitHighlight.Image = null;
-            this.clrbtnMMVfoDigitHighlight.Location = new System.Drawing.Point(105, 323);
+            this.clrbtnMMVfoDigitHighlight.Location = new System.Drawing.Point(105, 288);
             this.clrbtnMMVfoDigitHighlight.MoreColors = "More Colors...";
             this.clrbtnMMVfoDigitHighlight.Name = "clrbtnMMVfoDigitHighlight";
             this.clrbtnMMVfoDigitHighlight.Selectable = true;
@@ -66489,7 +66489,7 @@ namespace Thetis
             this.clrbtnMMVfoDisplayBand.Color = System.Drawing.Color.Yellow;
             this.clrbtnMMVfoDisplayBand.ForeColor = System.Drawing.Color.Black;
             this.clrbtnMMVfoDisplayBand.Image = null;
-            this.clrbtnMMVfoDisplayBand.Location = new System.Drawing.Point(105, 294);
+            this.clrbtnMMVfoDisplayBand.Location = new System.Drawing.Point(105, 259);
             this.clrbtnMMVfoDisplayBand.MoreColors = "More Colors...";
             this.clrbtnMMVfoDisplayBand.Name = "clrbtnMMVfoDisplayBand";
             this.clrbtnMMVfoDisplayBand.Selectable = true;
@@ -66504,7 +66504,7 @@ namespace Thetis
             this.clrbtnMMVfoDisplayFilter.Color = System.Drawing.Color.Yellow;
             this.clrbtnMMVfoDisplayFilter.ForeColor = System.Drawing.Color.Black;
             this.clrbtnMMVfoDisplayFilter.Image = null;
-            this.clrbtnMMVfoDisplayFilter.Location = new System.Drawing.Point(105, 265);
+            this.clrbtnMMVfoDisplayFilter.Location = new System.Drawing.Point(105, 230);
             this.clrbtnMMVfoDisplayFilter.MoreColors = "More Colors...";
             this.clrbtnMMVfoDisplayFilter.Name = "clrbtnMMVfoDisplayFilter";
             this.clrbtnMMVfoDisplayFilter.Selectable = true;
@@ -66519,7 +66519,7 @@ namespace Thetis
             this.clrbtnMMVfoDisplayTx.Color = System.Drawing.Color.Yellow;
             this.clrbtnMMVfoDisplayTx.ForeColor = System.Drawing.Color.Black;
             this.clrbtnMMVfoDisplayTx.Image = null;
-            this.clrbtnMMVfoDisplayTx.Location = new System.Drawing.Point(105, 235);
+            this.clrbtnMMVfoDisplayTx.Location = new System.Drawing.Point(105, 200);
             this.clrbtnMMVfoDisplayTx.MoreColors = "More Colors...";
             this.clrbtnMMVfoDisplayTx.Name = "clrbtnMMVfoDisplayTx";
             this.clrbtnMMVfoDisplayTx.Selectable = true;
@@ -66534,7 +66534,7 @@ namespace Thetis
             this.clrbtnMMVfoDisplayRx.Color = System.Drawing.Color.Yellow;
             this.clrbtnMMVfoDisplayRx.ForeColor = System.Drawing.Color.Black;
             this.clrbtnMMVfoDisplayRx.Image = null;
-            this.clrbtnMMVfoDisplayRx.Location = new System.Drawing.Point(105, 206);
+            this.clrbtnMMVfoDisplayRx.Location = new System.Drawing.Point(105, 171);
             this.clrbtnMMVfoDisplayRx.MoreColors = "More Colors...";
             this.clrbtnMMVfoDisplayRx.Name = "clrbtnMMVfoDisplayRx";
             this.clrbtnMMVfoDisplayRx.Selectable = true;
@@ -66611,7 +66611,7 @@ namespace Thetis
             0,
             0,
             131072});
-            this.nudMeterItemRotatorBeamWidth_alpha.Location = new System.Drawing.Point(196, 202);
+            this.nudMeterItemRotatorBeamWidth_alpha.Location = new System.Drawing.Point(196, 167);
             this.nudMeterItemRotatorBeamWidth_alpha.Maximum = new decimal(new int[] {
             1,
             0,
@@ -66636,7 +66636,7 @@ namespace Thetis
             // 
             // txtMeterItemRotatorSTOPcommand
             // 
-            this.txtMeterItemRotatorSTOPcommand.Location = new System.Drawing.Point(50, 384);
+            this.txtMeterItemRotatorSTOPcommand.Location = new System.Drawing.Point(50, 349);
             this.txtMeterItemRotatorSTOPcommand.Name = "txtMeterItemRotatorSTOPcommand";
             this.txtMeterItemRotatorSTOPcommand.Size = new System.Drawing.Size(261, 20);
             this.txtMeterItemRotatorSTOPcommand.TabIndex = 173;
@@ -66651,7 +66651,7 @@ namespace Thetis
             0,
             0,
             196608});
-            this.nudMeterItemRotator_padding.Location = new System.Drawing.Point(222, 258);
+            this.nudMeterItemRotator_padding.Location = new System.Drawing.Point(222, 223);
             this.nudMeterItemRotator_padding.Maximum = new decimal(new int[] {
             1,
             0,
@@ -66678,7 +66678,7 @@ namespace Thetis
             // 
             this.radMeterItemRotator_show_both.AutoSize = true;
             this.radMeterItemRotator_show_both.Image = null;
-            this.radMeterItemRotator_show_both.Location = new System.Drawing.Point(168, 258);
+            this.radMeterItemRotator_show_both.Location = new System.Drawing.Point(168, 223);
             this.radMeterItemRotator_show_both.Name = "radMeterItemRotator_show_both";
             this.radMeterItemRotator_show_both.Size = new System.Drawing.Size(47, 17);
             this.radMeterItemRotator_show_both.TabIndex = 171;
@@ -66692,7 +66692,7 @@ namespace Thetis
             // 
             this.radMeterItemRotator_show_ele.AutoSize = true;
             this.radMeterItemRotator_show_ele.Image = null;
-            this.radMeterItemRotator_show_ele.Location = new System.Drawing.Point(93, 258);
+            this.radMeterItemRotator_show_ele.Location = new System.Drawing.Point(93, 223);
             this.radMeterItemRotator_show_ele.Name = "radMeterItemRotator_show_ele";
             this.radMeterItemRotator_show_ele.Size = new System.Drawing.Size(69, 17);
             this.radMeterItemRotator_show_ele.TabIndex = 170;
@@ -66706,7 +66706,7 @@ namespace Thetis
             // 
             this.radMeterItemRotator_show_az.AutoSize = true;
             this.radMeterItemRotator_show_az.Image = null;
-            this.radMeterItemRotator_show_az.Location = new System.Drawing.Point(25, 258);
+            this.radMeterItemRotator_show_az.Location = new System.Drawing.Point(25, 223);
             this.radMeterItemRotator_show_az.Name = "radMeterItemRotator_show_az";
             this.radMeterItemRotator_show_az.Size = new System.Drawing.Size(62, 17);
             this.radMeterItemRotator_show_az.TabIndex = 169;
@@ -66718,7 +66718,7 @@ namespace Thetis
             // 
             // txtRotator_4charID
             // 
-            this.txtRotator_4charID.Location = new System.Drawing.Point(268, 307);
+            this.txtRotator_4charID.Location = new System.Drawing.Point(268, 272);
             this.txtRotator_4charID.MaxLength = 4;
             this.txtRotator_4charID.Name = "txtRotator_4charID";
             this.txtRotator_4charID.Size = new System.Drawing.Size(43, 20);
@@ -66732,7 +66732,7 @@ namespace Thetis
             // 
             this.bntMultiMeterItemRotator_default_pstRotator.Font = new System.Drawing.Font("Microsoft Sans Serif", 6.75F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.bntMultiMeterItemRotator_default_pstRotator.Image = null;
-            this.bntMultiMeterItemRotator_default_pstRotator.Location = new System.Drawing.Point(222, 280);
+            this.bntMultiMeterItemRotator_default_pstRotator.Location = new System.Drawing.Point(222, 245);
             this.bntMultiMeterItemRotator_default_pstRotator.Name = "bntMultiMeterItemRotator_default_pstRotator";
             this.bntMultiMeterItemRotator_default_pstRotator.Selectable = true;
             this.bntMultiMeterItemRotator_default_pstRotator.Size = new System.Drawing.Size(63, 23);
@@ -66745,7 +66745,7 @@ namespace Thetis
             // picMultiMeterRotatorControlInfo
             // 
             this.picMultiMeterRotatorControlInfo.Image = ((System.Drawing.Image)(resources.GetObject("picMultiMeterRotatorControlInfo.Image")));
-            this.picMultiMeterRotatorControlInfo.Location = new System.Drawing.Point(291, 282);
+            this.picMultiMeterRotatorControlInfo.Location = new System.Drawing.Point(291, 247);
             this.picMultiMeterRotatorControlInfo.Name = "picMultiMeterRotatorControlInfo";
             this.picMultiMeterRotatorControlInfo.Size = new System.Drawing.Size(20, 20);
             this.picMultiMeterRotatorControlInfo.TabIndex = 165;
@@ -66754,7 +66754,7 @@ namespace Thetis
             // 
             // txtMeterItemRotatorELEcommand
             // 
-            this.txtMeterItemRotatorELEcommand.Location = new System.Drawing.Point(39, 358);
+            this.txtMeterItemRotatorELEcommand.Location = new System.Drawing.Point(39, 323);
             this.txtMeterItemRotatorELEcommand.Name = "txtMeterItemRotatorELEcommand";
             this.txtMeterItemRotatorELEcommand.Size = new System.Drawing.Size(272, 20);
             this.txtMeterItemRotatorELEcommand.TabIndex = 139;
@@ -66763,7 +66763,7 @@ namespace Thetis
             // 
             // txtMeterItemRotatorAZcommand
             // 
-            this.txtMeterItemRotatorAZcommand.Location = new System.Drawing.Point(39, 332);
+            this.txtMeterItemRotatorAZcommand.Location = new System.Drawing.Point(39, 297);
             this.txtMeterItemRotatorAZcommand.Name = "txtMeterItemRotatorAZcommand";
             this.txtMeterItemRotatorAZcommand.Size = new System.Drawing.Size(272, 20);
             this.txtMeterItemRotatorAZcommand.TabIndex = 138;
@@ -66776,7 +66776,7 @@ namespace Thetis
             this.clrbtnMeterItemRotatorControlColour.Color = System.Drawing.Color.Yellow;
             this.clrbtnMeterItemRotatorControlColour.ForeColor = System.Drawing.Color.Black;
             this.clrbtnMeterItemRotatorControlColour.Image = null;
-            this.clrbtnMeterItemRotatorControlColour.Location = new System.Drawing.Point(110, 303);
+            this.clrbtnMeterItemRotatorControlColour.Location = new System.Drawing.Point(110, 268);
             this.clrbtnMeterItemRotatorControlColour.MoreColors = "More Colors...";
             this.clrbtnMeterItemRotatorControlColour.Name = "clrbtnMeterItemRotatorControlColour";
             this.clrbtnMeterItemRotatorControlColour.Selectable = true;
@@ -66789,7 +66789,7 @@ namespace Thetis
             // 
             this.chkMeterItemRotatorAllowControl.AutoSize = true;
             this.chkMeterItemRotatorAllowControl.Image = null;
-            this.chkMeterItemRotatorAllowControl.Location = new System.Drawing.Point(23, 307);
+            this.chkMeterItemRotatorAllowControl.Location = new System.Drawing.Point(23, 272);
             this.chkMeterItemRotatorAllowControl.Name = "chkMeterItemRotatorAllowControl";
             this.chkMeterItemRotatorAllowControl.Size = new System.Drawing.Size(86, 17);
             this.chkMeterItemRotatorAllowControl.TabIndex = 136;
@@ -66802,7 +66802,7 @@ namespace Thetis
             // 
             this.chkMeterItemRotatorCardinals.AutoSize = true;
             this.chkMeterItemRotatorCardinals.Image = null;
-            this.chkMeterItemRotatorCardinals.Location = new System.Drawing.Point(23, 284);
+            this.chkMeterItemRotatorCardinals.Location = new System.Drawing.Point(23, 249);
             this.chkMeterItemRotatorCardinals.Name = "chkMeterItemRotatorCardinals";
             this.chkMeterItemRotatorCardinals.Size = new System.Drawing.Size(69, 17);
             this.chkMeterItemRotatorCardinals.TabIndex = 134;
@@ -66817,7 +66817,7 @@ namespace Thetis
             this.clrbtnMeterItemRotatorText.Color = System.Drawing.Color.Yellow;
             this.clrbtnMeterItemRotatorText.ForeColor = System.Drawing.Color.Black;
             this.clrbtnMeterItemRotatorText.Image = null;
-            this.clrbtnMeterItemRotatorText.Location = new System.Drawing.Point(83, 229);
+            this.clrbtnMeterItemRotatorText.Location = new System.Drawing.Point(83, 194);
             this.clrbtnMeterItemRotatorText.MoreColors = "More Colors...";
             this.clrbtnMeterItemRotatorText.Name = "clrbtnMeterItemRotatorText";
             this.clrbtnMeterItemRotatorText.Selectable = true;
@@ -66834,7 +66834,7 @@ namespace Thetis
             0,
             0,
             131072});
-            this.nudMeterItemRotatorBeamWidth.Location = new System.Drawing.Point(83, 202);
+            this.nudMeterItemRotatorBeamWidth.Location = new System.Drawing.Point(83, 167);
             this.nudMeterItemRotatorBeamWidth.Maximum = new decimal(new int[] {
             180,
             0,
@@ -66982,7 +66982,7 @@ namespace Thetis
             0,
             0,
             0});
-            this.nudFilter_lower_characteristic.Location = new System.Drawing.Point(233, 240);
+            this.nudFilter_lower_characteristic.Location = new System.Drawing.Point(233, 205);
             this.nudFilter_lower_characteristic.Maximum = new decimal(new int[] {
             50,
             0,
@@ -67067,7 +67067,7 @@ namespace Thetis
             // 
             this.chkFilter_characteristic.AutoSize = true;
             this.chkFilter_characteristic.Image = null;
-            this.chkFilter_characteristic.Location = new System.Drawing.Point(113, 222);
+            this.chkFilter_characteristic.Location = new System.Drawing.Point(113, 187);
             this.chkFilter_characteristic.Name = "chkFilter_characteristic";
             this.chkFilter_characteristic.Size = new System.Drawing.Size(125, 17);
             this.chkFilter_characteristic.TabIndex = 201;
@@ -67083,7 +67083,7 @@ namespace Thetis
             0,
             0,
             0});
-            this.nudFilter_waterfall_frame_update.Location = new System.Drawing.Point(237, 199);
+            this.nudFilter_waterfall_frame_update.Location = new System.Drawing.Point(237, 164);
             this.nudFilter_waterfall_frame_update.Maximum = new decimal(new int[] {
             1000,
             0,
@@ -67112,7 +67112,7 @@ namespace Thetis
             // 
             this.labelTS341.AutoSize = true;
             this.labelTS341.Image = null;
-            this.labelTS341.Location = new System.Drawing.Point(117, 201);
+            this.labelTS341.Location = new System.Drawing.Point(117, 166);
             this.labelTS341.Name = "labelTS341";
             this.labelTS341.Size = new System.Drawing.Size(116, 13);
             this.labelTS341.TabIndex = 191;
@@ -67360,7 +67360,7 @@ namespace Thetis
             0,
             0,
             0});
-            this.nudDial_degrees_for_change.Location = new System.Drawing.Point(145, 241);
+            this.nudDial_degrees_for_change.Location = new System.Drawing.Point(145, 206);
             this.nudDial_degrees_for_change.Maximum = new decimal(new int[] {
             90,
             0,
@@ -67390,7 +67390,7 @@ namespace Thetis
             0,
             0,
             0});
-            this.nudDial_max_increments.Location = new System.Drawing.Point(145, 217);
+            this.nudDial_max_increments.Location = new System.Drawing.Point(145, 182);
             this.nudDial_max_increments.Maximum = new decimal(new int[] {
             30,
             0,
@@ -67433,7 +67433,7 @@ namespace Thetis
             0,
             0,
             0});
-            this.nudDial_interval.Location = new System.Drawing.Point(145, 193);
+            this.nudDial_interval.Location = new System.Drawing.Point(145, 158);
             this.nudDial_interval.Maximum = new decimal(new int[] {
             10,
             0,
@@ -67647,7 +67647,7 @@ namespace Thetis
             // chkEnableRFEPATR
             // 
             this.chkEnableRFEPATR.Image = null;
-            this.chkEnableRFEPATR.Location = new System.Drawing.Point(16, 242);
+            this.chkEnableRFEPATR.Location = new System.Drawing.Point(16, 207);
             this.chkEnableRFEPATR.Name = "chkEnableRFEPATR";
             this.chkEnableRFEPATR.Size = new System.Drawing.Size(124, 16);
             this.chkEnableRFEPATR.TabIndex = 12;
@@ -67931,7 +67931,7 @@ namespace Thetis
             this.clrbtnWaveRecord_scroll_hover.Color = System.Drawing.Color.FromArgb(((int)(((byte)(160)))), ((int)(((byte)(160)))), ((int)(((byte)(160)))));
             this.clrbtnWaveRecord_scroll_hover.ForeColor = System.Drawing.Color.Black;
             this.clrbtnWaveRecord_scroll_hover.Image = null;
-            this.clrbtnWaveRecord_scroll_hover.Location = new System.Drawing.Point(118, 251);
+            this.clrbtnWaveRecord_scroll_hover.Location = new System.Drawing.Point(118, 216);
             this.clrbtnWaveRecord_scroll_hover.MoreColors = "More Colors...";
             this.clrbtnWaveRecord_scroll_hover.Name = "clrbtnWaveRecord_scroll_hover";
             this.clrbtnWaveRecord_scroll_hover.Selectable = true;
@@ -67946,7 +67946,7 @@ namespace Thetis
             this.clrbtnWaveRecord_scroll_thumb.Color = System.Drawing.Color.FromArgb(((int)(((byte)(118)))), ((int)(((byte)(118)))), ((int)(((byte)(118)))));
             this.clrbtnWaveRecord_scroll_thumb.ForeColor = System.Drawing.Color.Black;
             this.clrbtnWaveRecord_scroll_thumb.Image = null;
-            this.clrbtnWaveRecord_scroll_thumb.Location = new System.Drawing.Point(272, 227);
+            this.clrbtnWaveRecord_scroll_thumb.Location = new System.Drawing.Point(272, 192);
             this.clrbtnWaveRecord_scroll_thumb.MoreColors = "More Colors...";
             this.clrbtnWaveRecord_scroll_thumb.Name = "clrbtnWaveRecord_scroll_thumb";
             this.clrbtnWaveRecord_scroll_thumb.Selectable = true;
@@ -67961,7 +67961,7 @@ namespace Thetis
             this.clrbtnWaveRecord_scroll_track.Color = System.Drawing.Color.FromArgb(((int)(((byte)(36)))), ((int)(((byte)(36)))), ((int)(((byte)(36)))));
             this.clrbtnWaveRecord_scroll_track.ForeColor = System.Drawing.Color.Black;
             this.clrbtnWaveRecord_scroll_track.Image = null;
-            this.clrbtnWaveRecord_scroll_track.Location = new System.Drawing.Point(118, 227);
+            this.clrbtnWaveRecord_scroll_track.Location = new System.Drawing.Point(118, 192);
             this.clrbtnWaveRecord_scroll_track.MoreColors = "More Colors...";
             this.clrbtnWaveRecord_scroll_track.Name = "clrbtnWaveRecord_scroll_track";
             this.clrbtnWaveRecord_scroll_track.Selectable = true;
@@ -67976,7 +67976,7 @@ namespace Thetis
             this.clrbtnWaveRecord_delete.Color = System.Drawing.Color.Orange;
             this.clrbtnWaveRecord_delete.ForeColor = System.Drawing.Color.Black;
             this.clrbtnWaveRecord_delete.Image = null;
-            this.clrbtnWaveRecord_delete.Location = new System.Drawing.Point(272, 203);
+            this.clrbtnWaveRecord_delete.Location = new System.Drawing.Point(272, 168);
             this.clrbtnWaveRecord_delete.MoreColors = "More Colors...";
             this.clrbtnWaveRecord_delete.Name = "clrbtnWaveRecord_delete";
             this.clrbtnWaveRecord_delete.Selectable = true;
@@ -67991,7 +67991,7 @@ namespace Thetis
             this.clrbtnWaveRecord_stop.Color = System.Drawing.Color.Olive;
             this.clrbtnWaveRecord_stop.ForeColor = System.Drawing.Color.Black;
             this.clrbtnWaveRecord_stop.Image = null;
-            this.clrbtnWaveRecord_stop.Location = new System.Drawing.Point(118, 203);
+            this.clrbtnWaveRecord_stop.Location = new System.Drawing.Point(118, 168);
             this.clrbtnWaveRecord_stop.MoreColors = "More Colors...";
             this.clrbtnWaveRecord_stop.Name = "clrbtnWaveRecord_stop";
             this.clrbtnWaveRecord_stop.Selectable = true;
@@ -68124,7 +68124,7 @@ namespace Thetis
             // 
             this.btnWaveRecord_reset_layout.BackgroundImageLayout = System.Windows.Forms.ImageLayout.None;
             this.btnWaveRecord_reset_layout.Image = global::Thetis.Properties.Resources.grid;
-            this.btnWaveRecord_reset_layout.Location = new System.Drawing.Point(280, 264);
+            this.btnWaveRecord_reset_layout.Location = new System.Drawing.Point(280, 229);
             this.btnWaveRecord_reset_layout.Name = "btnWaveRecord_reset_layout";
             this.btnWaveRecord_reset_layout.Selectable = true;
             this.btnWaveRecord_reset_layout.Size = new System.Drawing.Size(32, 32);
@@ -68335,7 +68335,7 @@ namespace Thetis
             this.groupBoxTS46.Controls.Add(this.chkHistory_auto_1_scale);
             this.groupBoxTS46.Controls.Add(this.comboHistory_reading_1);
             this.groupBoxTS46.Controls.Add(this.labelTS265);
-            this.groupBoxTS46.Location = new System.Drawing.Point(14, 287);
+            this.groupBoxTS46.Location = new System.Drawing.Point(14, 252);
             this.groupBoxTS46.Name = "groupBoxTS46";
             this.groupBoxTS46.Size = new System.Drawing.Size(297, 102);
             this.groupBoxTS46.TabIndex = 144;
@@ -68643,7 +68643,7 @@ namespace Thetis
             // 
             this.lblWebImage_after.AutoSize = true;
             this.lblWebImage_after.Image = null;
-            this.lblWebImage_after.Location = new System.Drawing.Point(33, 204);
+            this.lblWebImage_after.Location = new System.Drawing.Point(33, 169);
             this.lblWebImage_after.Name = "lblWebImage_after";
             this.lblWebImage_after.Size = new System.Drawing.Size(29, 13);
             this.lblWebImage_after.TabIndex = 152;
@@ -68657,7 +68657,7 @@ namespace Thetis
             this.scrollableControl1.Controls.Add(this.groupBoxTS42);
             this.scrollableControl1.Controls.Add(this.groupBoxTS43);
             this.scrollableControl1.Controls.Add(this.groupBoxTS41);
-            this.scrollableControl1.Location = new System.Drawing.Point(6, 229);
+            this.scrollableControl1.Location = new System.Drawing.Point(6, 194);
             this.scrollableControl1.Name = "scrollableControl1";
             this.scrollableControl1.Size = new System.Drawing.Size(311, 176);
             this.scrollableControl1.TabIndex = 112;
@@ -68701,7 +68701,7 @@ namespace Thetis
             // 
             this.groupBoxTS42.Controls.Add(this.buttonTS1);
             this.groupBoxTS42.Controls.Add(this.comboWebImage_noaa);
-            this.groupBoxTS42.Location = new System.Drawing.Point(3, 190);
+            this.groupBoxTS42.Location = new System.Drawing.Point(3, 155);
             this.groupBoxTS42.Name = "groupBoxTS42";
             this.groupBoxTS42.Size = new System.Drawing.Size(278, 44);
             this.groupBoxTS42.TabIndex = 145;
@@ -68815,7 +68815,7 @@ namespace Thetis
             // 
             this.lblWebImage_secs.AutoSize = true;
             this.lblWebImage_secs.Image = null;
-            this.lblWebImage_secs.Location = new System.Drawing.Point(118, 204);
+            this.lblWebImage_secs.Location = new System.Drawing.Point(118, 169);
             this.lblWebImage_secs.Name = "lblWebImage_secs";
             this.lblWebImage_secs.Size = new System.Drawing.Size(84, 13);
             this.lblWebImage_secs.TabIndex = 149;
@@ -68828,7 +68828,7 @@ namespace Thetis
             0,
             0,
             0});
-            this.nudWebImage_background_time.Location = new System.Drawing.Point(65, 202);
+            this.nudWebImage_background_time.Location = new System.Drawing.Point(65, 167);
             this.nudWebImage_background_time.Maximum = new decimal(new int[] {
             3600,
             0,
@@ -68854,7 +68854,7 @@ namespace Thetis
             // 
             this.chkWebImage_background.AutoSize = true;
             this.chkWebImage_background.Image = null;
-            this.chkWebImage_background.Location = new System.Drawing.Point(14, 182);
+            this.chkWebImage_background.Location = new System.Drawing.Point(14, 147);
             this.chkWebImage_background.Name = "chkWebImage_background";
             this.chkWebImage_background.Size = new System.Drawing.Size(183, 17);
             this.chkWebImage_background.TabIndex = 147;
@@ -69030,7 +69030,7 @@ namespace Thetis
             // 
             this.labelTS202.AutoSize = true;
             this.labelTS202.Image = null;
-            this.labelTS202.Location = new System.Drawing.Point(5, 249);
+            this.labelTS202.Location = new System.Drawing.Point(5, 214);
             this.labelTS202.Name = "labelTS202";
             this.labelTS202.Size = new System.Drawing.Size(24, 13);
             this.labelTS202.TabIndex = 161;
@@ -69040,7 +69040,7 @@ namespace Thetis
             // 
             this.labelTS201.AutoSize = true;
             this.labelTS201.Image = null;
-            this.labelTS201.Location = new System.Drawing.Point(5, 223);
+            this.labelTS201.Location = new System.Drawing.Point(5, 188);
             this.labelTS201.Name = "labelTS201";
             this.labelTS201.Size = new System.Drawing.Size(25, 13);
             this.labelTS201.TabIndex = 160;
@@ -69050,7 +69050,7 @@ namespace Thetis
             // 
             this.chkTextOverlay_textback2.AutoSize = true;
             this.chkTextOverlay_textback2.Image = null;
-            this.chkTextOverlay_textback2.Location = new System.Drawing.Point(179, 248);
+            this.chkTextOverlay_textback2.Location = new System.Drawing.Point(179, 213);
             this.chkTextOverlay_textback2.Name = "chkTextOverlay_textback2";
             this.chkTextOverlay_textback2.Size = new System.Drawing.Size(51, 17);
             this.chkTextOverlay_textback2.TabIndex = 159;
@@ -69062,7 +69062,7 @@ namespace Thetis
             // 
             this.chkTextOverlay_textback1.AutoSize = true;
             this.chkTextOverlay_textback1.Image = null;
-            this.chkTextOverlay_textback1.Location = new System.Drawing.Point(179, 222);
+            this.chkTextOverlay_textback1.Location = new System.Drawing.Point(179, 187);
             this.chkTextOverlay_textback1.Name = "chkTextOverlay_textback1";
             this.chkTextOverlay_textback1.Size = new System.Drawing.Size(51, 17);
             this.chkTextOverlay_textback1.TabIndex = 158;
@@ -69074,7 +69074,7 @@ namespace Thetis
             // 
             this.labelTS207.AutoSize = true;
             this.labelTS207.Image = null;
-            this.labelTS207.Location = new System.Drawing.Point(159, 385);
+            this.labelTS207.Location = new System.Drawing.Point(159, 350);
             this.labelTS207.Name = "labelTS207";
             this.labelTS207.Size = new System.Drawing.Size(12, 13);
             this.labelTS207.TabIndex = 154;
@@ -69084,7 +69084,7 @@ namespace Thetis
             // 
             this.labelTS208.AutoSize = true;
             this.labelTS208.Image = null;
-            this.labelTS208.Location = new System.Drawing.Point(159, 359);
+            this.labelTS208.Location = new System.Drawing.Point(159, 324);
             this.labelTS208.Name = "labelTS208";
             this.labelTS208.Size = new System.Drawing.Size(12, 13);
             this.labelTS208.TabIndex = 153;
@@ -69094,7 +69094,7 @@ namespace Thetis
             // 
             this.labelTS209.AutoSize = true;
             this.labelTS209.Image = null;
-            this.labelTS209.Location = new System.Drawing.Point(5, 359);
+            this.labelTS209.Location = new System.Drawing.Point(5, 324);
             this.labelTS209.Name = "labelTS209";
             this.labelTS209.Size = new System.Drawing.Size(84, 13);
             this.labelTS209.TabIndex = 151;
@@ -69104,7 +69104,7 @@ namespace Thetis
             // 
             this.labelTS206.AutoSize = true;
             this.labelTS206.Image = null;
-            this.labelTS206.Location = new System.Drawing.Point(159, 333);
+            this.labelTS206.Location = new System.Drawing.Point(159, 298);
             this.labelTS206.Name = "labelTS206";
             this.labelTS206.Size = new System.Drawing.Size(12, 13);
             this.labelTS206.TabIndex = 149;
@@ -69114,7 +69114,7 @@ namespace Thetis
             // 
             this.labelTS200.AutoSize = true;
             this.labelTS200.Image = null;
-            this.labelTS200.Location = new System.Drawing.Point(159, 307);
+            this.labelTS200.Location = new System.Drawing.Point(159, 272);
             this.labelTS200.Name = "labelTS200";
             this.labelTS200.Size = new System.Drawing.Size(12, 13);
             this.labelTS200.TabIndex = 148;
@@ -69124,7 +69124,7 @@ namespace Thetis
             // 
             this.labelTS205.AutoSize = true;
             this.labelTS205.Image = null;
-            this.labelTS205.Location = new System.Drawing.Point(6, 307);
+            this.labelTS205.Location = new System.Drawing.Point(6, 272);
             this.labelTS205.Name = "labelTS205";
             this.labelTS205.Size = new System.Drawing.Size(85, 13);
             this.labelTS205.TabIndex = 145;
@@ -69134,7 +69134,7 @@ namespace Thetis
             // 
             this.labelTS204.AutoSize = true;
             this.labelTS204.Image = null;
-            this.labelTS204.Location = new System.Drawing.Point(5, 194);
+            this.labelTS204.Location = new System.Drawing.Point(5, 159);
             this.labelTS204.Name = "labelTS204";
             this.labelTS204.Size = new System.Drawing.Size(48, 13);
             this.labelTS204.TabIndex = 141;
@@ -69143,7 +69143,7 @@ namespace Thetis
             // btnTextOverlay_Font2
             // 
             this.btnTextOverlay_Font2.Image = null;
-            this.btnTextOverlay_Font2.Location = new System.Drawing.Point(36, 244);
+            this.btnTextOverlay_Font2.Location = new System.Drawing.Point(36, 209);
             this.btnTextOverlay_Font2.Name = "btnTextOverlay_Font2";
             this.btnTextOverlay_Font2.Selectable = true;
             this.btnTextOverlay_Font2.Size = new System.Drawing.Size(49, 23);
@@ -69154,7 +69154,7 @@ namespace Thetis
             // 
             // txtTextOverlay_TXText
             // 
-            this.txtTextOverlay_TXText.Location = new System.Drawing.Point(53, 191);
+            this.txtTextOverlay_TXText.Location = new System.Drawing.Point(53, 156);
             this.txtTextOverlay_TXText.Name = "txtTextOverlay_TXText";
             this.txtTextOverlay_TXText.Size = new System.Drawing.Size(264, 20);
             this.txtTextOverlay_TXText.TabIndex = 139;
@@ -69173,7 +69173,7 @@ namespace Thetis
             // btnTextOverlay_Font1
             // 
             this.btnTextOverlay_Font1.Image = null;
-            this.btnTextOverlay_Font1.Location = new System.Drawing.Point(36, 218);
+            this.btnTextOverlay_Font1.Location = new System.Drawing.Point(36, 183);
             this.btnTextOverlay_Font1.Name = "btnTextOverlay_Font1";
             this.btnTextOverlay_Font1.Selectable = true;
             this.btnTextOverlay_Font1.Size = new System.Drawing.Size(49, 23);
@@ -69290,7 +69290,7 @@ namespace Thetis
             // 
             this.labelTS164.AutoSize = true;
             this.labelTS164.Image = null;
-            this.labelTS164.Location = new System.Drawing.Point(66, 182);
+            this.labelTS164.Location = new System.Drawing.Point(66, 147);
             this.labelTS164.Name = "labelTS164";
             this.labelTS164.Size = new System.Drawing.Size(33, 13);
             this.labelTS164.TabIndex = 114;
@@ -70047,7 +70047,7 @@ namespace Thetis
             // 
             this.labelTS482.AutoSize = true;
             this.labelTS482.Image = null;
-            this.labelTS482.Location = new System.Drawing.Point(186, 250);
+            this.labelTS482.Location = new System.Drawing.Point(186, 215);
             this.labelTS482.Name = "labelTS482";
             this.labelTS482.Size = new System.Drawing.Size(52, 13);
             this.labelTS482.TabIndex = 178;
@@ -70067,7 +70067,7 @@ namespace Thetis
             // 
             this.radLed_light_pulsate.AutoSize = true;
             this.radLed_light_pulsate.Image = null;
-            this.radLed_light_pulsate.Location = new System.Drawing.Point(182, 321);
+            this.radLed_light_pulsate.Location = new System.Drawing.Point(182, 286);
             this.radLed_light_pulsate.Name = "radLed_light_pulsate";
             this.radLed_light_pulsate.Size = new System.Drawing.Size(116, 17);
             this.radLed_light_pulsate.TabIndex = 172;
@@ -70080,7 +70080,7 @@ namespace Thetis
             // 
             this.radLed_light_blink.AutoSize = true;
             this.radLed_light_blink.Image = null;
-            this.radLed_light_blink.Location = new System.Drawing.Point(182, 298);
+            this.radLed_light_blink.Location = new System.Drawing.Point(182, 263);
             this.radLed_light_blink.Name = "radLed_light_blink";
             this.radLed_light_blink.Size = new System.Drawing.Size(137, 17);
             this.radLed_light_blink.TabIndex = 171;
@@ -70093,7 +70093,7 @@ namespace Thetis
             // 
             this.radLed_light_on_off.AutoSize = true;
             this.radLed_light_on_off.Image = null;
-            this.radLed_light_on_off.Location = new System.Drawing.Point(182, 275);
+            this.radLed_light_on_off.Location = new System.Drawing.Point(182, 240);
             this.radLed_light_on_off.Name = "radLed_light_on_off";
             this.radLed_light_on_off.Size = new System.Drawing.Size(58, 17);
             this.radLed_light_on_off.TabIndex = 170;
@@ -70106,7 +70106,7 @@ namespace Thetis
             // 
             this.chkLed_show_false.AutoSize = true;
             this.chkLed_show_false.Image = null;
-            this.chkLed_show_false.Location = new System.Drawing.Point(154, 224);
+            this.chkLed_show_false.Location = new System.Drawing.Point(154, 189);
             this.chkLed_show_false.Name = "chkLed_show_false";
             this.chkLed_show_false.Size = new System.Drawing.Size(53, 17);
             this.chkLed_show_false.TabIndex = 169;
@@ -70118,7 +70118,7 @@ namespace Thetis
             // 
             this.chkLed_show_true.AutoSize = true;
             this.chkLed_show_true.Image = null;
-            this.chkLed_show_true.Location = new System.Drawing.Point(154, 201);
+            this.chkLed_show_true.Location = new System.Drawing.Point(154, 166);
             this.chkLed_show_true.Name = "chkLed_show_true";
             this.chkLed_show_true.Size = new System.Drawing.Size(53, 17);
             this.chkLed_show_true.TabIndex = 168;
@@ -70130,7 +70130,7 @@ namespace Thetis
             // 
             this.lblLed_Valid.Font = new System.Drawing.Font("Microsoft Sans Serif", 8.25F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblLed_Valid.Image = null;
-            this.lblLed_Valid.Location = new System.Drawing.Point(215, 186);
+            this.lblLed_Valid.Location = new System.Drawing.Point(215, 151);
             this.lblLed_Valid.Name = "lblLed_Valid";
             this.lblLed_Valid.Size = new System.Drawing.Size(104, 15);
             this.lblLed_Valid.TabIndex = 166;
@@ -70151,7 +70151,7 @@ namespace Thetis
             // 
             this.labelTS219.AutoSize = true;
             this.labelTS219.Image = null;
-            this.labelTS219.Location = new System.Drawing.Point(24, 228);
+            this.labelTS219.Location = new System.Drawing.Point(24, 193);
             this.labelTS219.Name = "labelTS219";
             this.labelTS219.Size = new System.Drawing.Size(35, 13);
             this.labelTS219.TabIndex = 161;
@@ -70161,7 +70161,7 @@ namespace Thetis
             // 
             this.labelTS220.AutoSize = true;
             this.labelTS220.Image = null;
-            this.labelTS220.Location = new System.Drawing.Point(27, 201);
+            this.labelTS220.Location = new System.Drawing.Point(27, 166);
             this.labelTS220.Name = "labelTS220";
             this.labelTS220.Size = new System.Drawing.Size(32, 13);
             this.labelTS220.TabIndex = 160;
@@ -70171,7 +70171,7 @@ namespace Thetis
             // 
             this.labelTS221.AutoSize = true;
             this.labelTS221.Image = null;
-            this.labelTS221.Location = new System.Drawing.Point(161, 365);
+            this.labelTS221.Location = new System.Drawing.Point(161, 330);
             this.labelTS221.Name = "labelTS221";
             this.labelTS221.Size = new System.Drawing.Size(12, 13);
             this.labelTS221.TabIndex = 154;
@@ -70181,7 +70181,7 @@ namespace Thetis
             // 
             this.labelTS222.AutoSize = true;
             this.labelTS222.Image = null;
-            this.labelTS222.Location = new System.Drawing.Point(161, 339);
+            this.labelTS222.Location = new System.Drawing.Point(161, 304);
             this.labelTS222.Name = "labelTS222";
             this.labelTS222.Size = new System.Drawing.Size(12, 13);
             this.labelTS222.TabIndex = 153;
@@ -70191,7 +70191,7 @@ namespace Thetis
             // 
             this.labelTS223.AutoSize = true;
             this.labelTS223.Image = null;
-            this.labelTS223.Location = new System.Drawing.Point(62, 339);
+            this.labelTS223.Location = new System.Drawing.Point(62, 304);
             this.labelTS223.Name = "labelTS223";
             this.labelTS223.Size = new System.Drawing.Size(30, 13);
             this.labelTS223.TabIndex = 151;
@@ -70201,7 +70201,7 @@ namespace Thetis
             // 
             this.labelTS224.AutoSize = true;
             this.labelTS224.Image = null;
-            this.labelTS224.Location = new System.Drawing.Point(161, 313);
+            this.labelTS224.Location = new System.Drawing.Point(161, 278);
             this.labelTS224.Name = "labelTS224";
             this.labelTS224.Size = new System.Drawing.Size(12, 13);
             this.labelTS224.TabIndex = 149;
@@ -70211,7 +70211,7 @@ namespace Thetis
             // 
             this.labelTS226.AutoSize = true;
             this.labelTS226.Image = null;
-            this.labelTS226.Location = new System.Drawing.Point(161, 287);
+            this.labelTS226.Location = new System.Drawing.Point(161, 252);
             this.labelTS226.Name = "labelTS226";
             this.labelTS226.Size = new System.Drawing.Size(12, 13);
             this.labelTS226.TabIndex = 148;
@@ -70221,7 +70221,7 @@ namespace Thetis
             // 
             this.labelTS231.AutoSize = true;
             this.labelTS231.Image = null;
-            this.labelTS231.Location = new System.Drawing.Point(10, 287);
+            this.labelTS231.Location = new System.Drawing.Point(10, 252);
             this.labelTS231.Name = "labelTS231";
             this.labelTS231.Size = new System.Drawing.Size(83, 13);
             this.labelTS231.TabIndex = 145;
@@ -70414,7 +70414,7 @@ namespace Thetis
             // 
             this.labelTS278.AutoSize = true;
             this.labelTS278.Image = null;
-            this.labelTS278.Location = new System.Drawing.Point(163, 322);
+            this.labelTS278.Location = new System.Drawing.Point(163, 287);
             this.labelTS278.Name = "labelTS278";
             this.labelTS278.Size = new System.Drawing.Size(34, 13);
             this.labelTS278.TabIndex = 143;
@@ -70424,7 +70424,7 @@ namespace Thetis
             // 
             this.labelTS279.AutoSize = true;
             this.labelTS279.Image = null;
-            this.labelTS279.Location = new System.Drawing.Point(163, 293);
+            this.labelTS279.Location = new System.Drawing.Point(163, 258);
             this.labelTS279.Name = "labelTS279";
             this.labelTS279.Size = new System.Drawing.Size(34, 13);
             this.labelTS279.TabIndex = 141;
@@ -70444,7 +70444,7 @@ namespace Thetis
             // 
             this.chkMultiMeter_vfo_show_bandtext.AutoSize = true;
             this.chkMultiMeter_vfo_show_bandtext.Image = null;
-            this.chkMultiMeter_vfo_show_bandtext.Location = new System.Drawing.Point(184, 218);
+            this.chkMultiMeter_vfo_show_bandtext.Location = new System.Drawing.Point(184, 183);
             this.chkMultiMeter_vfo_show_bandtext.Name = "chkMultiMeter_vfo_show_bandtext";
             this.chkMultiMeter_vfo_show_bandtext.Size = new System.Drawing.Size(105, 17);
             this.chkMultiMeter_vfo_show_bandtext.TabIndex = 135;
@@ -70456,7 +70456,7 @@ namespace Thetis
             // 
             this.radMultiMeter_vfo_display_vfob.AutoSize = true;
             this.radMultiMeter_vfo_display_vfob.Image = null;
-            this.radMultiMeter_vfo_display_vfob.Location = new System.Drawing.Point(220, 358);
+            this.radMultiMeter_vfo_display_vfob.Location = new System.Drawing.Point(220, 323);
             this.radMultiMeter_vfo_display_vfob.Name = "radMultiMeter_vfo_display_vfob";
             this.radMultiMeter_vfo_display_vfob.Size = new System.Drawing.Size(56, 17);
             this.radMultiMeter_vfo_display_vfob.TabIndex = 134;
@@ -70469,7 +70469,7 @@ namespace Thetis
             // 
             this.radMultiMeter_vfo_display_vfoa.AutoSize = true;
             this.radMultiMeter_vfo_display_vfoa.Image = null;
-            this.radMultiMeter_vfo_display_vfoa.Location = new System.Drawing.Point(158, 358);
+            this.radMultiMeter_vfo_display_vfoa.Location = new System.Drawing.Point(158, 323);
             this.radMultiMeter_vfo_display_vfoa.Name = "radMultiMeter_vfo_display_vfoa";
             this.radMultiMeter_vfo_display_vfoa.Size = new System.Drawing.Size(56, 17);
             this.radMultiMeter_vfo_display_vfoa.TabIndex = 133;
@@ -70482,7 +70482,7 @@ namespace Thetis
             // 
             this.radMultiMeter_vfo_display_both.AutoSize = true;
             this.radMultiMeter_vfo_display_both.Image = null;
-            this.radMultiMeter_vfo_display_both.Location = new System.Drawing.Point(105, 358);
+            this.radMultiMeter_vfo_display_both.Location = new System.Drawing.Point(105, 323);
             this.radMultiMeter_vfo_display_both.Name = "radMultiMeter_vfo_display_both";
             this.radMultiMeter_vfo_display_both.Size = new System.Drawing.Size(47, 17);
             this.radMultiMeter_vfo_display_both.TabIndex = 132;
@@ -70495,7 +70495,7 @@ namespace Thetis
             // 
             this.labelTS216.AutoSize = true;
             this.labelTS216.Image = null;
-            this.labelTS216.Location = new System.Drawing.Point(9, 328);
+            this.labelTS216.Location = new System.Drawing.Point(9, 293);
             this.labelTS216.Name = "labelTS216";
             this.labelTS216.Size = new System.Drawing.Size(67, 13);
             this.labelTS216.TabIndex = 131;
@@ -70535,7 +70535,7 @@ namespace Thetis
             // 
             this.labelTS174.AutoSize = true;
             this.labelTS174.Image = null;
-            this.labelTS174.Location = new System.Drawing.Point(69, 299);
+            this.labelTS174.Location = new System.Drawing.Point(69, 264);
             this.labelTS174.Name = "labelTS174";
             this.labelTS174.Size = new System.Drawing.Size(35, 13);
             this.labelTS174.TabIndex = 124;
@@ -70545,7 +70545,7 @@ namespace Thetis
             // 
             this.labelTS173.AutoSize = true;
             this.labelTS173.Image = null;
-            this.labelTS173.Location = new System.Drawing.Point(69, 270);
+            this.labelTS173.Location = new System.Drawing.Point(69, 235);
             this.labelTS173.Name = "labelTS173";
             this.labelTS173.Size = new System.Drawing.Size(32, 13);
             this.labelTS173.TabIndex = 122;
@@ -70555,7 +70555,7 @@ namespace Thetis
             // 
             this.labelTS172.AutoSize = true;
             this.labelTS172.Image = null;
-            this.labelTS172.Location = new System.Drawing.Point(73, 240);
+            this.labelTS172.Location = new System.Drawing.Point(73, 205);
             this.labelTS172.Name = "labelTS172";
             this.labelTS172.Size = new System.Drawing.Size(24, 13);
             this.labelTS172.TabIndex = 120;
@@ -70565,7 +70565,7 @@ namespace Thetis
             // 
             this.labelTS171.AutoSize = true;
             this.labelTS171.Image = null;
-            this.labelTS171.Location = new System.Drawing.Point(73, 211);
+            this.labelTS171.Location = new System.Drawing.Point(73, 176);
             this.labelTS171.Name = "labelTS171";
             this.labelTS171.Size = new System.Drawing.Size(25, 13);
             this.labelTS171.TabIndex = 118;
@@ -70575,7 +70575,7 @@ namespace Thetis
             // 
             this.labelTS170.AutoSize = true;
             this.labelTS170.Image = null;
-            this.labelTS170.Location = new System.Drawing.Point(169, 182);
+            this.labelTS170.Location = new System.Drawing.Point(169, 147);
             this.labelTS170.Name = "labelTS170";
             this.labelTS170.Size = new System.Drawing.Size(30, 13);
             this.labelTS170.TabIndex = 116;
@@ -70585,7 +70585,7 @@ namespace Thetis
             // 
             this.labelTS163.AutoSize = true;
             this.labelTS163.Image = null;
-            this.labelTS163.Location = new System.Drawing.Point(44, 182);
+            this.labelTS163.Location = new System.Drawing.Point(44, 147);
             this.labelTS163.Name = "labelTS163";
             this.labelTS163.Size = new System.Drawing.Size(58, 13);
             this.labelTS163.TabIndex = 114;
@@ -70668,7 +70668,7 @@ namespace Thetis
             // 
             this.lblMeterItemRotatorBeamWidth_alpha.AutoSize = true;
             this.lblMeterItemRotatorBeamWidth_alpha.Image = null;
-            this.lblMeterItemRotatorBeamWidth_alpha.Location = new System.Drawing.Point(153, 204);
+            this.lblMeterItemRotatorBeamWidth_alpha.Location = new System.Drawing.Point(153, 169);
             this.lblMeterItemRotatorBeamWidth_alpha.Name = "lblMeterItemRotatorBeamWidth_alpha";
             this.lblMeterItemRotatorBeamWidth_alpha.Size = new System.Drawing.Size(37, 13);
             this.lblMeterItemRotatorBeamWidth_alpha.TabIndex = 177;
@@ -70678,7 +70678,7 @@ namespace Thetis
             // 
             this.lblMeterItemRotatorBeamWidth_degrees.AutoSize = true;
             this.lblMeterItemRotatorBeamWidth_degrees.Image = null;
-            this.lblMeterItemRotatorBeamWidth_degrees.Location = new System.Drawing.Point(27, 204);
+            this.lblMeterItemRotatorBeamWidth_degrees.Location = new System.Drawing.Point(27, 169);
             this.lblMeterItemRotatorBeamWidth_degrees.Name = "lblMeterItemRotatorBeamWidth_degrees";
             this.lblMeterItemRotatorBeamWidth_degrees.Size = new System.Drawing.Size(50, 13);
             this.lblMeterItemRotatorBeamWidth_degrees.TabIndex = 176;
@@ -70688,7 +70688,7 @@ namespace Thetis
             // 
             this.labelTS237.AutoSize = true;
             this.labelTS237.Image = null;
-            this.labelTS237.Location = new System.Drawing.Point(5, 387);
+            this.labelTS237.Location = new System.Drawing.Point(5, 352);
             this.labelTS237.Name = "labelTS237";
             this.labelTS237.Size = new System.Drawing.Size(39, 13);
             this.labelTS237.TabIndex = 174;
@@ -70698,7 +70698,7 @@ namespace Thetis
             // 
             this.lblRotator_4charID.AutoSize = true;
             this.lblRotator_4charID.Image = null;
-            this.lblRotator_4charID.Location = new System.Drawing.Point(210, 310);
+            this.lblRotator_4charID.Location = new System.Drawing.Point(210, 275);
             this.lblRotator_4charID.Name = "lblRotator_4charID";
             this.lblRotator_4charID.Size = new System.Drawing.Size(52, 13);
             this.lblRotator_4charID.TabIndex = 168;
@@ -70708,7 +70708,7 @@ namespace Thetis
             // 
             this.lblMeterItemRotatorELEcommand.AutoSize = true;
             this.lblMeterItemRotatorELEcommand.Image = null;
-            this.lblMeterItemRotatorELEcommand.Location = new System.Drawing.Point(5, 361);
+            this.lblMeterItemRotatorELEcommand.Location = new System.Drawing.Point(5, 326);
             this.lblMeterItemRotatorELEcommand.Name = "lblMeterItemRotatorELEcommand";
             this.lblMeterItemRotatorELEcommand.Size = new System.Drawing.Size(30, 13);
             this.lblMeterItemRotatorELEcommand.TabIndex = 141;
@@ -70718,7 +70718,7 @@ namespace Thetis
             // 
             this.lblMeterItemRotatorAZcommand.AutoSize = true;
             this.lblMeterItemRotatorAZcommand.Image = null;
-            this.lblMeterItemRotatorAZcommand.Location = new System.Drawing.Point(11, 335);
+            this.lblMeterItemRotatorAZcommand.Location = new System.Drawing.Point(11, 300);
             this.lblMeterItemRotatorAZcommand.Name = "lblMeterItemRotatorAZcommand";
             this.lblMeterItemRotatorAZcommand.Size = new System.Drawing.Size(24, 13);
             this.lblMeterItemRotatorAZcommand.TabIndex = 140;
@@ -70738,7 +70738,7 @@ namespace Thetis
             // 
             this.labelTS212.AutoSize = true;
             this.labelTS212.Image = null;
-            this.labelTS212.Location = new System.Drawing.Point(46, 234);
+            this.labelTS212.Location = new System.Drawing.Point(46, 199);
             this.labelTS212.Name = "labelTS212";
             this.labelTS212.Size = new System.Drawing.Size(31, 13);
             this.labelTS212.TabIndex = 133;
@@ -70927,7 +70927,7 @@ namespace Thetis
             // 
             this.labelTS349.AutoSize = true;
             this.labelTS349.Image = null;
-            this.labelTS349.Location = new System.Drawing.Point(286, 242);
+            this.labelTS349.Location = new System.Drawing.Point(286, 207);
             this.labelTS349.Margin = new System.Windows.Forms.Padding(0);
             this.labelTS349.Name = "labelTS349";
             this.labelTS349.Size = new System.Drawing.Size(20, 13);
@@ -70973,7 +70973,7 @@ namespace Thetis
             this.scrlFilter.Controls.Add(this.labelTS335);
             this.scrlFilter.Controls.Add(this.labelTS334);
             this.scrlFilter.Controls.Add(this.clrbtnFilter_edge_highlight);
-            this.scrlFilter.Location = new System.Drawing.Point(6, 266);
+            this.scrlFilter.Location = new System.Drawing.Point(6, 231);
             this.scrlFilter.Name = "scrlFilter";
             this.scrlFilter.Size = new System.Drawing.Size(311, 139);
             this.scrlFilter.TabIndex = 112;
@@ -71007,7 +71007,7 @@ namespace Thetis
             this.clrbtnFilter_button_highlight.Automatic = "Automatic";
             this.clrbtnFilter_button_highlight.Color = System.Drawing.Color.Transparent;
             this.clrbtnFilter_button_highlight.Image = null;
-            this.clrbtnFilter_button_highlight.Location = new System.Drawing.Point(95, 218);
+            this.clrbtnFilter_button_highlight.Location = new System.Drawing.Point(95, 183);
             this.clrbtnFilter_button_highlight.MoreColors = "More Colors...";
             this.clrbtnFilter_button_highlight.Name = "clrbtnFilter_button_highlight";
             this.clrbtnFilter_button_highlight.Selectable = true;
@@ -71019,7 +71019,7 @@ namespace Thetis
             // 
             this.labelTS345.AutoSize = true;
             this.labelTS345.Image = null;
-            this.labelTS345.Location = new System.Drawing.Point(4, 223);
+            this.labelTS345.Location = new System.Drawing.Point(4, 188);
             this.labelTS345.Name = "labelTS345";
             this.labelTS345.Size = new System.Drawing.Size(85, 13);
             this.labelTS345.TabIndex = 199;
@@ -71031,7 +71031,7 @@ namespace Thetis
             this.clrbtnFilter_setting_on.Automatic = "Automatic";
             this.clrbtnFilter_setting_on.Color = System.Drawing.Color.Transparent;
             this.clrbtnFilter_setting_on.Image = null;
-            this.clrbtnFilter_setting_on.Location = new System.Drawing.Point(95, 195);
+            this.clrbtnFilter_setting_on.Location = new System.Drawing.Point(95, 160);
             this.clrbtnFilter_setting_on.MoreColors = "More Colors...";
             this.clrbtnFilter_setting_on.Name = "clrbtnFilter_setting_on";
             this.clrbtnFilter_setting_on.Selectable = true;
@@ -71056,7 +71056,7 @@ namespace Thetis
             // 
             this.labelTS346.AutoSize = true;
             this.labelTS346.Image = null;
-            this.labelTS346.Location = new System.Drawing.Point(29, 200);
+            this.labelTS346.Location = new System.Drawing.Point(29, 165);
             this.labelTS346.Name = "labelTS346";
             this.labelTS346.Size = new System.Drawing.Size(60, 13);
             this.labelTS346.TabIndex = 197;
@@ -71079,7 +71079,7 @@ namespace Thetis
             this.clrbtnFilter_snap_line.Automatic = "Automatic";
             this.clrbtnFilter_snap_line.Color = System.Drawing.Color.Transparent;
             this.clrbtnFilter_snap_line.Image = null;
-            this.clrbtnFilter_snap_line.Location = new System.Drawing.Point(249, 244);
+            this.clrbtnFilter_snap_line.Location = new System.Drawing.Point(249, 209);
             this.clrbtnFilter_snap_line.MoreColors = "More Colors...";
             this.clrbtnFilter_snap_line.Name = "clrbtnFilter_snap_line";
             this.clrbtnFilter_snap_line.Selectable = true;
@@ -71091,7 +71091,7 @@ namespace Thetis
             // 
             this.labelTS344.AutoSize = true;
             this.labelTS344.Image = null;
-            this.labelTS344.Location = new System.Drawing.Point(185, 249);
+            this.labelTS344.Location = new System.Drawing.Point(185, 214);
             this.labelTS344.Name = "labelTS344";
             this.labelTS344.Size = new System.Drawing.Size(58, 13);
             this.labelTS344.TabIndex = 195;
@@ -71200,7 +71200,7 @@ namespace Thetis
             this.clrbtnFilter_notch_highlight.Automatic = "Automatic";
             this.clrbtnFilter_notch_highlight.Color = System.Drawing.Color.Transparent;
             this.clrbtnFilter_notch_highlight.Image = null;
-            this.clrbtnFilter_notch_highlight.Location = new System.Drawing.Point(249, 222);
+            this.clrbtnFilter_notch_highlight.Location = new System.Drawing.Point(249, 187);
             this.clrbtnFilter_notch_highlight.MoreColors = "More Colors...";
             this.clrbtnFilter_notch_highlight.Name = "clrbtnFilter_notch_highlight";
             this.clrbtnFilter_notch_highlight.Selectable = true;
@@ -71225,7 +71225,7 @@ namespace Thetis
             // 
             this.labelTS336.AutoSize = true;
             this.labelTS336.Image = null;
-            this.labelTS336.Location = new System.Drawing.Point(160, 227);
+            this.labelTS336.Location = new System.Drawing.Point(160, 192);
             this.labelTS336.Name = "labelTS336";
             this.labelTS336.Size = new System.Drawing.Size(83, 13);
             this.labelTS336.TabIndex = 185;
@@ -71248,7 +71248,7 @@ namespace Thetis
             this.clrbtnFilter_notch.Automatic = "Automatic";
             this.clrbtnFilter_notch.Color = System.Drawing.Color.Transparent;
             this.clrbtnFilter_notch.Image = null;
-            this.clrbtnFilter_notch.Location = new System.Drawing.Point(249, 200);
+            this.clrbtnFilter_notch.Location = new System.Drawing.Point(249, 165);
             this.clrbtnFilter_notch.MoreColors = "More Colors...";
             this.clrbtnFilter_notch.Name = "clrbtnFilter_notch";
             this.clrbtnFilter_notch.Selectable = true;
@@ -71273,7 +71273,7 @@ namespace Thetis
             // 
             this.labelTS337.AutoSize = true;
             this.labelTS337.Image = null;
-            this.labelTS337.Location = new System.Drawing.Point(204, 205);
+            this.labelTS337.Location = new System.Drawing.Point(204, 170);
             this.labelTS337.Name = "labelTS337";
             this.labelTS337.Size = new System.Drawing.Size(39, 13);
             this.labelTS337.TabIndex = 183;
@@ -71332,7 +71332,7 @@ namespace Thetis
             // 
             this.labelTS334.AutoSize = true;
             this.labelTS334.Image = null;
-            this.labelTS334.Location = new System.Drawing.Point(139, 183);
+            this.labelTS334.Location = new System.Drawing.Point(139, 148);
             this.labelTS334.Name = "labelTS334";
             this.labelTS334.Size = new System.Drawing.Size(104, 13);
             this.labelTS334.TabIndex = 179;
@@ -71356,7 +71356,7 @@ namespace Thetis
             // 
             this.labelTS348.AutoSize = true;
             this.labelTS348.Image = null;
-            this.labelTS348.Location = new System.Drawing.Point(163, 242);
+            this.labelTS348.Location = new System.Drawing.Point(163, 207);
             this.labelTS348.Name = "labelTS348";
             this.labelTS348.Size = new System.Drawing.Size(64, 13);
             this.labelTS348.TabIndex = 203;
@@ -71366,7 +71366,7 @@ namespace Thetis
             // 
             this.labelTS339.AutoSize = true;
             this.labelTS339.Image = null;
-            this.labelTS339.Location = new System.Drawing.Point(287, 201);
+            this.labelTS339.Location = new System.Drawing.Point(287, 166);
             this.labelTS339.Margin = new System.Windows.Forms.Padding(0);
             this.labelTS339.Name = "labelTS339";
             this.labelTS339.Size = new System.Drawing.Size(33, 13);
@@ -71388,7 +71388,7 @@ namespace Thetis
             // 
             this.radFilterItem_none.AutoSize = true;
             this.radFilterItem_none.Image = null;
-            this.radFilterItem_none.Location = new System.Drawing.Point(23, 238);
+            this.radFilterItem_none.Location = new System.Drawing.Point(23, 203);
             this.radFilterItem_none.Name = "radFilterItem_none";
             this.radFilterItem_none.Size = new System.Drawing.Size(51, 17);
             this.radFilterItem_none.TabIndex = 147;
@@ -71412,7 +71412,7 @@ namespace Thetis
             // 
             this.radFilterItem_waterfall.AutoSize = true;
             this.radFilterItem_waterfall.Image = null;
-            this.radFilterItem_waterfall.Location = new System.Drawing.Point(23, 192);
+            this.radFilterItem_waterfall.Location = new System.Drawing.Point(23, 157);
             this.radFilterItem_waterfall.Name = "radFilterItem_waterfall";
             this.radFilterItem_waterfall.Size = new System.Drawing.Size(67, 17);
             this.radFilterItem_waterfall.TabIndex = 145;
@@ -71425,7 +71425,7 @@ namespace Thetis
             this.radFilterItem_panafall.AutoSize = true;
             this.radFilterItem_panafall.Checked = true;
             this.radFilterItem_panafall.Image = null;
-            this.radFilterItem_panafall.Location = new System.Drawing.Point(23, 215);
+            this.radFilterItem_panafall.Location = new System.Drawing.Point(23, 180);
             this.radFilterItem_panafall.Name = "radFilterItem_panafall";
             this.radFilterItem_panafall.Size = new System.Drawing.Size(63, 17);
             this.radFilterItem_panafall.TabIndex = 144;
@@ -71630,7 +71630,7 @@ namespace Thetis
             // 
             this.labelTS421.AutoSize = true;
             this.labelTS421.Image = null;
-            this.labelTS421.Location = new System.Drawing.Point(35, 243);
+            this.labelTS421.Location = new System.Drawing.Point(35, 208);
             this.labelTS421.Name = "labelTS421";
             this.labelTS421.Size = new System.Drawing.Size(104, 13);
             this.labelTS421.TabIndex = 199;
@@ -71640,7 +71640,7 @@ namespace Thetis
             // 
             this.labelTS419.AutoSize = true;
             this.labelTS419.Image = null;
-            this.labelTS419.Location = new System.Drawing.Point(45, 219);
+            this.labelTS419.Location = new System.Drawing.Point(45, 184);
             this.labelTS419.Name = "labelTS419";
             this.labelTS419.Size = new System.Drawing.Size(94, 13);
             this.labelTS419.TabIndex = 197;
@@ -71650,7 +71650,7 @@ namespace Thetis
             // 
             this.labelTS418.AutoSize = true;
             this.labelTS418.Image = null;
-            this.labelTS418.Location = new System.Drawing.Point(180, 354);
+            this.labelTS418.Location = new System.Drawing.Point(180, 319);
             this.labelTS418.Name = "labelTS418";
             this.labelTS418.Size = new System.Drawing.Size(85, 13);
             this.labelTS418.TabIndex = 196;
@@ -71662,7 +71662,7 @@ namespace Thetis
             this.clrbtnDial_button_highlight.Color = System.Drawing.Color.LimeGreen;
             this.clrbtnDial_button_highlight.ForeColor = System.Drawing.Color.Black;
             this.clrbtnDial_button_highlight.Image = null;
-            this.clrbtnDial_button_highlight.Location = new System.Drawing.Point(271, 349);
+            this.clrbtnDial_button_highlight.Location = new System.Drawing.Point(271, 314);
             this.clrbtnDial_button_highlight.MoreColors = "More Colors...";
             this.clrbtnDial_button_highlight.Name = "clrbtnDial_button_highlight";
             this.clrbtnDial_button_highlight.Selectable = true;
@@ -71674,7 +71674,7 @@ namespace Thetis
             // 
             this.labelTS414.AutoSize = true;
             this.labelTS414.Image = null;
-            this.labelTS414.Location = new System.Drawing.Point(184, 329);
+            this.labelTS414.Location = new System.Drawing.Point(184, 294);
             this.labelTS414.Name = "labelTS414";
             this.labelTS414.Size = new System.Drawing.Size(81, 13);
             this.labelTS414.TabIndex = 194;
@@ -71686,7 +71686,7 @@ namespace Thetis
             this.clrbtnDial_fast.Color = System.Drawing.Color.LimeGreen;
             this.clrbtnDial_fast.ForeColor = System.Drawing.Color.Black;
             this.clrbtnDial_fast.Image = null;
-            this.clrbtnDial_fast.Location = new System.Drawing.Point(271, 324);
+            this.clrbtnDial_fast.Location = new System.Drawing.Point(271, 289);
             this.clrbtnDial_fast.MoreColors = "More Colors...";
             this.clrbtnDial_fast.Name = "clrbtnDial_fast";
             this.clrbtnDial_fast.Selectable = true;
@@ -71698,7 +71698,7 @@ namespace Thetis
             // 
             this.labelTS415.AutoSize = true;
             this.labelTS415.Image = null;
-            this.labelTS415.Location = new System.Drawing.Point(181, 304);
+            this.labelTS415.Location = new System.Drawing.Point(181, 269);
             this.labelTS415.Name = "labelTS415";
             this.labelTS415.Size = new System.Drawing.Size(84, 13);
             this.labelTS415.TabIndex = 192;
@@ -71710,7 +71710,7 @@ namespace Thetis
             this.clrbtnDial_hold.Color = System.Drawing.Color.LimeGreen;
             this.clrbtnDial_hold.ForeColor = System.Drawing.Color.Black;
             this.clrbtnDial_hold.Image = null;
-            this.clrbtnDial_hold.Location = new System.Drawing.Point(271, 299);
+            this.clrbtnDial_hold.Location = new System.Drawing.Point(271, 264);
             this.clrbtnDial_hold.MoreColors = "More Colors...";
             this.clrbtnDial_hold.Name = "clrbtnDial_hold";
             this.clrbtnDial_hold.Selectable = true;
@@ -71722,7 +71722,7 @@ namespace Thetis
             // 
             this.labelTS416.AutoSize = true;
             this.labelTS416.Image = null;
-            this.labelTS416.Location = new System.Drawing.Point(180, 279);
+            this.labelTS416.Location = new System.Drawing.Point(180, 244);
             this.labelTS416.Name = "labelTS416";
             this.labelTS416.Size = new System.Drawing.Size(85, 13);
             this.labelTS416.TabIndex = 190;
@@ -71734,7 +71734,7 @@ namespace Thetis
             this.clrbtnDial_slow.Color = System.Drawing.Color.LimeGreen;
             this.clrbtnDial_slow.ForeColor = System.Drawing.Color.Black;
             this.clrbtnDial_slow.Image = null;
-            this.clrbtnDial_slow.Location = new System.Drawing.Point(271, 274);
+            this.clrbtnDial_slow.Location = new System.Drawing.Point(271, 239);
             this.clrbtnDial_slow.MoreColors = "More Colors...";
             this.clrbtnDial_slow.Name = "clrbtnDial_slow";
             this.clrbtnDial_slow.Selectable = true;
@@ -71746,7 +71746,7 @@ namespace Thetis
             // 
             this.labelTS417.AutoSize = true;
             this.labelTS417.Image = null;
-            this.labelTS417.Location = new System.Drawing.Point(203, 254);
+            this.labelTS417.Location = new System.Drawing.Point(203, 219);
             this.labelTS417.Name = "labelTS417";
             this.labelTS417.Size = new System.Drawing.Size(62, 13);
             this.labelTS417.TabIndex = 188;
@@ -71758,7 +71758,7 @@ namespace Thetis
             this.clrbtnDial_ring.Color = System.Drawing.Color.LimeGreen;
             this.clrbtnDial_ring.ForeColor = System.Drawing.Color.Black;
             this.clrbtnDial_ring.Image = null;
-            this.clrbtnDial_ring.Location = new System.Drawing.Point(271, 249);
+            this.clrbtnDial_ring.Location = new System.Drawing.Point(271, 214);
             this.clrbtnDial_ring.MoreColors = "More Colors...";
             this.clrbtnDial_ring.Name = "clrbtnDial_ring";
             this.clrbtnDial_ring.Selectable = true;
@@ -71770,7 +71770,7 @@ namespace Thetis
             // 
             this.labelTS412.AutoSize = true;
             this.labelTS412.Image = null;
-            this.labelTS412.Location = new System.Drawing.Point(207, 379);
+            this.labelTS412.Location = new System.Drawing.Point(207, 344);
             this.labelTS412.Name = "labelTS412";
             this.labelTS412.Size = new System.Drawing.Size(58, 13);
             this.labelTS412.TabIndex = 186;
@@ -71782,7 +71782,7 @@ namespace Thetis
             this.clrbtnDial_button_off.Color = System.Drawing.Color.LimeGreen;
             this.clrbtnDial_button_off.ForeColor = System.Drawing.Color.Black;
             this.clrbtnDial_button_off.Image = null;
-            this.clrbtnDial_button_off.Location = new System.Drawing.Point(271, 374);
+            this.clrbtnDial_button_off.Location = new System.Drawing.Point(271, 339);
             this.clrbtnDial_button_off.MoreColors = "More Colors...";
             this.clrbtnDial_button_off.Name = "clrbtnDial_button_off";
             this.clrbtnDial_button_off.Selectable = true;
@@ -71794,7 +71794,7 @@ namespace Thetis
             // 
             this.labelTS413.AutoSize = true;
             this.labelTS413.Image = null;
-            this.labelTS413.Location = new System.Drawing.Point(35, 379);
+            this.labelTS413.Location = new System.Drawing.Point(35, 344);
             this.labelTS413.Name = "labelTS413";
             this.labelTS413.Size = new System.Drawing.Size(58, 13);
             this.labelTS413.TabIndex = 184;
@@ -71806,7 +71806,7 @@ namespace Thetis
             this.clrbtnDial_button_on.Color = System.Drawing.Color.LimeGreen;
             this.clrbtnDial_button_on.ForeColor = System.Drawing.Color.Black;
             this.clrbtnDial_button_on.Image = null;
-            this.clrbtnDial_button_on.Location = new System.Drawing.Point(99, 374);
+            this.clrbtnDial_button_on.Location = new System.Drawing.Point(99, 339);
             this.clrbtnDial_button_on.MoreColors = "More Colors...";
             this.clrbtnDial_button_on.Name = "clrbtnDial_button_on";
             this.clrbtnDial_button_on.Selectable = true;
@@ -71818,7 +71818,7 @@ namespace Thetis
             // 
             this.labelTS410.AutoSize = true;
             this.labelTS410.Image = null;
-            this.labelTS410.Location = new System.Drawing.Point(24, 354);
+            this.labelTS410.Location = new System.Drawing.Point(24, 319);
             this.labelTS410.Name = "labelTS410";
             this.labelTS410.Size = new System.Drawing.Size(69, 13);
             this.labelTS410.TabIndex = 182;
@@ -71830,7 +71830,7 @@ namespace Thetis
             this.clrbtnDial_pad_pressed.Color = System.Drawing.Color.LimeGreen;
             this.clrbtnDial_pad_pressed.ForeColor = System.Drawing.Color.Black;
             this.clrbtnDial_pad_pressed.Image = null;
-            this.clrbtnDial_pad_pressed.Location = new System.Drawing.Point(99, 349);
+            this.clrbtnDial_pad_pressed.Location = new System.Drawing.Point(99, 314);
             this.clrbtnDial_pad_pressed.MoreColors = "More Colors...";
             this.clrbtnDial_pad_pressed.Name = "clrbtnDial_pad_pressed";
             this.clrbtnDial_pad_pressed.Selectable = true;
@@ -71842,7 +71842,7 @@ namespace Thetis
             // 
             this.labelTS411.AutoSize = true;
             this.labelTS411.Image = null;
-            this.labelTS411.Location = new System.Drawing.Point(64, 329);
+            this.labelTS411.Location = new System.Drawing.Point(64, 294);
             this.labelTS411.Name = "labelTS411";
             this.labelTS411.Size = new System.Drawing.Size(29, 13);
             this.labelTS411.TabIndex = 180;
@@ -71854,7 +71854,7 @@ namespace Thetis
             this.clrbtnDial_pad.Color = System.Drawing.Color.LimeGreen;
             this.clrbtnDial_pad.ForeColor = System.Drawing.Color.Black;
             this.clrbtnDial_pad.Image = null;
-            this.clrbtnDial_pad.Location = new System.Drawing.Point(99, 324);
+            this.clrbtnDial_pad.Location = new System.Drawing.Point(99, 289);
             this.clrbtnDial_pad.MoreColors = "More Colors...";
             this.clrbtnDial_pad.Name = "clrbtnDial_pad";
             this.clrbtnDial_pad.Selectable = true;
@@ -71866,7 +71866,7 @@ namespace Thetis
             // 
             this.labelTS409.AutoSize = true;
             this.labelTS409.Image = null;
-            this.labelTS409.Location = new System.Drawing.Point(32, 304);
+            this.labelTS409.Location = new System.Drawing.Point(32, 269);
             this.labelTS409.Name = "labelTS409";
             this.labelTS409.Size = new System.Drawing.Size(61, 13);
             this.labelTS409.TabIndex = 178;
@@ -71878,7 +71878,7 @@ namespace Thetis
             this.clrbtnDial_circle.Color = System.Drawing.Color.LimeGreen;
             this.clrbtnDial_circle.ForeColor = System.Drawing.Color.Black;
             this.clrbtnDial_circle.Image = null;
-            this.clrbtnDial_circle.Location = new System.Drawing.Point(99, 299);
+            this.clrbtnDial_circle.Location = new System.Drawing.Point(99, 264);
             this.clrbtnDial_circle.MoreColors = "More Colors...";
             this.clrbtnDial_circle.Name = "clrbtnDial_circle";
             this.clrbtnDial_circle.Selectable = true;
@@ -71890,7 +71890,7 @@ namespace Thetis
             // 
             this.labelTS407.AutoSize = true;
             this.labelTS407.Image = null;
-            this.labelTS407.Location = new System.Drawing.Point(195, 195);
+            this.labelTS407.Location = new System.Drawing.Point(195, 160);
             this.labelTS407.Name = "labelTS407";
             this.labelTS407.Size = new System.Drawing.Size(12, 13);
             this.labelTS407.TabIndex = 175;
@@ -71900,7 +71900,7 @@ namespace Thetis
             // 
             this.labelTS408.AutoSize = true;
             this.labelTS408.Image = null;
-            this.labelTS408.Location = new System.Drawing.Point(6, 195);
+            this.labelTS408.Location = new System.Drawing.Point(6, 160);
             this.labelTS408.Name = "labelTS408";
             this.labelTS408.Size = new System.Drawing.Size(133, 13);
             this.labelTS408.TabIndex = 173;
@@ -71950,7 +71950,7 @@ namespace Thetis
             // 
             this.labelTS350.AutoSize = true;
             this.labelTS350.Image = null;
-            this.labelTS350.Location = new System.Drawing.Point(62, 279);
+            this.labelTS350.Location = new System.Drawing.Point(62, 244);
             this.labelTS350.Name = "labelTS350";
             this.labelTS350.Size = new System.Drawing.Size(31, 13);
             this.labelTS350.TabIndex = 166;
@@ -71962,7 +71962,7 @@ namespace Thetis
             this.clrbtnDial_text.Color = System.Drawing.Color.LimeGreen;
             this.clrbtnDial_text.ForeColor = System.Drawing.Color.Black;
             this.clrbtnDial_text.Image = null;
-            this.clrbtnDial_text.Location = new System.Drawing.Point(99, 274);
+            this.clrbtnDial_text.Location = new System.Drawing.Point(99, 239);
             this.clrbtnDial_text.MoreColors = "More Colors...";
             this.clrbtnDial_text.Name = "clrbtnDial_text";
             this.clrbtnDial_text.Selectable = true;
@@ -72258,7 +72258,7 @@ namespace Thetis
             // lblWaveRecordScrollHover
             // 
             this.lblWaveRecordScrollHover.Image = null;
-            this.lblWaveRecordScrollHover.Location = new System.Drawing.Point(10, 255);
+            this.lblWaveRecordScrollHover.Location = new System.Drawing.Point(10, 220);
             this.lblWaveRecordScrollHover.Name = "lblWaveRecordScrollHover";
             this.lblWaveRecordScrollHover.Size = new System.Drawing.Size(104, 16);
             this.lblWaveRecordScrollHover.TabIndex = 29;
@@ -72268,7 +72268,7 @@ namespace Thetis
             // lblWaveRecordScrollThumb
             // 
             this.lblWaveRecordScrollThumb.Image = null;
-            this.lblWaveRecordScrollThumb.Location = new System.Drawing.Point(164, 231);
+            this.lblWaveRecordScrollThumb.Location = new System.Drawing.Point(164, 196);
             this.lblWaveRecordScrollThumb.Name = "lblWaveRecordScrollThumb";
             this.lblWaveRecordScrollThumb.Size = new System.Drawing.Size(102, 16);
             this.lblWaveRecordScrollThumb.TabIndex = 28;
@@ -72278,7 +72278,7 @@ namespace Thetis
             // lblWaveRecordScrollTrack
             // 
             this.lblWaveRecordScrollTrack.Image = null;
-            this.lblWaveRecordScrollTrack.Location = new System.Drawing.Point(10, 231);
+            this.lblWaveRecordScrollTrack.Location = new System.Drawing.Point(10, 196);
             this.lblWaveRecordScrollTrack.Name = "lblWaveRecordScrollTrack";
             this.lblWaveRecordScrollTrack.Size = new System.Drawing.Size(104, 16);
             this.lblWaveRecordScrollTrack.TabIndex = 27;
@@ -72288,7 +72288,7 @@ namespace Thetis
             // lblWaveRecordDelete
             // 
             this.lblWaveRecordDelete.Image = null;
-            this.lblWaveRecordDelete.Location = new System.Drawing.Point(164, 207);
+            this.lblWaveRecordDelete.Location = new System.Drawing.Point(164, 172);
             this.lblWaveRecordDelete.Name = "lblWaveRecordDelete";
             this.lblWaveRecordDelete.Size = new System.Drawing.Size(102, 16);
             this.lblWaveRecordDelete.TabIndex = 26;
@@ -72298,7 +72298,7 @@ namespace Thetis
             // lblWaveRecordStop
             // 
             this.lblWaveRecordStop.Image = null;
-            this.lblWaveRecordStop.Location = new System.Drawing.Point(10, 207);
+            this.lblWaveRecordStop.Location = new System.Drawing.Point(10, 172);
             this.lblWaveRecordStop.Name = "lblWaveRecordStop";
             this.lblWaveRecordStop.Size = new System.Drawing.Size(104, 16);
             this.lblWaveRecordStop.TabIndex = 25;
@@ -72308,7 +72308,7 @@ namespace Thetis
             // lblWaveRecordPlay
             // 
             this.lblWaveRecordPlay.Image = null;
-            this.lblWaveRecordPlay.Location = new System.Drawing.Point(164, 183);
+            this.lblWaveRecordPlay.Location = new System.Drawing.Point(164, 148);
             this.lblWaveRecordPlay.Name = "lblWaveRecordPlay";
             this.lblWaveRecordPlay.Size = new System.Drawing.Size(102, 16);
             this.lblWaveRecordPlay.TabIndex = 24;
@@ -72318,7 +72318,7 @@ namespace Thetis
             // lblWaveRecordButtonHover
             // 
             this.lblWaveRecordButtonHover.Image = null;
-            this.lblWaveRecordButtonHover.Location = new System.Drawing.Point(10, 183);
+            this.lblWaveRecordButtonHover.Location = new System.Drawing.Point(10, 148);
             this.lblWaveRecordButtonHover.Name = "lblWaveRecordButtonHover";
             this.lblWaveRecordButtonHover.Size = new System.Drawing.Size(104, 16);
             this.lblWaveRecordButtonHover.TabIndex = 23;
@@ -72449,7 +72449,7 @@ namespace Thetis
             // txtboxTXProfileChangedReport
             // 
             this.txtboxTXProfileChangedReport.BackColor = System.Drawing.Color.FromArgb(((int)(((byte)(255)))), ((int)(((byte)(192)))), ((int)(((byte)(128)))));
-            this.txtboxTXProfileChangedReport.Location = new System.Drawing.Point(8, 538);
+            this.txtboxTXProfileChangedReport.Location = new System.Drawing.Point(8, 503);
             this.txtboxTXProfileChangedReport.Multiline = true;
             this.txtboxTXProfileChangedReport.Name = "txtboxTXProfileChangedReport";
             this.txtboxTXProfileChangedReport.ReadOnly = true;
